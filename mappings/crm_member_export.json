@@ -1,0 +1,50 @@
+{
+  "source_type": "members",
+  "skip_lines": 0,
+  "drop_rows_where": null,
+  "summary": "CRM member roster: one row per member with demographics and contact preference.",
+  "columns": {
+    "member_id": {
+      "from": "Member_ID",
+      "transform": "member_id_digits",
+      "params": {
+        "example": "CS-000001 -> 1"
+      }
+    },
+    "region": {
+      "from": "County/City",
+      "transform": "trim_title",
+      "params": {}
+    },
+    "dob": {
+      "from": "DOB",
+      "transform": "date",
+      "params": {
+        "formats": [
+          "%m/%d/%Y",
+          "%Y-%m-%d",
+          "%d-%b-%y"
+        ]
+      }
+    },
+    "language": {
+      "from": "Lang",
+      "transform": "keep",
+      "params": {
+        "fill_blank": "Unknown"
+      }
+    },
+    "preferred_contact": {
+      "from": "Pref Contact",
+      "transform": "keep",
+      "params": {}
+    }
+  },
+  "issues": [
+    "DOB uses three different date formats, including 2-digit years (17-Jul-58).",
+    "Some city values are lowercase with trailing spaces.",
+    "A few members have a blank language.",
+    "Contains names and phone numbers that are not needed for this analysis - dropped."
+  ],
+  "generated_by": "Claude (saved run)"
+}

@@ -1,0 +1,1740 @@
+mbr_id,campaign,chnl,sent_dt,delivery_status,asset_id
+1,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+3,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+4,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+5,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+6,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+7,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+8,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+9,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+10,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+14,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+15,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+16,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+17,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+18,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+19,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+21,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+22,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+23,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+24,FLU26-A,LTR,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+25,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+26,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+27,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+28,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+29,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+30,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+31,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+32,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+33,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+34,FLU26-A,LTR,10/05/2026,Returned mail,DAM-4471 Flu Letter EN
+36,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+39,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+41,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+42,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+43,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+44,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+45,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+47,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+48,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+49,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+50,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+52,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+53,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+54,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+55,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+56,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+58,FLU26-A,Outbound Call,10/03/2026,No answer,DAM-4482 Call Script
+59,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+61,FLU26-A,Letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+65,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+66,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+67,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+68,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+69,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+70,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+71,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+73,FLU26-A,phone,10/01/2026,No answer,DAM-4482 Call Script
+74,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+75,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+76,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+77,FLU26-A,txt,10/01/2026,Undeliverable,DAM-4480 Flu SMS
+78,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+80,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+82,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+83,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+84,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+85,FLU26-A,phone,10/04/2026,No answer,DAM-4482 Call Script
+86,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+87,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+89,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+90,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+91,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+92,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+93,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+94,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+95,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+96,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+97,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+98,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+100,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+101,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+103,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+104,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+105,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+106,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+107,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+109,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+110,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+111,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+113,FLU26-A,CALL,10/01/2026,No answer,DAM-4482 Call Script
+114,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+115,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+116,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+117,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+118,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+121,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+122,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+123,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+124,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+125,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+126,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+127,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+128,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+130,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+131,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+134,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+137,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+138,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+139,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+142,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+143,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+145,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+147,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+150,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+151,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+153,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+154,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+155,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+156,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+157,FLU26-A,mail - letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+158,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+159,FLU26-A,LTR,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+162,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+163,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+165,FLU26-A,Text,10/07/2026,Undeliverable,DAM-4480 Flu SMS
+167,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+169,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+170,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+171,FLU26-A,CALL,10/06/2026,No answer,DAM-4482 Call Script
+172,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+173,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+174,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+179,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+180,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+181,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+182,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+184,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+185,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+186,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+188,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+189,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+190,FLU26-A,CALL,10/04/2026,No answer,DAM-4482 Call Script
+192,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+193,FLU26-A,Outbound Call,10/01/2026,Delivered,DAM-4482 Call Script
+194,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+195,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+196,FLU26-A,CALL,10/07/2026,No answer,DAM-4482 Call Script
+197,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+199,FLU26-A,LTR,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+201,FLU26-A,Outbound Call,10/02/2026,No answer,DAM-4482 Call Script
+202,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+203,FLU26-A,CALL,10/02/2026,No answer,DAM-4482 Call Script
+204,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+205,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+206,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+211,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+215,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+216,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+219,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+221,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+222,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+223,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+224,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+226,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+227,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+228,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+230,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+231,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+232,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+233,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+235,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+236,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+237,FLU26-A,CALL,10/07/2026,No answer,DAM-4482 Call Script
+238,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+239,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+241,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+243,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+244,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+246,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+247,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+248,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+249,FLU26-A,Outbound Call,10/01/2026,No answer,DAM-4482 Call Script
+250,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+251,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+253,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+254,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+255,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+258,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+260,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+261,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+262,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+263,FLU26-A,Letter,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+264,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+265,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+266,FLU26-A,Letter,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+267,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+269,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+271,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+272,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+274,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+275,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+277,FLU26-A,Letter,10/05/2026,Returned mail,DAM-4471 Flu Letter EN
+278,FLU26-A,CALL,10/07/2026,No answer,DAM-4482 Call Script
+279,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+280,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+281,FLU26-A,txt,10/05/2026,Undeliverable,DAM-4480 Flu SMS
+282,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+283,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+284,FLU26-A,phone,10/07/2026,No answer,DAM-4482 Call Script
+285,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+286,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+287,FLU26-A,phone,10/01/2026,No answer,DAM-4482 Call Script
+288,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+290,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+291,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+292,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+293,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+294,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+295,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+296,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+297,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+298,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+299,FLU26-A,Outbound Call,10/01/2026,No answer,DAM-4482 Call Script
+300,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+302,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+303,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+304,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+305,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+308,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+309,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+310,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+312,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+313,FLU26-A,Letter,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+314,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+315,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+317,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+318,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+319,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+321,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+322,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+323,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+325,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+326,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+328,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+329,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+330,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+332,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+334,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+335,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+336,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+338,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+339,FLU26-A,CALL,10/07/2026,No answer,DAM-4482 Call Script
+340,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+342,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+343,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+344,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+345,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+346,FLU26-A,Outbound Call,10/01/2026,Delivered,DAM-4482 Call Script
+348,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+350,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+351,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+352,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+355,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+357,FLU26-A,CALL,10/02/2026,No answer,DAM-4482 Call Script
+358,FLU26-A,Letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+360,FLU26-A,phone,10/05/2026,No answer,DAM-4482 Call Script
+361,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+362,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+365,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+366,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+367,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+369,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+370,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+371,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+372,FLU26-A,SMS,10/02/2026,Undeliverable,DAM-4480 Flu SMS
+373,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+374,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+375,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+376,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+377,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+378,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+379,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+381,FLU26-A,CALL,10/01/2026,No answer,DAM-4482 Call Script
+382,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+383,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+385,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+386,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+390,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+391,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+392,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+394,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+395,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+396,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+399,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+400,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+401,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+402,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+403,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+404,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+405,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+407,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+408,FLU26-A,Outbound Call,10/07/2026,No answer,DAM-4482 Call Script
+409,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+410,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+411,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+412,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+413,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+414,FLU26-A,Outbound Call,10/06/2026,No answer,DAM-4482 Call Script
+415,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+416,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+417,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+418,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+419,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+420,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+421,FLU26-A,Outbound Call,10/06/2026,No answer,DAM-4482 Call Script
+422,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+423,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+425,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+426,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+429,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+430,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+432,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+433,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+434,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+435,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+436,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+441,FLU26-A,LTR,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+442,FLU26-A,mail - letter,10/05/2026,Returned mail,DAM-4471 Flu Letter EN
+443,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+444,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+446,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+447,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+449,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+450,FLU26-A,SMS,10/01/2026,Undeliverable,DAM-4480 Flu SMS
+452,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+453,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+454,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+455,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+457,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+458,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+459,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+461,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+463,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+464,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+465,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+466,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+467,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+469,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+470,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+473,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+475,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+476,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+477,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+478,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+479,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+480,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+481,FLU26-A,CALL,10/02/2026,No answer,DAM-4482 Call Script
+484,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+485,FLU26-A,phone,10/02/2026,No answer,DAM-4482 Call Script
+487,FLU26-A,phone,10/06/2026,Delivered,DAM-4482 Call Script
+488,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+490,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+491,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+492,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+493,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+494,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+496,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+497,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+498,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+499,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+500,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+501,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+502,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+505,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+507,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+508,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+509,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+510,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+511,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+512,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+513,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+514,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+515,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+516,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+519,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+520,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+521,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+524,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+525,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+526,FLU26-A,phone,10/02/2026,No answer,DAM-4482 Call Script
+527,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+528,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+530,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+531,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+532,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+534,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+536,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+537,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+538,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+540,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+541,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+542,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+543,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+544,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+546,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+549,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+550,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+551,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+552,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+553,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+554,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+555,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+559,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+561,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+562,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+564,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+565,FLU26-A,phone,10/04/2026,No answer,DAM-4482 Call Script
+566,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+567,FLU26-A,Outbound Call,10/01/2026,Delivered,DAM-4482 Call Script
+568,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+569,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+570,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+571,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+572,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+575,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+576,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+577,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+579,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+580,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+581,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+582,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+585,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+586,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+588,FLU26-A,LTR,10/05/2026,Returned mail,DAM-4471 Flu Letter EN
+589,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+590,FLU26-A,mail - letter,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+593,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+594,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+595,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+596,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+597,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+598,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+600,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+602,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+603,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+604,FLU26-A,mail - letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+606,FLU26-A,Letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+607,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+608,FLU26-A,Letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+609,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+610,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+613,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+614,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+615,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+616,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+617,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+618,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+619,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+620,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+621,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+622,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+623,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+624,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+625,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+626,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+627,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+629,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+630,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+631,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+632,FLU26-A,mail - letter,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+633,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+634,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+635,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+637,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+639,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+640,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+641,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+642,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+644,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+648,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+649,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+652,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+653,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+654,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+655,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+656,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+657,FLU26-A,Letter,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+658,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+659,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+660,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+661,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+662,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+663,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+665,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+671,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+673,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+674,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+675,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+678,FLU26-A,Outbound Call,10/06/2026,No answer,DAM-4482 Call Script
+679,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+680,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+682,FLU26-A,CALL,10/05/2026,No answer,DAM-4482 Call Script
+685,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+686,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+688,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+689,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+690,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+692,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+696,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+697,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+699,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+700,FLU26-A,phone,10/04/2026,No answer,DAM-4482 Call Script
+701,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+703,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+705,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+707,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+709,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+710,FLU26-A,Outbound Call,10/01/2026,No answer,DAM-4482 Call Script
+712,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+713,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+715,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+717,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+719,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+725,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+726,FLU26-A,Text,10/03/2026,Undeliverable,DAM-4480 Flu SMS
+727,FLU26-A,mail - letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+728,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+730,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+731,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+732,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+733,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+735,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+736,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+738,FLU26-A,Outbound Call,10/05/2026,No answer,DAM-4482 Call Script
+741,FLU26-A,Outbound Call,10/01/2026,Delivered,DAM-4482 Call Script
+744,FLU26-A,phone,10/01/2026,No answer,DAM-4482 Call Script
+745,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+746,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+748,FLU26-A,phone,10/06/2026,No answer,DAM-4482 Call Script
+750,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+751,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+752,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+753,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+754,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+755,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+756,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+757,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+758,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+759,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+760,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+762,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+763,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+764,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+765,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+766,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+767,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+770,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+771,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+772,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+773,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+774,FLU26-A,Outbound Call,10/06/2026,No answer,DAM-4482 Call Script
+775,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+776,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+778,FLU26-A,mail - letter,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+780,FLU26-A,mail - letter,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+781,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+782,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+784,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+788,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+789,FLU26-A,Outbound Call,10/05/2026,No answer,DAM-4482 Call Script
+792,FLU26-A,phone,10/06/2026,Delivered,DAM-4482 Call Script
+793,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+796,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+798,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+799,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+800,FLU26-A,Letter,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+801,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+802,FLU26-A,phone,10/07/2026,No answer,DAM-4482 Call Script
+805,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+806,FLU26-A,CALL,10/01/2026,No answer,DAM-4482 Call Script
+807,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+808,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+811,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+812,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+813,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+814,FLU26-A,phone,10/07/2026,No answer,DAM-4482 Call Script
+816,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+817,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+819,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+820,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+822,FLU26-A,CALL,10/07/2026,No answer,DAM-4482 Call Script
+823,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+825,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+826,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+827,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+829,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+830,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+833,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+834,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+836,FLU26-A,LTR,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+838,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+841,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+842,FLU26-A,phone,10/05/2026,No answer,DAM-4482 Call Script
+843,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+844,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+845,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+846,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+847,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+848,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+850,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+851,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+854,FLU26-A,Letter,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+857,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+858,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+859,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+860,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+861,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+863,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+865,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+868,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+869,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+871,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+873,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+874,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+875,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+876,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+877,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+879,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+880,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+883,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+884,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+885,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+886,FLU26-A,LTR,10/05/2026,Returned mail,DAM-4471 Flu Letter EN
+887,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+888,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+889,FLU26-A,CALL,10/04/2026,No answer,DAM-4482 Call Script
+890,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+891,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+892,FLU26-A,mail - letter,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+893,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+894,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+895,FLU26-A,Text,10/04/2026,Undeliverable,DAM-4480 Flu SMS
+896,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+897,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+899,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+900,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+902,FLU26-A,phone,10/06/2026,Delivered,DAM-4482 Call Script
+903,FLU26-A,phone,10/06/2026,No answer,DAM-4482 Call Script
+904,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+905,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+906,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+907,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+908,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+910,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+911,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+912,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+913,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+914,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+917,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+918,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+920,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+921,FLU26-A,txt,10/06/2026,Undeliverable,DAM-4480 Flu SMS
+922,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+923,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+924,FLU26-A,Outbound Call,10/07/2026,No answer,DAM-4482 Call Script
+925,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+926,FLU26-A,Outbound Call,10/03/2026,No answer,DAM-4482 Call Script
+928,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+930,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+931,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+932,FLU26-A,LTR,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+933,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+935,FLU26-A,CALL,10/02/2026,Delivered,DAM-4482 Call Script
+936,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+937,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+940,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+941,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+942,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+943,FLU26-A,txt,10/07/2026,Undeliverable,DAM-4480 Flu SMS
+944,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+945,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+946,FLU26-A,Text,10/01/2026,Undeliverable,DAM-4480 Flu SMS
+948,FLU26-A,SMS,10/06/2026,Undeliverable,DAM-4480 Flu SMS
+949,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+951,FLU26-A,LTR,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+953,FLU26-A,phone,10/01/2026,No answer,DAM-4482 Call Script
+954,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+955,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+957,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+958,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+960,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+961,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+963,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+964,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+965,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+967,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+968,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+970,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+971,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+973,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+974,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+975,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+977,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+978,FLU26-A,Letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+979,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+980,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+982,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+983,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+984,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+985,FLU26-A,CALL,10/06/2026,No answer,DAM-4482 Call Script
+986,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+989,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+990,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+992,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+993,FLU26-A,Outbound Call,10/05/2026,No answer,DAM-4482 Call Script
+995,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+996,FLU26-A,CALL,10/06/2026,No answer,DAM-4482 Call Script
+997,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+998,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1000,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1002,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1003,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1004,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1006,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1007,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1008,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1010,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1014,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1015,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1016,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1018,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1019,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1020,FLU26-A,phone,10/05/2026,No answer,DAM-4482 Call Script
+1021,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1022,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1023,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1024,FLU26-A,Letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+1025,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1027,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1028,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1029,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1030,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1033,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1034,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1035,FLU26-A,Text,10/07/2026,Undeliverable,DAM-4480 Flu SMS
+1037,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+1039,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1040,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1043,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1044,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1045,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1046,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1047,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1049,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1050,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1051,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+1052,FLU26-A,phone,10/06/2026,Delivered,DAM-4482 Call Script
+1055,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1056,FLU26-A,phone,10/01/2026,No answer,DAM-4482 Call Script
+1057,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+1058,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+1059,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1061,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1062,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1063,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1066,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1067,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1071,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1073,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1075,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1078,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1079,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1080,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1082,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1083,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1084,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1085,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1086,FLU26-A,phone,10/02/2026,No answer,DAM-4482 Call Script
+1087,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1088,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1089,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+1090,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1093,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1094,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1096,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+1097,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1098,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+1099,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1101,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1102,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1103,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1104,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1107,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1108,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+1110,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+1111,FLU26-A,Outbound Call,10/01/2026,Delivered,DAM-4482 Call Script
+1114,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+1115,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1116,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1117,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1118,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1119,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1121,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1123,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1124,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1125,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1126,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1128,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+1130,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1131,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1132,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+1133,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1134,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+1135,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1136,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1137,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1138,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1142,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1143,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1144,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1146,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1149,FLU26-A,Outbound Call,10/03/2026,No answer,DAM-4482 Call Script
+1150,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1151,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1152,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1153,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1154,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1155,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1156,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+1157,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1158,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1164,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1165,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+1166,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+1167,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+1168,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1169,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1170,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1173,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1175,FLU26-A,phone,10/05/2026,No answer,DAM-4482 Call Script
+1177,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+1178,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1180,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1181,FLU26-A,Outbound Call,10/01/2026,No answer,DAM-4482 Call Script
+1182,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1183,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1184,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1185,FLU26-A,phone,10/03/2026,No answer,DAM-4482 Call Script
+1186,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1188,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1190,FLU26-A,Text,10/06/2026,Undeliverable,DAM-4480 Flu SMS
+1192,FLU26-A,CALL,10/02/2026,Delivered,DAM-4482 Call Script
+1193,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1194,FLU26-A,mail - letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+1196,FLU26-A,CALL,10/02/2026,No answer,DAM-4482 Call Script
+1197,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1198,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1199,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1200,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1201,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1202,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1204,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1207,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1211,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+1213,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1214,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1215,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1216,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1217,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1219,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+1221,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1222,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1223,FLU26-A,SMS,10/04/2026,Undeliverable,DAM-4480 Flu SMS
+1224,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1225,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1227,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1229,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1231,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1232,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+1234,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1235,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1236,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1239,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1240,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1242,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1243,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1244,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1245,FLU26-A,LTR,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+1248,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1253,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1254,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1255,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1256,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1257,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+1258,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1259,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1260,FLU26-A,phone,10/05/2026,No answer,DAM-4482 Call Script
+1261,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1262,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1264,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1265,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1266,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1267,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+1268,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1269,FLU26-A,LTR,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+1270,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1272,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1273,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1274,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+1275,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1276,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1277,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1278,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1280,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1281,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+1283,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1284,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1285,FLU26-A,Outbound Call,10/06/2026,No answer,DAM-4482 Call Script
+1286,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1287,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1288,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+1289,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1290,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+1292,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1294,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1295,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1296,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1297,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1298,FLU26-A,mail - letter,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+1299,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1300,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1303,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1304,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1305,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1306,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1307,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1308,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1310,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1311,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1312,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+1313,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1316,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1317,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1319,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1320,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+1323,FLU26-A,Outbound Call,10/01/2026,No answer,DAM-4482 Call Script
+1324,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1325,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1326,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1327,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1328,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1333,FLU26-A,Text,10/03/2026,Undeliverable,DAM-4480 Flu SMS
+1334,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1336,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1338,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1339,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1340,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1341,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1342,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1343,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1344,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1345,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1349,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1350,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1352,FLU26-A,Letter,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+1353,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1354,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1355,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1356,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1357,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1359,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1360,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1362,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+1363,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1364,FLU26-A,Outbound Call,10/03/2026,No answer,DAM-4482 Call Script
+1365,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1366,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+1367,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+1369,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1370,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1371,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+1372,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1375,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1376,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1377,FLU26-A,LTR,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+1378,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1379,FLU26-A,phone,10/02/2026,No answer,DAM-4482 Call Script
+1380,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1381,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1382,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+1385,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1386,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+1388,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1391,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1392,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1393,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1394,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1395,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1396,FLU26-A,mail - letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+1398,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1399,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+1400,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1402,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1403,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1404,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+1405,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1406,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+1407,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1408,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1409,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1411,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1412,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1413,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1414,FLU26-A,phone,10/05/2026,No answer,DAM-4482 Call Script
+1415,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1416,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1418,FLU26-A,Outbound Call,10/01/2026,Delivered,DAM-4482 Call Script
+1419,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1420,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1421,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1422,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1423,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1424,FLU26-A,phone,10/04/2026,No answer,DAM-4482 Call Script
+1425,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1426,FLU26-A,phone,10/06/2026,Delivered,DAM-4482 Call Script
+1427,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1428,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1429,FLU26-A,Letter,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+1433,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1434,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+1435,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1436,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+1437,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1438,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1439,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1440,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1441,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1442,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1444,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1445,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1446,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1447,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1448,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1449,FLU26-A,mail - letter,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+1450,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1452,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1453,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1454,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1455,FLU26-A,Outbound Call,10/02/2026,No answer,DAM-4482 Call Script
+1456,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1457,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1458,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1459,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1460,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+1461,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1463,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1465,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1466,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1468,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+1469,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1470,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1472,FLU26-A,Letter,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+1473,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1474,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1475,FLU26-A,LTR,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+1476,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1478,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1480,FLU26-A,CALL,10/02/2026,Delivered,DAM-4482 Call Script
+1481,FLU26-A,LTR,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+1482,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1484,FLU26-A,Letter,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+1485,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1486,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1487,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1488,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1489,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1490,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1492,FLU26-A,Outbound Call,10/01/2026,No answer,DAM-4482 Call Script
+1495,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1497,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1500,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1502,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1503,FLU26-A,Text,10/02/2026,Undeliverable,DAM-4480 Flu SMS
+1504,FLU26-A,mail - letter,10/05/2026,Returned mail,DAM-4471 Flu Letter EN
+1505,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1506,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1508,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1510,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1511,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1512,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+1513,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+1514,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1515,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1516,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1517,FLU26-A,mail - letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+1518,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+1520,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+1521,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1523,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1526,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+1527,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1530,FLU26-A,phone,10/02/2026,No answer,DAM-4482 Call Script
+1531,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1532,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1533,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+1536,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1537,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1538,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1539,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1540,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1541,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1542,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1543,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1544,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1545,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1546,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1549,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1550,FLU26-A,CALL,10/02/2026,Delivered,DAM-4482 Call Script
+1551,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1553,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1556,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+1557,FLU26-A,Letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+1558,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1560,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+1561,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1562,FLU26-A,LTR,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+1563,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+1567,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1568,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1570,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1571,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1572,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1573,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1574,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1576,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1577,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1579,FLU26-A,mail - letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+1580,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1581,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1583,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+1584,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1586,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1587,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1589,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1590,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1591,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1592,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1593,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1594,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1595,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1596,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1597,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1600,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1601,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1602,FLU26-A,CALL,10/07/2026,No answer,DAM-4482 Call Script
+1603,FLU26-A,mail - letter,10/04/2026,Returned mail,DAM-4471 Flu Letter EN
+1605,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1606,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1608,FLU26-A,Letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+1609,FLU26-A,txt,10/03/2026,Undeliverable,DAM-4480 Flu SMS
+1610,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1611,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1612,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1613,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1614,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1615,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1616,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1617,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1618,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1621,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1622,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1623,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1624,FLU26-A,mail - letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+1625,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1629,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1630,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1631,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+1632,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1633,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1634,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1636,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1638,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+1640,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1641,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+1642,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1643,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1644,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1645,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1646,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1647,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1648,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1649,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1651,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1652,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1654,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1655,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1656,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+1657,FLU26-A,Text,10/05/2026,Undeliverable,DAM-4480 Flu SMS
+1658,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1662,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1664,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1665,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1666,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1667,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1668,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+1669,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+1671,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1672,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1673,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1674,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1675,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1676,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1677,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1680,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1682,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1683,FLU26-A,Letter,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+1684,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+1685,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+1686,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1688,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1689,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+1691,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1692,FLU26-A,Letter,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+1696,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1697,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1699,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1700,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1701,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1702,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1704,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1705,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1706,FLU26-A,LTR,10/02/2026,Returned mail,DAM-4471 Flu Letter EN
+1707,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1709,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+1711,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1712,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+1714,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1717,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+1718,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+1720,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1721,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+1722,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+1723,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1724,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1725,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1726,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+1728,FLU26-A,txt,10/06/2026,Undeliverable,DAM-4480 Flu SMS
+1729,FLU26-A,CALL,10/07/2026,Delivered,DAM-4482 Call Script
+1730,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1731,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1732,FLU26-A,Text,10/05/2026,Undeliverable,DAM-4480 Flu SMS
+1733,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1734,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1736,FLU26-A,Outbound Call,10/02/2026,No answer,DAM-4482 Call Script
+1738,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+1740,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1741,FLU26-A,CALL,10/01/2026,No answer,DAM-4482 Call Script
+1742,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1743,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1746,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1748,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1749,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+1751,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1752,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1753,FLU26-A,Letter,10/06/2026,Returned mail,DAM-4471 Flu Letter EN
+1755,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1757,FLU26-A,Outbound Call,10/01/2026,No answer,DAM-4482 Call Script
+1758,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1759,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+1760,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1764,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1765,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1767,FLU26-A,Outbound Call,10/03/2026,No answer,DAM-4482 Call Script
+1768,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+1770,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1773,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1775,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+1779,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1780,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1781,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1782,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1783,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1785,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+1786,FLU26-A,phone,10/04/2026,No answer,DAM-4482 Call Script
+1787,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1788,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1791,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+1792,FLU26-A,phone,10/05/2026,Delivered,DAM-4482 Call Script
+1793,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1794,FLU26-A,phone,10/06/2026,Delivered,DAM-4482 Call Script
+1795,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1796,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+1798,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1799,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1801,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1802,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1803,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+1804,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+1805,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1806,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1807,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1808,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1810,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1811,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1812,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1813,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1814,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1815,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1816,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1819,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1821,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1822,FLU26-A,phone,10/04/2026,No answer,DAM-4482 Call Script
+1823,FLU26-A,Outbound Call,10/05/2026,No answer,DAM-4482 Call Script
+1825,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1826,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1827,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1829,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1830,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1832,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1833,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1836,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1838,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1840,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1841,FLU26-A,txt,10/05/2026,Undeliverable,DAM-4480 Flu SMS
+1842,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1844,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1845,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1847,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1848,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1849,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1850,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1851,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1852,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+1853,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1856,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1857,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+1858,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1859,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+1860,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1862,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1863,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1865,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1866,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1867,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1868,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1869,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+1870,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+1871,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1872,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+1873,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+1874,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1876,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1877,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+1881,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1882,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1883,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+1884,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+1885,FLU26-A,CALL,10/02/2026,No answer,DAM-4482 Call Script
+1886,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1887,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1888,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1890,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1891,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1892,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+1893,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1896,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1899,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1900,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+1903,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+1905,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1906,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+1908,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+1909,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1912,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1913,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1914,FLU26-A,CALL,10/05/2026,No answer,DAM-4482 Call Script
+1915,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1916,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1917,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1918,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1919,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1920,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+1921,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1925,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1926,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+1927,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1929,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1930,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1931,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1932,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1934,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+1935,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+1936,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+1937,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1938,FLU26-A,phone,10/04/2026,No answer,DAM-4482 Call Script
+1941,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1942,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+1943,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1944,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1949,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+1950,FLU26-A,phone,10/07/2026,No answer,DAM-4482 Call Script
+1951,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+1952,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1953,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+1954,FLU26-A,Letter,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+1956,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+1957,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+1958,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1959,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1961,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+1962,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1964,FLU26-A,mail - letter,10/01/2026,Returned mail,DAM-4471 Flu Letter EN
+1965,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+1968,FLU26-A,CALL,10/01/2026,No answer,DAM-4482 Call Script
+1969,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+1970,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+1971,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+1972,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+1974,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+1975,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1977,FLU26-A,Letter,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+1978,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1979,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+1980,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+1981,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1983,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+1984,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1985,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1986,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+1987,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+1988,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+1990,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+1992,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+1996,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+1997,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2000,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2002,FLU26-A,Outbound Call,10/05/2026,No answer,DAM-4482 Call Script
+2003,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2004,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+2006,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+2007,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+2008,FLU26-A,phone,10/04/2026,Delivered,DAM-4482 Call Script
+2009,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2011,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2012,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+2013,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+2014,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2016,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2017,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2018,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2019,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2020,FLU26-A,Text,10/03/2026,Undeliverable,DAM-4480 Flu SMS
+2022,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2025,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+2026,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2028,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2029,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+2032,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+2033,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+2034,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2036,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2037,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2038,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2039,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2041,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+2042,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2043,FLU26-A,SMS,10/05/2026,Delivered,DAM-4480 Flu SMS
+2045,FLU26-A,phone,10/06/2026,Delivered,DAM-4482 Call Script
+2046,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+2047,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2048,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+2049,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2050,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+2051,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+2052,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+2054,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+2055,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2056,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+2057,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2058,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2059,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2060,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2061,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2062,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2065,FLU26-A,phone,10/03/2026,Delivered,DAM-4482 Call Script
+2066,FLU26-A,CALL,10/05/2026,Delivered,DAM-4482 Call Script
+2067,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2068,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+2069,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+2071,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2072,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2073,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2075,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+2076,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2077,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2078,FLU26-A,SMS,10/07/2026,Undeliverable,DAM-4480 Flu SMS
+2079,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+2081,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+2082,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2084,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+2085,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2088,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2089,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+2091,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2092,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+2093,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+2094,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2095,FLU26-A,LTR,10/05/2026,Returned mail,DAM-4471 Flu Letter EN
+2097,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+2098,FLU26-A,Outbound Call,10/05/2026,Delivered,DAM-4482 Call Script
+2101,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2102,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+2103,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2104,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2106,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+2107,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+2108,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+2109,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2110,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+2111,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2112,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2113,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2114,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2115,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+2116,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2117,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+2119,FLU26-A,mail - letter,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+2120,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+2121,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2122,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2123,FLU26-A,Text,10/07/2026,Undeliverable,DAM-4480 Flu SMS
+2124,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2125,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2126,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+2128,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2129,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2130,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2131,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+2132,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+2135,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2136,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+2137,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+2139,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2140,FLU26-A,Outbound Call,10/06/2026,No answer,DAM-4482 Call Script
+2141,FLU26-A,CALL,10/03/2026,Delivered,DAM-4482 Call Script
+2145,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+2146,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+2148,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2149,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+2151,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2152,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2153,FLU26-A,mail - letter,10/03/2026,Returned mail,DAM-4471 Flu Letter EN
+2154,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2158,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2159,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2160,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2162,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+2163,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2164,FLU26-A,SMS,10/07/2026,Undeliverable,DAM-4480 Flu SMS
+2165,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2168,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2169,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2170,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2171,FLU26-A,Text,10/07/2026,Delivered,DAM-4480 Flu SMS
+2174,FLU26-A,phone,10/03/2026,No answer,DAM-4482 Call Script
+2175,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2176,FLU26-A,txt,10/01/2026,Delivered,DAM-4480 Flu SMS
+2177,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+2178,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2179,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2180,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+2181,FLU26-A,SMS,10/07/2026,Undeliverable,DAM-4480 Flu SMS
+2183,FLU26-A,Outbound Call,10/05/2026,No answer,DAM-4482 Call Script
+2185,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2186,FLU26-A,phone,10/02/2026,Delivered,DAM-4482 Call Script
+2189,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2190,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+2191,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2192,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2194,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+2195,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2196,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2197,FLU26-A,phone,10/03/2026,No answer,DAM-4482 Call Script
+2198,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2199,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+2200,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2201,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+2202,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2203,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2204,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+2206,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2207,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+2210,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2211,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2212,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2213,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2214,FLU26-A,CALL,10/01/2026,Delivered,DAM-4482 Call Script
+2217,FLU26-A,phone,10/03/2026,No answer,DAM-4482 Call Script
+2218,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2220,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2221,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2222,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+2224,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2225,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2226,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2227,FLU26-A,CALL,10/02/2026,Delivered,DAM-4482 Call Script
+2228,FLU26-A,CALL,10/06/2026,No answer,DAM-4482 Call Script
+2229,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+2230,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+2231,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+2232,FLU26-A,LTR,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2233,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2236,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2237,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+2238,FLU26-A,Outbound Call,10/04/2026,Delivered,DAM-4482 Call Script
+2239,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2240,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2242,FLU26-A,txt,10/06/2026,Delivered,DAM-4480 Flu SMS
+2245,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+2247,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+2248,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+2250,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2251,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2252,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2253,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2254,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2255,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2256,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2259,FLU26-A,Text,10/06/2026,Delivered,DAM-4480 Flu SMS
+2260,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2261,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2262,FLU26-A,LTR,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2265,FLU26-A,mail - letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2267,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2270,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+2271,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+2273,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2274,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2275,FLU26-A,Outbound Call,10/03/2026,Delivered,DAM-4482 Call Script
+2276,FLU26-A,SMS,10/03/2026,Undeliverable,DAM-4480 Flu SMS
+2277,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2278,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+2279,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+2280,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2282,FLU26-A,phone,10/07/2026,Delivered,DAM-4482 Call Script
+2283,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+2284,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2285,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2286,FLU26-A,phone,10/03/2026,No answer,DAM-4482 Call Script
+2289,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2290,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2291,FLU26-A,mail - letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2292,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+2294,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+2295,FLU26-A,LTR,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2296,FLU26-A,Outbound Call,10/07/2026,No answer,DAM-4482 Call Script
+2299,FLU26-A,Outbound Call,10/07/2026,Delivered,DAM-4482 Call Script
+2300,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2301,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+2302,FLU26-A,phone,10/01/2026,No answer,DAM-4482 Call Script
+2304,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2305,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+2307,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2308,FLU26-A,Text,10/06/2026,Undeliverable,DAM-4480 Flu SMS
+2309,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2311,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2313,FLU26-A,Outbound Call,10/06/2026,Delivered,DAM-4482 Call Script
+2314,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+2315,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2316,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+2317,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2318,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+2319,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2320,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2321,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2322,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+2323,FLU26-A,SMS,10/06/2026,Delivered,DAM-4480 Flu SMS
+2324,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2326,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2327,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+2328,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2329,FLU26-A,Letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2330,FLU26-A,Letter,10/01/2026,Delivered,DAM-4471 Flu Letter EN
+2332,FLU26-A,txt,10/04/2026,Delivered,DAM-4480 Flu SMS
+2334,FLU26-A,SMS,10/03/2026,Delivered,DAM-4480 Flu SMS
+2335,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+2336,FLU26-A,Letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2337,FLU26-A,mail - letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2338,FLU26-A,Letter,10/06/2026,Delivered,DAM-4471 Flu Letter EN
+2340,FLU26-A,Letter,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2341,FLU26-A,Outbound Call,10/02/2026,No answer,DAM-4482 Call Script
+2342,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2343,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2344,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2345,FLU26-A,CALL,10/04/2026,Delivered,DAM-4482 Call Script
+2346,FLU26-A,phone,10/06/2026,No answer,DAM-4482 Call Script
+2347,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+2349,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2350,FLU26-A,LTR,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2351,FLU26-A,phone,10/07/2026,No answer,DAM-4482 Call Script
+2352,FLU26-A,Outbound Call,10/02/2026,Delivered,DAM-4482 Call Script
+2354,FLU26-A,txt,10/02/2026,Delivered,DAM-4480 Flu SMS
+2355,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2356,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2357,FLU26-A,Text,10/03/2026,Delivered,DAM-4480 Flu SMS
+2359,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2360,FLU26-A,txt,10/05/2026,Delivered,DAM-4480 Flu SMS
+2361,FLU26-A,Letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2363,FLU26-A,Text,10/05/2026,Delivered,DAM-4480 Flu SMS
+2365,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+2366,FLU26-A,LTR,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2368,FLU26-A,Outbound Call,10/04/2026,No answer,DAM-4482 Call Script
+2369,FLU26-A,mail - letter,10/02/2026,Delivered,DAM-4471 Flu Letter EN
+2370,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+2371,FLU26-A,mail - letter,10/07/2026,Returned mail,DAM-4471 Flu Letter EN
+2372,FLU26-A,mail - letter,10/04/2026,Delivered,DAM-4471 Flu Letter EN
+2373,FLU26-A,Text,10/04/2026,Delivered,DAM-4480 Flu SMS
+2374,FLU26-A,Text,10/01/2026,Delivered,DAM-4480 Flu SMS
+2375,FLU26-A,mail - letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2377,FLU26-A,Outbound Call,10/05/2026,No answer,DAM-4482 Call Script
+2378,FLU26-A,Letter,10/05/2026,Delivered,DAM-4471 Flu Letter EN
+2379,FLU26-A,SMS,10/02/2026,Delivered,DAM-4480 Flu SMS
+2381,FLU26-A,LTR,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2382,FLU26-A,SMS,10/07/2026,Delivered,DAM-4480 Flu SMS
+2383,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2384,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2385,FLU26-A,CALL,10/03/2026,No answer,DAM-4482 Call Script
+2386,FLU26-A,SMS,10/01/2026,Delivered,DAM-4480 Flu SMS
+2387,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2388,FLU26-A,CALL,10/06/2026,Delivered,DAM-4482 Call Script
+2389,FLU26-A,SMS,10/04/2026,Delivered,DAM-4480 Flu SMS
+2390,FLU26-A,phone,10/05/2026,No answer,DAM-4482 Call Script
+2391,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS
+2392,FLU26-A,txt,10/03/2026,Delivered,DAM-4480 Flu SMS
+2393,FLU26-A,LTR,10/03/2026,Delivered,DAM-4471 Flu Letter EN
+2394,FLU26-A,mail - letter,10/07/2026,Delivered,DAM-4471 Flu Letter EN
+2395,FLU26-A,phone,10/01/2026,Delivered,DAM-4482 Call Script
+2396,FLU26-A,txt,10/07/2026,Delivered,DAM-4480 Flu SMS
+2400,FLU26-A,Text,10/02/2026,Delivered,DAM-4480 Flu SMS

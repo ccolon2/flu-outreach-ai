@@ -1,0 +1,43 @@
+{
+  "source_type": "claims",
+  "skip_lines": 0,
+  "drop_rows_where": null,
+  "summary": "Medical and pharmacy claims; flu shots are identified by their vaccine procedure (CPT) codes.",
+  "columns": {
+    "member_id": {
+      "from": "MEMBER_NBR",
+      "transform": "member_id_digits",
+      "params": {
+        "example": "000847-A -> 847"
+      }
+    },
+    "service_date": {
+      "from": "SVC_DT",
+      "transform": "date",
+      "params": {
+        "formats": [
+          "%Y%m%d"
+        ]
+      }
+    },
+    "procedure_code": {
+      "from": "PROC_CD",
+      "transform": "keep",
+      "params": {
+        "flu_vaccine_codes": [
+          "90686",
+          "90688",
+          "90674",
+          "90682",
+          "90694"
+        ]
+      }
+    }
+  },
+  "issues": [
+    "Member ID has a '-A' suffix and a third ID format.",
+    "Most rows are not flu shots - filter on flu vaccine procedure codes.",
+    "Dates are compact YYYYMMDD."
+  ],
+  "generated_by": "Claude (saved run)"
+}

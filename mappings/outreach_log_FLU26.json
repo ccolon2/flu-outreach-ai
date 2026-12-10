@@ -1,0 +1,67 @@
+{
+  "source_type": "outreach",
+  "skip_lines": 0,
+  "drop_rows_where": null,
+  "summary": "Campaign tool send log for the FLU26-A flu reminder campaign.",
+  "columns": {
+    "member_id": {
+      "from": "mbr_id",
+      "transform": "member_id_digits",
+      "params": {
+        "example": "1 -> 1"
+      }
+    },
+    "campaign": {
+      "from": "campaign",
+      "transform": "keep",
+      "params": {}
+    },
+    "channel": {
+      "from": "chnl",
+      "transform": "channel_normalize",
+      "params": {
+        "map": {
+          "Letter": "Letter",
+          "LTR": "Letter",
+          "mail - letter": "Letter",
+          "SMS": "Text",
+          "Text": "Text",
+          "txt": "Text",
+          "Outbound Call": "Call",
+          "CALL": "Call",
+          "phone": "Call"
+        }
+      }
+    },
+    "sent_date": {
+      "from": "sent_dt",
+      "transform": "date",
+      "params": {
+        "formats": [
+          "%m/%d/%Y"
+        ]
+      }
+    },
+    "delivered": {
+      "from": "delivery_status",
+      "transform": "delivered_flag",
+      "params": {
+        "delivered_values": [
+          "Delivered"
+        ]
+      }
+    },
+    "asset_id": {
+      "from": "asset_id",
+      "transform": "keep",
+      "params": {}
+    }
+  },
+  "issues": [
+    "Channel is spelled 9 different ways for 3 real channels.",
+    "Member IDs have no 'CS-' prefix and no leading zeros, so they won't match the CRM as-is.",
+    "'Returned mail', 'Undeliverable' and 'No answer' mean the member never got the message.",
+    "asset_id links each send to the letter/script in the digital asset library."
+  ],
+  "generated_by": "Claude (saved run)"
+}

@@ -1,0 +1,2401 @@
+member_id,region,age_group,language,channel,group,got_flu_shot,shot_date
+1,Toledo,18-34,English,Text,Reached,False,
+2,Columbus,65+,English,Letter,Reached,False,
+3,Dayton,50-64,Somali,Text,Reached,False,
+4,Columbus,50-64,Spanish,Letter,Reached,False,
+5,Dayton,65+,Spanish,Text,Reached,False,
+6,Columbus,18-34,English,Letter,Reached,True,2026-10-19
+7,Dayton,65+,English,Letter,Reached,False,
+8,Columbus,65+,English,Text,Reached,True,2026-10-29
+9,Dayton,50-64,English,Text,Reached,False,
+10,Dayton,18-34,Spanish,Call,Reached,False,
+11,Dayton,18-34,English,None,Not contacted,False,
+12,Toledo,18-34,Somali,None,Not contacted,False,
+13,Cleveland,65+,Somali,None,Not contacted,False,
+14,Dayton,35-49,English,Letter,Reached,False,
+15,Columbus,18-34,English,Text,Reached,False,
+16,Toledo,65+,English,Text,Reached,True,2026-10-12
+17,Toledo,65+,Spanish,Letter,Reached,True,2026-10-06
+18,Cleveland,35-49,English,Letter,Reached,False,
+19,Cincinnati,18-34,English,Letter,Reached,False,
+20,Columbus,65+,Spanish,None,Not contacted,False,
+21,Cincinnati,50-64,Spanish,Letter,Reached,False,
+22,Toledo,18-34,English,Text,Reached,False,
+23,Cleveland,18-34,English,Letter,Reached,False,
+24,Columbus,50-64,English,Letter,Not reached,True,2026-10-06
+25,Cincinnati,50-64,English,Text,Reached,False,
+26,Dayton,65+,Somali,Text,Reached,False,
+27,Dayton,50-64,Spanish,Text,Reached,False,
+28,Toledo,18-34,Somali,Letter,Reached,True,2026-10-19
+29,Cincinnati,18-34,English,Letter,Reached,True,2026-11-26
+30,Toledo,35-49,English,Call,Reached,False,2026-10-06
+31,Cleveland,50-64,Spanish,Text,Reached,False,
+32,Columbus,50-64,English,Letter,Reached,False,
+33,Cleveland,35-49,English,Letter,Reached,False,
+34,Cleveland,65+,English,Letter,Not reached,False,
+35,Cincinnati,65+,English,None,Not contacted,False,
+36,Columbus,18-34,Somali,Letter,Reached,False,
+37,Cincinnati,35-49,English,None,Not contacted,False,
+38,Cincinnati,35-49,English,None,Not contacted,False,
+39,Toledo,18-34,English,Letter,Reached,False,
+40,Toledo,18-34,English,None,Not contacted,False,
+41,Toledo,65+,English,Letter,Reached,False,
+42,Cincinnati,35-49,English,Text,Reached,True,2026-11-01
+43,Cincinnati,35-49,Spanish,Letter,Reached,False,
+44,Toledo,35-49,English,Letter,Reached,False,
+45,Cincinnati,65+,Spanish,Letter,Reached,True,2026-11-15
+46,Dayton,35-49,English,None,Not contacted,False,
+47,Toledo,65+,English,Text,Reached,True,2026-10-26
+48,Cincinnati,18-34,English,Text,Reached,False,
+49,Cincinnati,65+,Unknown,Text,Reached,False,
+50,Columbus,50-64,Unknown,Letter,Reached,False,
+51,Toledo,35-49,English,None,Not contacted,False,
+52,Dayton,65+,English,Letter,Reached,False,
+53,Columbus,65+,English,Letter,Reached,True,2026-11-08
+54,Columbus,65+,English,Call,Reached,False,
+55,Cleveland,50-64,English,Text,Reached,False,
+56,Cleveland,65+,English,Letter,Reached,False,
+57,Dayton,35-49,English,None,Not contacted,False,
+58,Columbus,35-49,English,Call,Not reached,False,
+59,Cleveland,50-64,English,Text,Reached,False,
+60,Columbus,18-34,English,None,Not contacted,False,
+61,Toledo,18-34,Spanish,Letter,Not reached,False,
+62,Cleveland,18-34,English,None,Not contacted,True,2026-11-27
+63,Dayton,65+,Spanish,None,Not contacted,False,
+64,Columbus,35-49,English,None,Not contacted,False,
+65,Cincinnati,65+,English,Letter,Reached,False,
+66,Cleveland,65+,Somali,Letter,Reached,False,
+67,Dayton,50-64,English,Text,Reached,True,2026-10-09
+68,Toledo,18-34,Somali,Letter,Reached,False,
+69,Cincinnati,18-34,English,Text,Reached,False,
+70,Cleveland,18-34,English,Text,Reached,False,
+71,Cleveland,50-64,English,Letter,Reached,False,
+72,Dayton,18-34,English,None,Not contacted,False,
+73,Cincinnati,50-64,English,Call,Not reached,False,
+74,Dayton,35-49,English,Text,Reached,False,
+75,Cincinnati,35-49,Spanish,Letter,Reached,False,
+76,Dayton,18-34,Spanish,Call,Reached,False,
+77,Cincinnati,65+,English,Text,Not reached,False,
+78,Toledo,18-34,English,Letter,Reached,False,
+79,Toledo,18-34,English,None,Not contacted,True,2026-10-29
+80,Columbus,50-64,English,Text,Reached,False,
+81,Cleveland,35-49,English,None,Not contacted,False,
+82,Toledo,18-34,Spanish,Text,Reached,False,
+83,Toledo,35-49,English,Letter,Reached,False,
+84,Columbus,50-64,English,Text,Reached,False,
+85,Toledo,65+,English,Call,Not reached,False,
+86,Toledo,35-49,English,Text,Reached,True,2026-11-22
+87,Dayton,50-64,English,Letter,Reached,False,
+88,Cleveland,18-34,Spanish,None,Not contacted,True,2026-11-22
+89,Cleveland,35-49,English,Call,Reached,True,2026-11-06
+90,Cincinnati,50-64,English,Letter,Reached,False,
+91,Toledo,35-49,English,Text,Reached,False,
+92,Cincinnati,65+,English,Text,Reached,True,2026-11-01
+93,Cincinnati,18-34,Spanish,Letter,Reached,False,
+94,Toledo,18-34,English,Letter,Reached,True,2026-10-14
+95,Toledo,18-34,English,Letter,Reached,False,
+96,Dayton,18-34,English,Text,Reached,False,
+97,Cincinnati,65+,English,Letter,Reached,False,
+98,Columbus,65+,English,Letter,Reached,True,2026-10-10
+99,Toledo,65+,English,None,Not contacted,False,
+100,Dayton,18-34,English,Letter,Reached,False,
+101,Cincinnati,18-34,English,Letter,Reached,False,
+102,Cleveland,50-64,English,None,Not contacted,False,
+103,Columbus,50-64,Unknown,Text,Reached,False,
+104,Dayton,18-34,English,Call,Reached,False,
+105,Cincinnati,65+,English,Text,Reached,True,2026-11-25
+106,Toledo,65+,English,Text,Reached,True,2026-11-05
+107,Cleveland,18-34,English,Call,Reached,False,
+108,Cleveland,18-34,English,None,Not contacted,False,
+109,Cleveland,18-34,English,Text,Reached,False,
+110,Columbus,50-64,English,Letter,Reached,False,
+111,Dayton,65+,English,Text,Reached,False,
+112,Toledo,35-49,English,None,Not contacted,False,
+113,Columbus,50-64,English,Call,Not reached,False,
+114,Cincinnati,18-34,English,Text,Reached,False,
+115,Toledo,50-64,English,Letter,Reached,False,
+116,Toledo,35-49,English,Text,Reached,False,
+117,Columbus,50-64,Spanish,Letter,Reached,False,
+118,Columbus,18-34,English,Letter,Reached,False,
+119,Cleveland,18-34,English,None,Not contacted,False,
+120,Dayton,18-34,English,None,Not contacted,False,
+121,Cincinnati,65+,English,Letter,Reached,False,
+122,Columbus,18-34,English,Letter,Reached,False,
+123,Cleveland,50-64,Unknown,Call,Reached,False,
+124,Cleveland,18-34,English,Text,Reached,True,2026-11-12
+125,Dayton,65+,English,Letter,Reached,False,
+126,Toledo,65+,English,Text,Reached,False,
+127,Dayton,35-49,Spanish,Call,Reached,False,
+128,Dayton,50-64,English,Text,Reached,False,
+129,Columbus,50-64,English,None,Not contacted,False,
+130,Cincinnati,50-64,Spanish,Text,Reached,False,
+131,Columbus,18-34,English,Text,Reached,False,
+132,Cincinnati,18-34,English,None,Not contacted,True,2026-10-06
+133,Dayton,18-34,English,None,Not contacted,False,
+134,Dayton,35-49,English,Call,Reached,True,2026-10-13
+135,Columbus,18-34,English,None,Not contacted,True,2026-10-08
+136,Columbus,18-34,Unknown,None,Not contacted,False,
+137,Cleveland,18-34,English,Call,Not reached,False,
+138,Toledo,65+,Spanish,Letter,Reached,False,
+139,Toledo,35-49,Unknown,Text,Reached,True,2026-10-11
+140,Dayton,35-49,English,None,Not contacted,False,
+141,Cincinnati,18-34,English,None,Not contacted,False,
+142,Dayton,35-49,English,Call,Reached,False,
+143,Cincinnati,35-49,English,Letter,Reached,False,
+144,Columbus,65+,Somali,None,Not contacted,False,
+145,Columbus,35-49,English,Letter,Reached,False,
+146,Toledo,18-34,Somali,None,Not contacted,True,2026-10-19
+147,Cincinnati,65+,Spanish,Letter,Reached,False,
+148,Dayton,35-49,English,None,Not contacted,False,
+149,Cincinnati,65+,English,None,Not contacted,True,2026-10-31
+150,Cleveland,65+,English,Text,Reached,False,
+151,Columbus,18-34,English,Letter,Reached,False,
+152,Cincinnati,18-34,English,None,Not contacted,False,
+153,Toledo,35-49,English,Letter,Reached,False,
+154,Cincinnati,18-34,English,Letter,Reached,False,
+155,Cincinnati,18-34,Spanish,Letter,Reached,False,
+156,Cleveland,35-49,English,Text,Reached,True,2026-10-26
+157,Dayton,35-49,English,Letter,Not reached,False,
+158,Cincinnati,50-64,English,Letter,Reached,False,
+159,Cincinnati,18-34,English,Letter,Not reached,False,
+160,Columbus,65+,English,None,Not contacted,False,
+161,Cincinnati,50-64,English,None,Not contacted,False,
+162,Columbus,35-49,English,Letter,Reached,False,
+163,Columbus,50-64,English,Text,Reached,False,
+164,Toledo,65+,Spanish,None,Not contacted,False,
+165,Cleveland,18-34,English,Text,Not reached,False,
+166,Dayton,65+,English,None,Not contacted,False,
+167,Toledo,65+,English,Call,Reached,True,2026-10-15
+168,Cleveland,65+,Somali,None,Not contacted,False,
+169,Dayton,35-49,Unknown,Letter,Reached,True,2026-11-28
+170,Cincinnati,65+,English,Text,Reached,False,
+171,Dayton,50-64,English,Call,Not reached,False,
+172,Dayton,18-34,English,Call,Not reached,False,
+173,Cleveland,65+,Spanish,Text,Reached,True,2026-10-07
+174,Cleveland,35-49,English,Letter,Reached,False,
+175,Columbus,50-64,English,None,Not contacted,False,
+176,Columbus,65+,Unknown,None,Not contacted,True,2026-11-09
+177,Cincinnati,65+,English,None,Not contacted,False,
+178,Columbus,50-64,English,None,Not contacted,False,
+179,Cleveland,65+,Spanish,Text,Reached,False,
+180,Toledo,65+,English,Text,Reached,False,
+181,Dayton,50-64,English,Text,Reached,False,
+182,Toledo,18-34,English,Call,Reached,False,
+183,Columbus,18-34,English,None,Not contacted,False,
+184,Toledo,35-49,English,Letter,Reached,False,
+185,Columbus,35-49,English,Call,Reached,False,
+186,Cleveland,50-64,English,Letter,Reached,False,
+187,Columbus,18-34,English,None,Not contacted,False,
+188,Dayton,50-64,English,Text,Reached,False,
+189,Cincinnati,18-34,English,Letter,Reached,False,
+190,Columbus,65+,English,Call,Not reached,False,
+191,Cleveland,50-64,English,None,Not contacted,False,
+192,Columbus,50-64,English,Letter,Reached,False,
+193,Cincinnati,35-49,English,Call,Reached,False,
+194,Columbus,50-64,Unknown,Call,Reached,False,
+195,Dayton,65+,English,Text,Reached,False,
+196,Columbus,50-64,English,Call,Not reached,False,
+197,Toledo,65+,English,Letter,Reached,False,
+198,Cleveland,65+,English,None,Not contacted,True,2026-10-05
+199,Columbus,18-34,English,Letter,Not reached,False,
+200,Cincinnati,65+,English,None,Not contacted,False,
+201,Cleveland,65+,English,Call,Not reached,False,
+202,Cincinnati,50-64,English,Text,Reached,False,
+203,Cleveland,50-64,English,Call,Not reached,False,
+204,Cincinnati,65+,English,Letter,Reached,False,
+205,Cleveland,65+,Spanish,Text,Reached,False,
+206,Cincinnati,35-49,English,Call,Reached,True,2026-11-14
+207,Cleveland,65+,English,None,Not contacted,False,
+208,Columbus,50-64,Spanish,None,Not contacted,False,
+209,Cleveland,50-64,English,None,Not contacted,False,
+210,Dayton,35-49,English,None,Not contacted,False,
+211,Columbus,35-49,English,Letter,Reached,True,2026-10-26
+212,Cleveland,35-49,English,None,Not contacted,False,
+213,Cleveland,50-64,Unknown,None,Not contacted,False,
+214,Columbus,50-64,Spanish,None,Not contacted,False,
+215,Cincinnati,50-64,English,Letter,Reached,False,
+216,Cleveland,50-64,English,Letter,Reached,False,
+217,Cleveland,65+,English,None,Not contacted,False,
+218,Columbus,65+,English,None,Not contacted,False,
+219,Columbus,18-34,English,Letter,Reached,False,
+220,Dayton,35-49,English,None,Not contacted,False,
+221,Cleveland,18-34,English,Letter,Reached,False,
+222,Cincinnati,65+,English,Letter,Reached,True,2026-10-21
+223,Dayton,35-49,Somali,Letter,Reached,False,
+224,Toledo,35-49,Spanish,Letter,Reached,True,2026-11-01
+225,Dayton,35-49,English,None,Not contacted,True,2026-11-16
+226,Toledo,65+,English,Call,Reached,True,2026-11-30
+227,Columbus,65+,English,Text,Reached,True,2026-11-10
+228,Dayton,35-49,English,Text,Reached,False,
+229,Cincinnati,50-64,English,None,Not contacted,True,2026-11-09
+230,Cincinnati,35-49,English,Letter,Reached,False,
+231,Columbus,35-49,English,Text,Reached,True,2026-10-18
+232,Dayton,50-64,English,Letter,Reached,True,2026-10-14
+233,Columbus,65+,English,Text,Reached,False,
+234,Cleveland,65+,English,None,Not contacted,True,2026-10-11
+235,Dayton,35-49,English,Text,Reached,False,
+236,Columbus,65+,English,Letter,Reached,False,
+237,Dayton,18-34,English,Call,Not reached,False,
+238,Cincinnati,18-34,English,Letter,Reached,False,
+239,Dayton,50-64,Somali,Letter,Reached,False,
+240,Toledo,18-34,Spanish,None,Not contacted,True,2026-10-09
+241,Columbus,50-64,English,Letter,Reached,False,
+242,Cleveland,65+,English,None,Not contacted,False,
+243,Cincinnati,18-34,Unknown,Letter,Reached,False,
+244,Cincinnati,50-64,Spanish,Call,Reached,True,2026-11-29
+245,Toledo,65+,English,None,Not contacted,False,
+246,Toledo,35-49,Spanish,Text,Reached,False,
+247,Cleveland,18-34,Spanish,Letter,Reached,False,
+248,Dayton,18-34,Spanish,Call,Reached,False,
+249,Toledo,65+,English,Call,Not reached,False,
+250,Dayton,35-49,English,Letter,Reached,False,
+251,Cleveland,65+,Unknown,Letter,Reached,True,2026-11-12
+252,Columbus,35-49,Spanish,None,Not contacted,False,
+253,Cincinnati,65+,Somali,Text,Reached,True,2026-10-06
+254,Dayton,65+,English,Call,Reached,False,
+255,Columbus,50-64,Unknown,Text,Reached,True,2026-10-30
+256,Cleveland,35-49,English,None,Not contacted,False,
+257,Columbus,35-49,English,None,Not contacted,False,
+258,Cleveland,35-49,English,Letter,Reached,False,
+259,Dayton,18-34,English,None,Not contacted,False,
+260,Cleveland,50-64,Somali,Text,Reached,False,
+261,Columbus,65+,English,Call,Reached,True,2026-11-27
+262,Dayton,18-34,English,Letter,Reached,False,
+263,Columbus,50-64,English,Letter,Not reached,False,
+264,Columbus,50-64,Spanish,Letter,Reached,True,2026-11-06
+265,Columbus,65+,Spanish,Text,Reached,True,2026-10-12
+266,Columbus,18-34,English,Letter,Not reached,True,2026-11-10
+267,Columbus,65+,English,Letter,Reached,False,
+268,Cincinnati,65+,English,None,Not contacted,False,
+269,Columbus,18-34,English,Text,Reached,True,2026-10-31
+270,Dayton,65+,English,None,Not contacted,True,2026-11-13
+271,Toledo,50-64,English,Text,Reached,False,
+272,Cincinnati,18-34,English,Text,Reached,False,
+273,Dayton,50-64,English,None,Not contacted,False,
+274,Toledo,65+,English,Letter,Reached,True,2026-10-20
+275,Cincinnati,18-34,Spanish,Text,Reached,True,2026-10-11
+276,Cincinnati,18-34,English,None,Not contacted,False,
+277,Cleveland,65+,Spanish,Letter,Not reached,True,2026-10-31
+278,Columbus,18-34,English,Call,Not reached,False,
+279,Cincinnati,35-49,Spanish,Text,Reached,True,2026-11-21
+280,Dayton,35-49,English,Text,Reached,False,
+281,Columbus,18-34,English,Text,Not reached,False,
+282,Cleveland,65+,English,Letter,Reached,True,2026-10-28
+283,Dayton,65+,Unknown,Letter,Reached,False,
+284,Toledo,50-64,English,Call,Not reached,False,
+285,Cleveland,35-49,English,Text,Reached,True,2026-11-06
+286,Cincinnati,35-49,English,Letter,Reached,False,
+287,Cincinnati,35-49,English,Call,Not reached,False,
+288,Columbus,35-49,English,Text,Reached,False,
+289,Cincinnati,35-49,English,None,Not contacted,False,
+290,Toledo,35-49,English,Text,Reached,False,
+291,Toledo,65+,English,Letter,Reached,False,
+292,Toledo,65+,English,Call,Reached,False,
+293,Cincinnati,18-34,English,Letter,Reached,False,
+294,Cleveland,18-34,English,Letter,Reached,False,
+295,Cleveland,65+,Unknown,Text,Reached,False,
+296,Toledo,18-34,English,Letter,Reached,False,
+297,Cincinnati,35-49,English,Letter,Reached,False,
+298,Dayton,50-64,Spanish,Call,Reached,False,
+299,Columbus,35-49,English,Call,Not reached,False,
+300,Cincinnati,18-34,English,Letter,Reached,True,2026-10-05
+301,Toledo,50-64,Unknown,None,Not contacted,True,2026-11-13
+302,Dayton,18-34,English,Letter,Reached,True,2026-11-24
+303,Cincinnati,65+,Somali,Call,Reached,True,2026-11-27
+304,Toledo,18-34,English,Letter,Reached,True,2026-11-18
+305,Cincinnati,50-64,Somali,Call,Reached,True,2026-11-17
+306,Cleveland,65+,English,None,Not contacted,True,2026-10-25
+307,Toledo,65+,English,None,Not contacted,False,
+308,Cincinnati,18-34,English,Letter,Reached,False,
+309,Dayton,18-34,English,Letter,Reached,True,2026-10-26
+310,Cincinnati,65+,English,Call,Reached,False,
+311,Cincinnati,65+,English,None,Not contacted,False,
+312,Toledo,50-64,English,Call,Reached,False,
+313,Columbus,35-49,English,Letter,Not reached,False,
+314,Columbus,18-34,English,Letter,Reached,False,
+315,Cleveland,35-49,Spanish,Letter,Reached,False,
+316,Cincinnati,65+,English,None,Not contacted,False,
+317,Dayton,65+,English,Letter,Reached,False,
+318,Cleveland,50-64,English,Letter,Reached,True,2026-10-14
+319,Cincinnati,65+,Spanish,Text,Reached,False,
+320,Cleveland,50-64,English,None,Not contacted,False,
+321,Cincinnati,50-64,English,Letter,Reached,True,2026-10-26
+322,Toledo,18-34,English,Text,Reached,True,2026-11-23
+323,Cleveland,50-64,English,Letter,Reached,False,
+324,Cleveland,50-64,English,None,Not contacted,False,
+325,Columbus,50-64,English,Text,Reached,True,2026-10-09
+326,Cincinnati,35-49,English,Letter,Reached,True,2026-11-05
+327,Toledo,35-49,English,None,Not contacted,False,
+328,Dayton,50-64,Unknown,Letter,Reached,False,
+329,Columbus,65+,English,Call,Reached,True,2026-10-10
+330,Columbus,65+,English,Letter,Reached,True,2026-10-16
+331,Columbus,65+,English,None,Not contacted,True,2026-11-01
+332,Cincinnati,35-49,English,Text,Reached,False,
+333,Dayton,65+,Somali,None,Not contacted,False,
+334,Cincinnati,50-64,English,Text,Reached,True,2026-10-05
+335,Cleveland,18-34,Unknown,Letter,Reached,True,2026-11-17
+336,Cleveland,18-34,Spanish,Text,Reached,True,2026-11-24
+337,Dayton,65+,English,None,Not contacted,True,2026-10-06
+338,Columbus,65+,Unknown,Letter,Reached,True,2026-11-08
+339,Dayton,65+,English,Call,Not reached,False,
+340,Cincinnati,18-34,English,Text,Reached,False,
+341,Cincinnati,50-64,Spanish,None,Not contacted,True,2026-11-10
+342,Toledo,35-49,Spanish,Call,Reached,False,
+343,Dayton,50-64,English,Text,Reached,False,
+344,Cincinnati,35-49,English,Text,Reached,False,
+345,Dayton,65+,English,Letter,Reached,False,
+346,Cincinnati,18-34,English,Call,Reached,False,
+347,Cleveland,35-49,English,None,Not contacted,False,
+348,Cincinnati,50-64,English,Letter,Reached,True,2026-11-05
+349,Cincinnati,35-49,English,None,Not contacted,False,
+350,Cleveland,35-49,English,Text,Reached,False,
+351,Toledo,50-64,Spanish,Text,Reached,False,
+352,Columbus,18-34,English,Text,Reached,True,2026-11-20
+353,Cincinnati,65+,English,None,Not contacted,False,
+354,Toledo,65+,English,None,Not contacted,False,
+355,Toledo,35-49,Spanish,Call,Reached,False,
+356,Cleveland,35-49,Spanish,None,Not contacted,False,
+357,Dayton,65+,English,Call,Not reached,True,2026-10-08
+358,Columbus,18-34,English,Letter,Not reached,False,
+359,Cincinnati,18-34,English,None,Not contacted,False,
+360,Dayton,65+,English,Call,Not reached,False,
+361,Columbus,65+,English,Call,Reached,True,2026-11-06
+362,Columbus,18-34,English,Text,Reached,True,2026-10-14
+363,Cincinnati,18-34,English,None,Not contacted,True,2026-11-26
+364,Dayton,35-49,English,None,Not contacted,False,
+365,Dayton,50-64,English,Text,Reached,False,
+366,Columbus,18-34,English,Letter,Reached,False,
+367,Cincinnati,35-49,Spanish,Letter,Reached,False,
+368,Cincinnati,35-49,English,None,Not contacted,True,2026-11-06
+369,Cincinnati,18-34,English,Text,Reached,True,2026-10-15
+370,Columbus,35-49,Somali,Call,Not reached,False,
+371,Toledo,50-64,English,Text,Reached,False,
+372,Cincinnati,35-49,English,Text,Not reached,False,
+373,Cleveland,35-49,English,Call,Reached,False,
+374,Dayton,50-64,English,Text,Reached,False,
+375,Toledo,50-64,English,Text,Reached,False,
+376,Cincinnati,50-64,English,Letter,Reached,False,
+377,Cincinnati,35-49,English,Letter,Reached,False,
+378,Cleveland,35-49,Spanish,Letter,Reached,True,2026-10-20
+379,Cleveland,50-64,English,Letter,Reached,False,
+380,Cincinnati,65+,English,None,Not contacted,False,
+381,Toledo,65+,English,Call,Not reached,True,2026-11-20
+382,Cincinnati,18-34,English,Letter,Reached,False,
+383,Columbus,65+,English,Letter,Reached,False,
+384,Dayton,18-34,English,None,Not contacted,False,
+385,Columbus,18-34,English,Letter,Reached,False,
+386,Cleveland,18-34,Spanish,Letter,Reached,False,
+387,Cleveland,35-49,English,None,Not contacted,False,
+388,Dayton,65+,English,None,Not contacted,False,
+389,Dayton,50-64,English,None,Not contacted,False,
+390,Cincinnati,18-34,English,Letter,Reached,False,
+391,Toledo,65+,English,Letter,Reached,True,2026-10-09
+392,Dayton,18-34,English,Text,Reached,False,
+393,Dayton,18-34,Somali,None,Not contacted,False,
+394,Dayton,35-49,English,Letter,Reached,False,
+395,Cleveland,35-49,Unknown,Letter,Reached,False,
+396,Dayton,35-49,Somali,Letter,Reached,False,
+397,Dayton,50-64,Unknown,None,Not contacted,False,
+398,Dayton,50-64,English,None,Not contacted,False,
+399,Columbus,35-49,English,Text,Reached,True,2026-10-09
+400,Toledo,18-34,English,Letter,Reached,True,2026-10-16
+401,Cleveland,50-64,English,Letter,Reached,True,2026-10-11
+402,Dayton,65+,Unknown,Letter,Reached,True,2026-11-20
+403,Columbus,18-34,English,Letter,Reached,False,
+404,Dayton,18-34,English,Letter,Reached,False,
+405,Dayton,50-64,English,Call,Reached,True,2026-10-11
+406,Cincinnati,65+,Spanish,None,Not contacted,True,2026-10-13
+407,Columbus,35-49,English,Text,Reached,True,2026-10-27
+408,Cleveland,18-34,English,Call,Not reached,False,
+409,Columbus,65+,Unknown,Letter,Reached,False,
+410,Columbus,35-49,English,Call,Reached,True,2026-11-02
+411,Columbus,65+,English,Letter,Reached,False,
+412,Cincinnati,35-49,English,Letter,Reached,False,
+413,Cincinnati,35-49,English,Letter,Reached,False,
+414,Toledo,35-49,English,Call,Not reached,True,2026-11-28
+415,Dayton,65+,English,Text,Reached,False,
+416,Cleveland,18-34,English,Letter,Reached,False,
+417,Toledo,50-64,English,Text,Reached,False,
+418,Cleveland,65+,English,Call,Reached,False,
+419,Cincinnati,18-34,English,Letter,Reached,False,
+420,Cleveland,50-64,English,Text,Reached,False,
+421,Toledo,18-34,Spanish,Call,Not reached,False,
+422,Columbus,50-64,English,Text,Reached,False,
+423,Dayton,35-49,English,Call,Reached,False,
+424,Cleveland,35-49,English,None,Not contacted,False,
+425,Toledo,65+,English,Call,Reached,False,
+426,Dayton,65+,Spanish,Letter,Reached,False,
+427,Columbus,50-64,English,None,Not contacted,True,2026-11-03
+428,Cleveland,18-34,English,None,Not contacted,False,
+429,Cincinnati,65+,English,Text,Reached,True,2026-11-07
+430,Toledo,50-64,English,Letter,Reached,True,2026-11-10
+431,Columbus,35-49,English,None,Not contacted,True,2026-11-09
+432,Cleveland,65+,English,Text,Reached,False,
+433,Columbus,35-49,Somali,Letter,Reached,False,
+434,Cincinnati,50-64,Spanish,Text,Reached,False,
+435,Cincinnati,18-34,English,Call,Reached,False,
+436,Cincinnati,50-64,English,Text,Reached,False,
+437,Toledo,50-64,English,None,Not contacted,False,
+438,Cincinnati,35-49,English,None,Not contacted,False,
+439,Columbus,65+,Somali,None,Not contacted,False,
+440,Columbus,18-34,English,None,Not contacted,True,2026-11-10
+441,Cincinnati,18-34,English,Letter,Not reached,False,
+442,Cincinnati,50-64,English,Letter,Not reached,False,
+443,Cincinnati,50-64,English,Letter,Reached,False,
+444,Cleveland,50-64,English,Letter,Reached,False,
+445,Cincinnati,50-64,Spanish,None,Not contacted,False,
+446,Columbus,50-64,English,Letter,Reached,False,
+447,Columbus,18-34,English,Letter,Reached,False,
+448,Columbus,18-34,Somali,None,Not contacted,True,2026-11-15
+449,Cleveland,50-64,Spanish,Call,Reached,False,
+450,Cleveland,35-49,English,Text,Not reached,False,
+451,Cincinnati,65+,Unknown,None,Not contacted,False,
+452,Columbus,18-34,Spanish,Text,Reached,False,
+453,Columbus,35-49,English,Letter,Reached,False,
+454,Dayton,65+,English,Text,Reached,False,
+455,Dayton,50-64,English,Letter,Reached,True,2026-10-12
+456,Dayton,18-34,Unknown,None,Not contacted,False,
+457,Toledo,35-49,English,Letter,Reached,False,
+458,Columbus,35-49,Unknown,Letter,Reached,True,2026-10-04
+459,Columbus,65+,English,Letter,Reached,False,
+460,Dayton,18-34,English,None,Not contacted,False,
+461,Columbus,18-34,Spanish,Letter,Reached,False,
+462,Dayton,35-49,English,None,Not contacted,False,
+463,Toledo,65+,English,Call,Reached,False,
+464,Toledo,50-64,English,Text,Reached,True,2026-10-31
+465,Toledo,65+,English,Letter,Reached,False,
+466,Columbus,18-34,English,Text,Reached,False,
+467,Cincinnati,65+,English,Letter,Reached,True,2026-10-17
+468,Toledo,65+,English,None,Not contacted,True,2026-11-22
+469,Cincinnati,65+,Somali,Call,Reached,False,
+470,Columbus,50-64,English,Letter,Reached,False,
+471,Dayton,18-34,English,None,Not contacted,False,
+472,Dayton,50-64,English,None,Not contacted,False,
+473,Toledo,18-34,English,Text,Reached,False,
+474,Columbus,65+,English,None,Not contacted,False,
+475,Columbus,35-49,English,Text,Reached,False,
+476,Cincinnati,18-34,Spanish,Text,Reached,False,
+477,Dayton,65+,Unknown,Letter,Reached,False,
+478,Columbus,18-34,English,Letter,Reached,False,
+479,Cleveland,65+,English,Call,Reached,False,
+480,Toledo,50-64,English,Letter,Reached,False,
+481,Columbus,35-49,English,Call,Not reached,True,2026-11-15
+482,Dayton,18-34,English,None,Not contacted,True,2026-11-15
+483,Dayton,35-49,English,None,Not contacted,True,2026-10-10
+484,Columbus,35-49,Somali,Call,Reached,True,2026-11-16
+485,Toledo,65+,Spanish,Call,Not reached,False,
+486,Cleveland,50-64,Unknown,None,Not contacted,True,2026-11-24
+487,Columbus,50-64,English,Call,Reached,True,2026-11-14
+488,Columbus,18-34,English,Letter,Reached,False,
+489,Dayton,18-34,English,None,Not contacted,False,
+490,Cincinnati,35-49,English,Text,Reached,False,
+491,Cleveland,18-34,English,Letter,Reached,False,
+492,Dayton,50-64,English,Letter,Reached,True,2026-11-01
+493,Cincinnati,18-34,English,Letter,Reached,False,
+494,Cleveland,35-49,English,Text,Reached,True,2026-11-23
+495,Toledo,65+,English,None,Not contacted,False,
+496,Dayton,35-49,Somali,Text,Reached,False,
+497,Dayton,18-34,English,Letter,Reached,False,
+498,Cleveland,18-34,English,Letter,Reached,False,
+499,Cleveland,50-64,Unknown,Letter,Reached,False,
+500,Cincinnati,65+,English,Letter,Reached,False,
+501,Columbus,18-34,English,Text,Reached,False,
+502,Cincinnati,65+,English,Call,Reached,False,
+503,Cincinnati,50-64,English,None,Not contacted,False,
+504,Cincinnati,50-64,English,None,Not contacted,False,
+505,Columbus,35-49,Unknown,Letter,Reached,True,2026-10-27
+506,Dayton,35-49,English,None,Not contacted,False,
+507,Dayton,18-34,English,Letter,Reached,False,
+508,Dayton,50-64,Spanish,Text,Reached,False,
+509,Dayton,35-49,Spanish,Text,Reached,False,
+510,Dayton,35-49,English,Letter,Reached,True,2026-11-16
+511,Cleveland,18-34,English,Text,Reached,False,
+512,Dayton,18-34,English,Call,Reached,True,2026-11-02
+513,Columbus,50-64,English,Letter,Reached,True,2026-11-01
+514,Cleveland,18-34,English,Text,Reached,False,
+515,Toledo,50-64,Spanish,Text,Reached,True,2026-11-14
+516,Toledo,50-64,Spanish,Letter,Reached,True,2026-10-11
+517,Cincinnati,65+,English,None,Not contacted,False,
+518,Toledo,50-64,English,None,Not contacted,False,
+519,Dayton,35-49,English,Text,Reached,False,
+520,Columbus,35-49,English,Call,Reached,True,2026-11-15
+521,Toledo,18-34,English,Letter,Reached,False,
+522,Cincinnati,50-64,English,None,Not contacted,False,
+523,Columbus,18-34,English,None,Not contacted,False,
+524,Dayton,50-64,Spanish,Call,Reached,True,2026-11-08
+525,Toledo,35-49,English,Call,Reached,False,
+526,Dayton,35-49,English,Call,Not reached,False,
+527,Cleveland,35-49,English,Text,Reached,False,
+528,Cleveland,65+,Unknown,Text,Reached,False,
+529,Cleveland,18-34,English,None,Not contacted,False,
+530,Cleveland,65+,Spanish,Call,Reached,False,
+531,Columbus,65+,English,Letter,Reached,True,2026-10-07
+532,Toledo,65+,Spanish,Text,Reached,False,
+533,Cincinnati,18-34,Somali,None,Not contacted,True,2026-11-07
+534,Dayton,18-34,English,Letter,Reached,False,
+535,Cincinnati,18-34,English,None,Not contacted,False,
+536,Cincinnati,50-64,English,Letter,Reached,False,
+537,Cleveland,35-49,English,Letter,Reached,False,
+538,Toledo,50-64,Somali,Letter,Reached,False,
+539,Cincinnati,65+,Spanish,None,Not contacted,False,
+540,Cleveland,18-34,Somali,Text,Reached,False,
+541,Cincinnati,35-49,English,Text,Reached,False,
+542,Toledo,65+,Somali,Letter,Reached,True,2026-10-19
+543,Cleveland,35-49,English,Letter,Reached,False,
+544,Toledo,18-34,English,Letter,Reached,False,
+545,Cincinnati,65+,English,None,Not contacted,True,2026-11-25
+546,Toledo,35-49,Spanish,Letter,Reached,False,
+547,Dayton,65+,English,None,Not contacted,True,2026-10-24
+548,Cincinnati,50-64,English,None,Not contacted,False,
+549,Cincinnati,65+,Spanish,Letter,Reached,True,2026-11-08
+550,Cleveland,65+,English,Text,Reached,False,
+551,Toledo,65+,English,Text,Reached,True,2026-11-24
+552,Columbus,18-34,English,Letter,Reached,False,
+553,Cleveland,65+,English,Text,Reached,False,
+554,Cleveland,35-49,English,Letter,Reached,False,
+555,Columbus,65+,Somali,Text,Reached,True,2026-11-12
+556,Cleveland,18-34,Spanish,None,Not contacted,False,
+557,Toledo,65+,Spanish,None,Not contacted,True,2026-11-26
+558,Dayton,65+,English,None,Not contacted,False,
+559,Dayton,35-49,English,Call,Not reached,True,2026-10-27
+560,Cincinnati,50-64,English,None,Not contacted,True,2026-11-14
+561,Columbus,65+,English,Text,Reached,False,
+562,Cleveland,18-34,English,Letter,Reached,False,
+563,Dayton,65+,English,None,Not contacted,False,
+564,Columbus,50-64,English,Letter,Reached,True,2026-10-04
+565,Toledo,65+,English,Call,Not reached,True,2026-11-19
+566,Columbus,18-34,English,Text,Reached,False,
+567,Cincinnati,35-49,English,Call,Reached,False,
+568,Cleveland,50-64,Somali,Text,Reached,False,
+569,Cleveland,35-49,English,Text,Reached,False,
+570,Cincinnati,65+,English,Letter,Reached,False,
+571,Cincinnati,65+,Spanish,Text,Reached,False,
+572,Toledo,35-49,English,Text,Reached,False,
+573,Cincinnati,35-49,English,None,Not contacted,False,
+574,Cincinnati,50-64,English,None,Not contacted,False,
+575,Cincinnati,65+,English,Text,Reached,True,2026-11-17
+576,Cleveland,35-49,English,Letter,Reached,True,2026-10-14
+577,Dayton,35-49,Spanish,Text,Reached,True,2026-10-20
+578,Cleveland,18-34,English,None,Not contacted,False,
+579,Columbus,18-34,English,Text,Reached,True,2026-11-23
+580,Toledo,35-49,English,Text,Reached,False,
+581,Columbus,35-49,Spanish,Letter,Reached,False,
+582,Columbus,65+,English,Letter,Reached,False,
+583,Dayton,50-64,English,None,Not contacted,True,2026-10-29
+584,Toledo,35-49,English,None,Not contacted,False,
+585,Cincinnati,18-34,Somali,Text,Reached,False,
+586,Toledo,35-49,English,Text,Reached,False,
+587,Cincinnati,35-49,English,None,Not contacted,False,
+588,Toledo,65+,English,Letter,Not reached,True,2026-11-13
+589,Dayton,18-34,English,Text,Reached,False,
+590,Dayton,18-34,English,Letter,Not reached,False,
+591,Dayton,35-49,English,None,Not contacted,False,
+592,Dayton,65+,English,None,Not contacted,True,2026-11-17
+593,Dayton,65+,English,Text,Reached,True,2026-10-30
+594,Toledo,35-49,Somali,Letter,Reached,True,2026-10-12
+595,Cleveland,35-49,English,Text,Reached,False,
+596,Cincinnati,50-64,English,Letter,Reached,False,
+597,Dayton,35-49,English,Letter,Reached,True,2026-11-09
+598,Toledo,35-49,English,Text,Reached,False,
+599,Cleveland,65+,English,None,Not contacted,False,
+600,Toledo,65+,Unknown,Letter,Reached,False,
+601,Cleveland,65+,Spanish,None,Not contacted,True,2026-11-11
+602,Cincinnati,35-49,English,Text,Reached,True,2026-11-13
+603,Cleveland,18-34,English,Text,Reached,True,2026-11-27
+604,Cleveland,65+,Spanish,Letter,Not reached,True,2026-10-11
+605,Cincinnati,18-34,English,None,Not contacted,False,
+606,Toledo,35-49,English,Letter,Not reached,True,2026-11-25
+607,Toledo,50-64,English,Letter,Reached,True,2026-10-07
+608,Cleveland,50-64,English,Letter,Not reached,False,
+609,Cleveland,35-49,English,Letter,Reached,True,2026-11-25
+610,Cleveland,18-34,English,Text,Reached,False,
+611,Dayton,50-64,Somali,None,Not contacted,False,
+612,Cincinnati,35-49,English,None,Not contacted,False,
+613,Cleveland,65+,English,Letter,Reached,False,
+614,Dayton,50-64,Somali,Letter,Reached,False,
+615,Columbus,50-64,English,Letter,Reached,True,2026-11-29
+616,Columbus,35-49,English,Text,Reached,False,
+617,Toledo,18-34,English,Text,Reached,True,2026-11-09
+618,Columbus,50-64,English,Call,Reached,False,
+619,Cleveland,18-34,English,Text,Reached,False,
+620,Toledo,35-49,English,Text,Reached,False,
+621,Cincinnati,65+,Spanish,Letter,Reached,False,
+622,Cleveland,35-49,English,Letter,Reached,True,2026-11-08
+623,Toledo,50-64,English,Letter,Reached,False,
+624,Columbus,50-64,English,Letter,Reached,True,2026-11-17
+625,Columbus,65+,English,Text,Reached,False,
+626,Columbus,65+,Somali,Text,Reached,True,2026-11-08
+627,Dayton,18-34,English,Letter,Reached,True,2026-10-18
+628,Columbus,35-49,English,None,Not contacted,False,
+629,Columbus,65+,English,Call,Reached,True,2026-11-29
+630,Dayton,65+,Somali,Text,Reached,False,
+631,Columbus,50-64,English,Letter,Reached,False,
+632,Columbus,65+,English,Letter,Not reached,False,
+633,Cincinnati,35-49,English,Call,Reached,False,
+634,Cleveland,35-49,Spanish,Letter,Reached,False,
+635,Columbus,65+,English,Letter,Reached,False,
+636,Columbus,65+,English,None,Not contacted,True,2026-11-21
+637,Cleveland,35-49,Spanish,Text,Reached,False,
+638,Dayton,50-64,English,None,Not contacted,False,
+639,Cleveland,50-64,English,Letter,Reached,False,
+640,Toledo,18-34,English,Text,Reached,False,
+641,Cincinnati,18-34,Spanish,Letter,Reached,False,
+642,Toledo,50-64,English,Letter,Reached,False,2026-10-05
+643,Cincinnati,18-34,English,None,Not contacted,False,
+644,Toledo,35-49,English,Text,Reached,False,
+645,Columbus,35-49,English,None,Not contacted,False,
+646,Toledo,50-64,English,None,Not contacted,False,
+647,Cincinnati,35-49,English,None,Not contacted,False,
+648,Cincinnati,50-64,English,Text,Reached,True,2026-10-13
+649,Cincinnati,65+,Spanish,Call,Reached,False,
+650,Columbus,18-34,English,None,Not contacted,False,
+651,Toledo,35-49,Somali,None,Not contacted,False,
+652,Cincinnati,50-64,English,Text,Reached,False,
+653,Dayton,35-49,English,Call,Reached,True,2026-11-07
+654,Columbus,50-64,Spanish,Call,Not reached,False,
+655,Cleveland,65+,English,Call,Reached,True,2026-11-06
+656,Columbus,18-34,English,Letter,Reached,True,2026-10-04
+657,Columbus,50-64,English,Letter,Not reached,True,2026-11-23
+658,Toledo,18-34,English,Letter,Reached,True,2026-11-28
+659,Toledo,18-34,English,Call,Reached,False,
+660,Cleveland,18-34,English,Text,Reached,True,2026-10-31
+661,Dayton,18-34,English,Letter,Reached,True,2026-11-30
+662,Cleveland,35-49,English,Letter,Reached,True,2026-10-30
+663,Cincinnati,50-64,English,Text,Reached,False,
+664,Toledo,18-34,Unknown,None,Not contacted,False,
+665,Dayton,65+,English,Letter,Reached,False,
+666,Dayton,65+,English,None,Not contacted,False,
+667,Cleveland,65+,English,None,Not contacted,False,
+668,Dayton,18-34,English,None,Not contacted,False,
+669,Toledo,18-34,English,None,Not contacted,False,
+670,Dayton,65+,English,None,Not contacted,False,
+671,Dayton,65+,Spanish,Letter,Reached,False,
+672,Dayton,18-34,English,None,Not contacted,False,
+673,Cleveland,50-64,English,Letter,Reached,False,
+674,Cleveland,35-49,English,Letter,Reached,True,2026-10-06
+675,Cleveland,50-64,English,Text,Reached,False,
+676,Dayton,18-34,English,None,Not contacted,False,
+677,Dayton,35-49,Spanish,None,Not contacted,False,
+678,Cincinnati,65+,English,Call,Not reached,False,
+679,Columbus,18-34,English,Text,Reached,False,
+680,Dayton,18-34,English,Letter,Reached,False,
+681,Cleveland,50-64,English,None,Not contacted,False,
+682,Cleveland,65+,Spanish,Call,Not reached,True,2026-10-05
+683,Columbus,65+,English,None,Not contacted,False,
+684,Cincinnati,65+,English,None,Not contacted,False,
+685,Cleveland,50-64,English,Text,Reached,False,
+686,Cincinnati,18-34,English,Letter,Reached,False,
+687,Toledo,50-64,English,None,Not contacted,True,2026-11-25
+688,Cincinnati,65+,English,Letter,Reached,False,
+689,Cleveland,35-49,Spanish,Letter,Reached,False,
+690,Cleveland,50-64,English,Text,Reached,False,
+691,Toledo,18-34,English,None,Not contacted,False,
+692,Dayton,18-34,English,Call,Reached,False,
+693,Cleveland,50-64,English,None,Not contacted,False,
+694,Columbus,65+,English,None,Not contacted,False,
+695,Dayton,18-34,English,None,Not contacted,False,
+696,Cincinnati,50-64,Spanish,Text,Reached,False,
+697,Cincinnati,65+,English,Letter,Reached,False,
+698,Toledo,18-34,English,None,Not contacted,False,
+699,Cincinnati,65+,English,Text,Reached,True,2026-10-13
+700,Cincinnati,50-64,English,Call,Not reached,False,
+701,Cincinnati,35-49,English,Letter,Reached,False,
+702,Cleveland,18-34,English,None,Not contacted,False,
+703,Dayton,65+,English,Letter,Reached,True,2026-11-19
+704,Dayton,50-64,Spanish,None,Not contacted,True,2026-11-25
+705,Cleveland,50-64,English,Letter,Reached,False,
+706,Toledo,18-34,English,None,Not contacted,False,
+707,Toledo,18-34,English,Text,Reached,False,
+708,Dayton,50-64,English,None,Not contacted,True,2026-10-27
+709,Dayton,35-49,English,Letter,Reached,True,2026-11-29
+710,Cleveland,65+,English,Call,Not reached,False,
+711,Dayton,65+,English,None,Not contacted,False,
+712,Columbus,50-64,English,Text,Reached,False,
+713,Dayton,50-64,English,Letter,Reached,True,2026-10-11
+714,Toledo,50-64,Spanish,None,Not contacted,False,
+715,Cincinnati,18-34,Spanish,Text,Reached,False,
+716,Dayton,35-49,English,None,Not contacted,False,
+717,Columbus,35-49,English,Letter,Reached,False,
+718,Toledo,18-34,Unknown,None,Not contacted,False,
+719,Columbus,35-49,English,Letter,Reached,False,
+720,Dayton,35-49,Unknown,None,Not contacted,True,2026-11-28
+721,Toledo,50-64,English,None,Not contacted,False,
+722,Toledo,18-34,English,None,Not contacted,False,
+723,Dayton,18-34,Spanish,None,Not contacted,False,
+724,Cincinnati,50-64,Spanish,None,Not contacted,False,
+725,Columbus,50-64,English,Call,Reached,True,2026-10-08
+726,Cincinnati,35-49,Spanish,Text,Not reached,False,
+727,Toledo,18-34,English,Letter,Not reached,False,
+728,Toledo,35-49,Spanish,Text,Reached,True,2026-11-09
+729,Dayton,35-49,English,None,Not contacted,False,
+730,Dayton,50-64,English,Letter,Reached,False,
+731,Cleveland,18-34,Somali,Text,Reached,False,
+732,Columbus,35-49,Unknown,Text,Reached,True,2026-10-25
+733,Cincinnati,50-64,Spanish,Letter,Reached,False,
+734,Cincinnati,50-64,English,None,Not contacted,False,
+735,Columbus,65+,English,Call,Reached,True,2026-11-28
+736,Cincinnati,65+,English,Text,Reached,False,
+737,Columbus,35-49,Spanish,None,Not contacted,False,
+738,Toledo,18-34,English,Call,Not reached,True,2026-10-26
+739,Cleveland,35-49,English,None,Not contacted,False,
+740,Toledo,50-64,English,None,Not contacted,False,
+741,Dayton,65+,English,Call,Reached,False,
+742,Dayton,35-49,English,None,Not contacted,False,
+743,Columbus,50-64,English,None,Not contacted,False,
+744,Cleveland,35-49,English,Call,Not reached,True,2026-10-04
+745,Toledo,35-49,English,Letter,Reached,False,
+746,Dayton,35-49,Unknown,Text,Reached,False,
+747,Dayton,50-64,English,None,Not contacted,False,
+748,Dayton,65+,English,Call,Not reached,False,
+749,Columbus,50-64,English,None,Not contacted,True,2026-10-10
+750,Columbus,50-64,English,Letter,Reached,True,2026-10-19
+751,Cincinnati,18-34,Somali,Letter,Reached,False,
+752,Columbus,65+,English,Letter,Reached,False,
+753,Cincinnati,50-64,English,Letter,Reached,False,
+754,Dayton,35-49,Somali,Letter,Reached,False,
+755,Toledo,35-49,Spanish,Text,Reached,True,2026-11-06
+756,Toledo,50-64,English,Text,Reached,False,
+757,Toledo,50-64,English,Letter,Reached,True,2026-10-21
+758,Cleveland,50-64,Somali,Letter,Reached,False,
+759,Cincinnati,50-64,Spanish,Call,Reached,True,2026-11-24
+760,Cleveland,18-34,English,Letter,Reached,False,
+761,Columbus,35-49,English,None,Not contacted,False,
+762,Cincinnati,18-34,Spanish,Letter,Reached,False,
+763,Dayton,35-49,English,Letter,Reached,False,
+764,Dayton,50-64,English,Text,Reached,True,2026-11-18
+765,Cleveland,50-64,English,Text,Reached,True,2026-10-08
+766,Columbus,35-49,English,Text,Reached,True,2026-11-17
+767,Cincinnati,65+,English,Text,Reached,True,2026-11-10
+768,Dayton,50-64,English,None,Not contacted,False,
+769,Cincinnati,50-64,English,None,Not contacted,False,
+770,Columbus,18-34,English,Text,Reached,False,
+771,Cleveland,65+,English,Letter,Reached,False,
+772,Toledo,18-34,English,Call,Reached,True,2026-11-03
+773,Dayton,50-64,English,Text,Reached,True,2026-10-26
+774,Toledo,50-64,English,Call,Not reached,False,
+775,Columbus,65+,English,Letter,Reached,True,2026-11-17
+776,Dayton,65+,English,Call,Reached,False,
+777,Cleveland,35-49,English,None,Not contacted,False,
+778,Cleveland,65+,English,Letter,Not reached,False,
+779,Cleveland,50-64,English,None,Not contacted,False,
+780,Cleveland,65+,Somali,Letter,Not reached,False,
+781,Cleveland,18-34,English,Text,Reached,True,2026-11-12
+782,Columbus,35-49,English,Text,Reached,False,
+783,Toledo,65+,English,None,Not contacted,True,2026-10-17
+784,Cleveland,18-34,English,Letter,Reached,True,2026-11-15
+785,Cincinnati,18-34,English,None,Not contacted,False,
+786,Dayton,18-34,Spanish,None,Not contacted,False,
+787,Toledo,65+,English,None,Not contacted,False,
+788,Toledo,18-34,English,Letter,Reached,True,2026-10-17
+789,Dayton,65+,English,Call,Not reached,False,
+790,Cleveland,35-49,Unknown,None,Not contacted,False,
+791,Dayton,35-49,English,None,Not contacted,False,
+792,Toledo,35-49,Spanish,Call,Reached,False,
+793,Dayton,65+,English,Letter,Reached,False,
+794,Dayton,65+,English,None,Not contacted,True,2026-11-30
+795,Columbus,18-34,Somali,None,Not contacted,False,
+796,Dayton,50-64,Somali,Text,Reached,False,
+797,Toledo,18-34,Unknown,None,Not contacted,False,
+798,Cincinnati,50-64,English,Letter,Reached,False,
+799,Cleveland,65+,English,Letter,Reached,True,2026-11-19
+800,Cleveland,35-49,Unknown,Letter,Not reached,True,2026-11-28
+801,Columbus,35-49,English,Text,Reached,False,
+802,Columbus,65+,English,Call,Not reached,False,
+803,Dayton,50-64,English,None,Not contacted,False,
+804,Columbus,65+,English,None,Not contacted,False,
+805,Dayton,18-34,English,Letter,Reached,False,
+806,Toledo,18-34,English,Call,Not reached,False,
+807,Cleveland,65+,English,Text,Reached,True,2026-10-14
+808,Toledo,35-49,Spanish,Call,Reached,False,
+809,Toledo,50-64,English,None,Not contacted,False,
+810,Toledo,65+,Spanish,None,Not contacted,True,2026-11-08
+811,Cincinnati,50-64,English,Letter,Reached,True,2026-11-21
+812,Cincinnati,35-49,Spanish,Call,Reached,False,
+813,Columbus,18-34,English,Letter,Reached,False,
+814,Columbus,50-64,English,Call,Not reached,False,
+815,Columbus,18-34,Somali,None,Not contacted,False,
+816,Cleveland,18-34,Unknown,Letter,Reached,False,
+817,Toledo,65+,English,Call,Reached,False,
+818,Columbus,35-49,English,None,Not contacted,False,
+819,Dayton,50-64,English,Letter,Reached,False,
+820,Columbus,35-49,English,Text,Reached,False,
+821,Cleveland,50-64,English,None,Not contacted,False,
+822,Toledo,50-64,English,Call,Not reached,False,
+823,Cleveland,18-34,English,Letter,Reached,False,
+824,Cincinnati,50-64,English,None,Not contacted,False,
+825,Columbus,35-49,English,Letter,Reached,True,2026-11-06
+826,Dayton,18-34,English,Letter,Reached,False,
+827,Columbus,35-49,Unknown,Text,Reached,True,2026-11-02
+828,Columbus,18-34,English,None,Not contacted,False,
+829,Dayton,18-34,English,Text,Reached,True,2026-10-18
+830,Cincinnati,65+,English,Call,Reached,False,
+831,Toledo,18-34,English,None,Not contacted,False,
+832,Dayton,35-49,English,None,Not contacted,False,
+833,Cleveland,35-49,English,Text,Reached,False,
+834,Cincinnati,65+,English,Text,Reached,False,
+835,Cincinnati,50-64,English,None,Not contacted,False,
+836,Cincinnati,35-49,English,Letter,Not reached,False,
+837,Cincinnati,65+,English,None,Not contacted,False,
+838,Cleveland,35-49,English,Letter,Reached,False,
+839,Cleveland,35-49,Unknown,None,Not contacted,True,2026-11-02
+840,Cleveland,65+,English,None,Not contacted,False,
+841,Dayton,35-49,Somali,Letter,Reached,False,
+842,Columbus,50-64,Spanish,Call,Not reached,False,
+843,Cleveland,50-64,Unknown,Letter,Reached,True,2026-11-24
+844,Cincinnati,50-64,English,Letter,Reached,False,
+845,Cincinnati,18-34,Somali,Letter,Reached,False,
+846,Cincinnati,35-49,English,Text,Reached,False,
+847,Dayton,35-49,English,Text,Reached,False,
+848,Toledo,35-49,English,Call,Reached,False,
+849,Cincinnati,65+,English,None,Not contacted,False,
+850,Dayton,35-49,English,Letter,Reached,False,
+851,Dayton,35-49,English,Text,Reached,False,
+852,Columbus,35-49,English,None,Not contacted,False,
+853,Cleveland,35-49,English,None,Not contacted,True,2026-11-04
+854,Toledo,65+,English,Letter,Not reached,False,
+855,Cincinnati,50-64,English,None,Not contacted,False,
+856,Toledo,18-34,Spanish,None,Not contacted,False,
+857,Cleveland,18-34,English,Letter,Reached,False,
+858,Columbus,35-49,English,Call,Reached,False,2026-10-06
+859,Cleveland,35-49,English,Call,Reached,False,
+860,Dayton,18-34,English,Letter,Reached,False,
+861,Cincinnati,18-34,English,Letter,Reached,False,
+862,Dayton,18-34,English,None,Not contacted,False,
+863,Dayton,35-49,English,Text,Reached,False,
+864,Toledo,18-34,Spanish,None,Not contacted,False,
+865,Toledo,65+,English,Call,Reached,True,2026-11-16
+866,Columbus,18-34,English,None,Not contacted,False,
+867,Toledo,35-49,English,None,Not contacted,False,
+868,Toledo,35-49,English,Letter,Reached,False,
+869,Cincinnati,65+,English,Letter,Reached,True,2026-10-05
+870,Cleveland,50-64,English,None,Not contacted,False,
+871,Columbus,65+,Spanish,Call,Reached,True,2026-10-11
+872,Dayton,65+,English,None,Not contacted,True,2026-10-30
+873,Toledo,18-34,Somali,Text,Reached,False,
+874,Toledo,65+,English,Text,Reached,False,
+875,Cincinnati,50-64,English,Call,Reached,True,2026-11-09
+876,Cleveland,35-49,English,Call,Reached,False,
+877,Toledo,50-64,English,Letter,Reached,False,
+878,Toledo,35-49,Spanish,None,Not contacted,True,2026-10-22
+879,Cincinnati,50-64,English,Letter,Reached,False,
+880,Cleveland,65+,English,Text,Reached,False,
+881,Dayton,65+,Spanish,None,Not contacted,False,
+882,Dayton,35-49,English,None,Not contacted,False,
+883,Dayton,35-49,Spanish,Call,Reached,True,2026-11-14
+884,Cincinnati,50-64,English,Letter,Reached,False,
+885,Cincinnati,35-49,Spanish,Text,Reached,False,
+886,Cleveland,35-49,English,Letter,Not reached,False,
+887,Columbus,35-49,Unknown,Letter,Reached,False,
+888,Dayton,18-34,English,Letter,Reached,True,2026-11-13
+889,Cincinnati,50-64,English,Call,Not reached,False,
+890,Dayton,65+,English,Letter,Reached,False,
+891,Toledo,50-64,English,Text,Reached,True,2026-11-13
+892,Cincinnati,65+,English,Letter,Not reached,True,2026-11-12
+893,Cincinnati,35-49,English,Letter,Reached,False,
+894,Dayton,65+,English,Text,Reached,False,
+895,Columbus,50-64,Unknown,Text,Not reached,False,
+896,Cleveland,35-49,English,Letter,Reached,True,2026-10-05
+897,Columbus,50-64,English,Text,Reached,False,
+898,Dayton,50-64,English,None,Not contacted,False,
+899,Cincinnati,65+,English,Text,Reached,False,
+900,Dayton,18-34,Unknown,Text,Reached,False,
+901,Cleveland,50-64,English,None,Not contacted,True,2026-10-21
+902,Cincinnati,50-64,English,Call,Reached,True,2026-11-06
+903,Toledo,65+,English,Call,Not reached,False,
+904,Toledo,18-34,English,Text,Reached,False,
+905,Cincinnati,35-49,Spanish,Letter,Reached,True,2026-11-07
+906,Cincinnati,18-34,Somali,Letter,Reached,False,
+907,Dayton,35-49,English,Text,Reached,True,2026-10-30
+908,Cleveland,65+,English,Letter,Reached,False,
+909,Toledo,35-49,Unknown,None,Not contacted,False,
+910,Cleveland,65+,English,Letter,Reached,True,2026-11-28
+911,Toledo,50-64,Spanish,Text,Reached,True,2026-10-21
+912,Dayton,18-34,English,Letter,Reached,False,
+913,Columbus,35-49,English,Letter,Reached,False,
+914,Dayton,18-34,English,Text,Reached,False,
+915,Columbus,50-64,Spanish,None,Not contacted,False,
+916,Toledo,50-64,English,None,Not contacted,False,
+917,Dayton,18-34,English,Text,Reached,False,
+918,Dayton,50-64,English,Text,Reached,False,
+919,Toledo,35-49,English,None,Not contacted,False,
+920,Toledo,35-49,English,Letter,Reached,False,
+921,Columbus,35-49,English,Text,Not reached,True,2026-11-18
+922,Columbus,35-49,Somali,Letter,Reached,False,
+923,Cincinnati,18-34,Spanish,Text,Reached,False,
+924,Toledo,18-34,English,Call,Not reached,False,
+925,Cleveland,50-64,English,Letter,Reached,False,
+926,Dayton,35-49,English,Call,Not reached,False,
+927,Cleveland,35-49,English,None,Not contacted,False,
+928,Cleveland,35-49,English,Call,Reached,True,2026-11-08
+929,Dayton,18-34,English,None,Not contacted,False,
+930,Cincinnati,65+,English,Letter,Reached,False,
+931,Toledo,35-49,English,Call,Reached,False,
+932,Cleveland,65+,Unknown,Letter,Not reached,False,
+933,Toledo,35-49,English,Text,Reached,False,
+934,Dayton,50-64,English,None,Not contacted,False,
+935,Cleveland,50-64,English,Call,Reached,False,
+936,Dayton,50-64,English,Text,Reached,True,2026-10-27
+937,Cleveland,65+,English,Letter,Reached,False,
+938,Cincinnati,35-49,English,None,Not contacted,False,
+939,Cincinnati,18-34,English,None,Not contacted,False,
+940,Cleveland,65+,English,Letter,Reached,False,
+941,Cleveland,50-64,English,Letter,Reached,False,
+942,Toledo,35-49,Somali,Letter,Reached,False,
+943,Toledo,65+,English,Text,Not reached,False,
+944,Cincinnati,65+,English,Letter,Reached,True,2026-11-16
+945,Cincinnati,50-64,English,Text,Reached,False,
+946,Columbus,18-34,English,Text,Not reached,False,
+947,Cincinnati,18-34,English,None,Not contacted,True,2026-11-22
+948,Dayton,18-34,Somali,Text,Not reached,False,
+949,Dayton,65+,Spanish,Letter,Reached,True,2026-10-22
+950,Dayton,50-64,English,None,Not contacted,False,
+951,Columbus,18-34,Unknown,Letter,Not reached,False,
+952,Toledo,18-34,English,None,Not contacted,False,
+953,Cleveland,35-49,English,Call,Not reached,True,2026-11-25
+954,Toledo,50-64,English,Letter,Reached,False,
+955,Cleveland,65+,English,Call,Reached,False,
+956,Cincinnati,65+,Somali,None,Not contacted,False,
+957,Dayton,65+,English,Letter,Reached,True,2026-10-18
+958,Cleveland,50-64,Spanish,Letter,Reached,False,
+959,Cincinnati,50-64,English,None,Not contacted,False,
+960,Dayton,18-34,English,Text,Reached,True,2026-10-11
+961,Columbus,35-49,English,Letter,Reached,True,2026-11-22
+962,Columbus,18-34,Spanish,None,Not contacted,False,
+963,Cleveland,50-64,Spanish,Text,Reached,False,
+964,Cleveland,50-64,English,Text,Reached,True,2026-11-01
+965,Dayton,18-34,English,Letter,Reached,False,
+966,Cleveland,18-34,English,None,Not contacted,False,
+967,Cleveland,50-64,English,Text,Reached,False,
+968,Cleveland,35-49,English,Text,Reached,False,
+969,Cincinnati,50-64,English,None,Not contacted,False,
+970,Cincinnati,50-64,English,Letter,Reached,True,2026-10-12
+971,Cincinnati,35-49,Unknown,Letter,Reached,False,
+972,Columbus,35-49,English,None,Not contacted,False,
+973,Cleveland,35-49,English,Letter,Reached,False,
+974,Toledo,35-49,English,Letter,Reached,False,
+975,Cincinnati,50-64,English,Text,Reached,True,2026-11-24
+976,Dayton,50-64,Somali,None,Not contacted,True,2026-10-21
+977,Cleveland,65+,English,Letter,Reached,True,2026-10-29
+978,Dayton,18-34,English,Letter,Not reached,False,
+979,Dayton,50-64,English,Letter,Reached,False,
+980,Cincinnati,35-49,English,Text,Reached,True,2026-10-10
+981,Dayton,18-34,English,None,Not contacted,True,2026-11-07
+982,Dayton,65+,English,Letter,Reached,False,
+983,Cleveland,65+,English,Text,Reached,False,
+984,Cincinnati,35-49,English,Letter,Reached,True,2026-11-17
+985,Cincinnati,18-34,English,Call,Not reached,True,2026-11-30
+986,Dayton,35-49,Spanish,Letter,Reached,False,
+987,Cincinnati,65+,English,None,Not contacted,True,2026-11-07
+988,Cincinnati,35-49,Spanish,None,Not contacted,False,
+989,Toledo,50-64,English,Call,Reached,False,
+990,Cleveland,18-34,English,Letter,Reached,False,
+991,Columbus,50-64,English,None,Not contacted,False,
+992,Cleveland,50-64,English,Text,Reached,False,
+993,Toledo,18-34,English,Call,Not reached,False,
+994,Cleveland,18-34,English,None,Not contacted,False,
+995,Toledo,35-49,English,Letter,Reached,False,
+996,Dayton,35-49,English,Call,Not reached,False,
+997,Columbus,65+,Somali,Text,Reached,False,
+998,Columbus,65+,English,Letter,Reached,False,
+999,Toledo,65+,Unknown,None,Not contacted,False,
+1000,Toledo,18-34,English,Letter,Reached,True,2026-10-04
+1001,Toledo,65+,English,None,Not contacted,True,2026-10-21
+1002,Cincinnati,50-64,English,Letter,Reached,False,
+1003,Dayton,50-64,English,Call,Reached,False,
+1004,Dayton,65+,Unknown,Text,Reached,True,2026-10-15
+1005,Cleveland,18-34,English,None,Not contacted,False,
+1006,Cleveland,18-34,English,Letter,Reached,False,
+1007,Cleveland,35-49,English,Letter,Reached,False,
+1008,Dayton,50-64,English,Text,Reached,False,
+1009,Cincinnati,35-49,English,None,Not contacted,False,
+1010,Toledo,65+,English,Letter,Reached,False,2026-10-04
+1011,Dayton,50-64,English,None,Not contacted,True,2026-10-09
+1012,Columbus,65+,English,None,Not contacted,False,
+1013,Columbus,18-34,Unknown,None,Not contacted,False,
+1014,Dayton,35-49,English,Letter,Reached,False,
+1015,Cincinnati,18-34,English,Letter,Reached,True,2026-11-17
+1016,Cleveland,65+,Somali,Letter,Reached,False,
+1017,Toledo,18-34,Unknown,None,Not contacted,False,
+1018,Cincinnati,65+,English,Text,Reached,True,2026-11-05
+1019,Dayton,35-49,English,Letter,Reached,True,2026-11-01
+1020,Cincinnati,65+,English,Call,Not reached,True,2026-11-20
+1021,Cleveland,18-34,Spanish,Letter,Reached,False,
+1022,Toledo,35-49,English,Text,Reached,False,
+1023,Columbus,18-34,English,Letter,Reached,False,
+1024,Columbus,65+,English,Letter,Not reached,False,
+1025,Cleveland,50-64,English,Text,Reached,False,
+1026,Cincinnati,65+,English,None,Not contacted,False,
+1027,Dayton,65+,English,Letter,Reached,False,
+1028,Cleveland,18-34,Somali,Letter,Reached,False,
+1029,Dayton,50-64,English,Letter,Reached,False,
+1030,Cincinnati,35-49,English,Letter,Reached,True,2026-11-29
+1031,Dayton,18-34,Spanish,None,Not contacted,False,
+1032,Cleveland,35-49,English,None,Not contacted,True,2026-10-27
+1033,Columbus,35-49,English,Letter,Reached,True,2026-11-18
+1034,Toledo,35-49,English,Letter,Reached,False,
+1035,Cincinnati,50-64,English,Text,Not reached,False,
+1036,Columbus,18-34,English,None,Not contacted,False,
+1037,Columbus,18-34,English,Call,Reached,False,
+1038,Columbus,65+,English,None,Not contacted,False,
+1039,Columbus,65+,English,Letter,Reached,False,
+1040,Cleveland,18-34,English,Letter,Reached,False,
+1041,Columbus,35-49,English,None,Not contacted,False,
+1042,Toledo,35-49,English,None,Not contacted,False,
+1043,Columbus,50-64,Spanish,Letter,Reached,False,
+1044,Cleveland,18-34,English,Text,Reached,True,2026-11-28
+1045,Cleveland,35-49,English,Text,Reached,False,
+1046,Cleveland,65+,English,Letter,Reached,False,
+1047,Columbus,18-34,English,Text,Reached,True,2026-11-07
+1048,Cleveland,18-34,English,None,Not contacted,False,
+1049,Cleveland,18-34,English,Text,Reached,False,
+1050,Columbus,50-64,English,Letter,Reached,False,
+1051,Cincinnati,65+,English,Call,Reached,False,
+1052,Cincinnati,18-34,English,Call,Reached,True,2026-10-12
+1053,Columbus,18-34,Unknown,None,Not contacted,True,2026-10-28
+1054,Columbus,65+,English,None,Not contacted,True,2026-11-27
+1055,Dayton,50-64,English,Letter,Reached,False,
+1056,Toledo,65+,English,Call,Not reached,False,
+1057,Cincinnati,50-64,English,Text,Reached,False,
+1058,Cincinnati,35-49,English,Call,Reached,False,
+1059,Toledo,35-49,English,Letter,Reached,False,
+1060,Cincinnati,35-49,English,None,Not contacted,False,
+1061,Dayton,50-64,English,Letter,Reached,False,
+1062,Cincinnati,35-49,English,Letter,Reached,False,
+1063,Cincinnati,50-64,English,Letter,Reached,True,2026-11-15
+1064,Cleveland,65+,English,None,Not contacted,True,2026-11-04
+1065,Cincinnati,50-64,English,None,Not contacted,False,
+1066,Cincinnati,18-34,English,Letter,Reached,False,
+1067,Columbus,35-49,English,Text,Reached,False,
+1068,Toledo,35-49,English,None,Not contacted,True,2026-10-21
+1069,Columbus,35-49,English,None,Not contacted,True,2026-10-28
+1070,Cleveland,35-49,English,None,Not contacted,False,
+1071,Cleveland,65+,Unknown,Letter,Reached,False,
+1072,Columbus,35-49,English,None,Not contacted,False,
+1073,Columbus,50-64,English,Letter,Reached,False,
+1074,Columbus,65+,English,None,Not contacted,True,2026-11-16
+1075,Toledo,18-34,English,Letter,Reached,False,
+1076,Cincinnati,18-34,English,None,Not contacted,True,2026-10-15
+1077,Cleveland,65+,English,None,Not contacted,True,2026-11-10
+1078,Cincinnati,18-34,English,Letter,Reached,True,2026-11-17
+1079,Toledo,35-49,English,Text,Reached,False,
+1080,Columbus,50-64,English,Letter,Reached,False,
+1081,Cincinnati,50-64,Unknown,None,Not contacted,False,
+1082,Toledo,35-49,English,Text,Reached,False,
+1083,Dayton,50-64,English,Letter,Reached,False,
+1084,Cincinnati,18-34,English,Text,Reached,True,2026-11-10
+1085,Dayton,35-49,English,Letter,Reached,False,
+1086,Dayton,65+,English,Call,Not reached,False,
+1087,Columbus,65+,English,Text,Reached,True,2026-11-26
+1088,Cleveland,18-34,English,Letter,Reached,False,
+1089,Columbus,65+,English,Call,Reached,True,2026-10-13
+1090,Dayton,50-64,English,Letter,Reached,False,
+1091,Cincinnati,65+,Unknown,None,Not contacted,False,
+1092,Dayton,50-64,Spanish,None,Not contacted,True,2026-10-26
+1093,Cincinnati,18-34,English,Text,Reached,True,2026-10-11
+1094,Toledo,50-64,English,Letter,Reached,False,
+1095,Toledo,18-34,English,None,Not contacted,False,
+1096,Columbus,50-64,Spanish,Call,Reached,False,
+1097,Dayton,50-64,English,Call,Reached,False,
+1098,Toledo,35-49,English,Call,Reached,False,
+1099,Cincinnati,35-49,English,Letter,Reached,True,2026-10-13
+1100,Cincinnati,50-64,Somali,None,Not contacted,True,2026-10-28
+1101,Cincinnati,65+,English,Text,Reached,False,
+1102,Cincinnati,18-34,English,Text,Reached,False,
+1103,Columbus,18-34,English,Text,Reached,False,
+1104,Cincinnati,65+,English,Text,Reached,True,2026-10-13
+1105,Dayton,65+,Spanish,None,Not contacted,False,
+1106,Columbus,50-64,English,None,Not contacted,False,
+1107,Cleveland,50-64,English,Text,Reached,False,
+1108,Columbus,35-49,English,Text,Reached,True,2026-10-05
+1109,Toledo,35-49,Somali,None,Not contacted,False,
+1110,Toledo,50-64,English,Call,Reached,False,
+1111,Columbus,65+,English,Call,Reached,False,
+1112,Dayton,50-64,English,None,Not contacted,False,
+1113,Columbus,65+,English,None,Not contacted,False,
+1114,Dayton,50-64,English,Call,Reached,False,
+1115,Columbus,50-64,English,Letter,Reached,True,2026-11-20
+1116,Columbus,65+,English,Text,Reached,False,
+1117,Toledo,35-49,Somali,Letter,Reached,False,
+1118,Dayton,65+,Spanish,Text,Reached,False,
+1119,Toledo,18-34,English,Letter,Reached,False,
+1120,Toledo,18-34,English,None,Not contacted,False,
+1121,Dayton,50-64,English,Call,Reached,False,
+1122,Dayton,50-64,English,None,Not contacted,False,
+1123,Dayton,18-34,Somali,Text,Reached,False,
+1124,Cincinnati,35-49,English,Text,Reached,True,2026-10-26
+1125,Toledo,18-34,English,Text,Reached,False,
+1126,Columbus,65+,English,Text,Reached,False,
+1127,Dayton,50-64,English,None,Not contacted,False,
+1128,Toledo,35-49,English,Call,Reached,False,
+1129,Toledo,35-49,English,None,Not contacted,False,
+1130,Cleveland,18-34,English,Text,Reached,True,2026-11-11
+1131,Columbus,65+,Spanish,Letter,Reached,False,
+1132,Toledo,35-49,English,Call,Reached,False,
+1133,Columbus,50-64,English,Letter,Reached,False,
+1134,Cincinnati,35-49,English,Call,Reached,True,2026-11-04
+1135,Cincinnati,65+,English,Text,Reached,False,
+1136,Cincinnati,65+,English,Letter,Reached,False,
+1137,Cleveland,65+,English,Text,Reached,True,2026-10-18
+1138,Columbus,18-34,English,Letter,Reached,False,
+1139,Dayton,50-64,English,None,Not contacted,False,
+1140,Columbus,18-34,English,None,Not contacted,False,
+1141,Cincinnati,65+,English,None,Not contacted,True,2026-10-25
+1142,Cincinnati,18-34,English,Letter,Reached,False,
+1143,Columbus,35-49,Somali,Text,Reached,True,2026-11-14
+1144,Cleveland,65+,English,Text,Reached,False,
+1145,Cleveland,35-49,Unknown,None,Not contacted,False,
+1146,Dayton,50-64,English,Letter,Reached,False,
+1147,Cincinnati,35-49,English,None,Not contacted,False,
+1148,Cincinnati,65+,Spanish,None,Not contacted,True,2026-10-30
+1149,Cleveland,35-49,English,Call,Not reached,True,2026-10-06
+1150,Cleveland,35-49,English,Text,Reached,True,2026-10-22
+1151,Toledo,35-49,English,Text,Reached,True,2026-10-04
+1152,Cleveland,65+,English,Letter,Reached,False,
+1153,Dayton,65+,English,Text,Reached,False,
+1154,Cincinnati,65+,English,Letter,Reached,False,
+1155,Cleveland,18-34,Unknown,Letter,Reached,False,
+1156,Columbus,35-49,English,Call,Reached,True,2026-10-16
+1157,Toledo,35-49,Spanish,Letter,Reached,False,
+1158,Dayton,35-49,English,Text,Reached,False,
+1159,Dayton,35-49,English,None,Not contacted,False,
+1160,Columbus,50-64,English,None,Not contacted,True,2026-11-06
+1161,Cleveland,65+,English,None,Not contacted,False,
+1162,Columbus,35-49,Spanish,None,Not contacted,False,
+1163,Cincinnati,18-34,English,None,Not contacted,True,2026-10-30
+1164,Toledo,18-34,English,Text,Reached,False,
+1165,Toledo,50-64,English,Call,Reached,True,2026-10-15
+1166,Dayton,18-34,English,Call,Reached,True,2026-10-27
+1167,Cincinnati,50-64,English,Call,Reached,True,2026-10-21
+1168,Cincinnati,18-34,English,Text,Reached,False,
+1169,Dayton,65+,Unknown,Letter,Reached,True,2026-10-19
+1170,Cleveland,35-49,English,Letter,Reached,False,
+1171,Columbus,18-34,English,None,Not contacted,False,
+1172,Columbus,65+,English,None,Not contacted,False,
+1173,Toledo,18-34,English,Text,Reached,False,
+1174,Columbus,35-49,English,None,Not contacted,False,
+1175,Cincinnati,18-34,Spanish,Call,Not reached,False,
+1176,Columbus,65+,English,None,Not contacted,True,2026-11-11
+1177,Toledo,65+,Unknown,Call,Not reached,False,
+1178,Dayton,65+,Spanish,Letter,Reached,False,
+1179,Cleveland,18-34,English,None,Not contacted,False,
+1180,Toledo,35-49,English,Text,Reached,False,
+1181,Dayton,65+,English,Call,Not reached,False,
+1182,Columbus,50-64,English,Letter,Reached,False,
+1183,Columbus,35-49,English,Text,Reached,False,
+1184,Cincinnati,35-49,English,Text,Reached,False,
+1185,Cincinnati,65+,English,Call,Not reached,False,
+1186,Dayton,35-49,English,Letter,Reached,True,2026-11-17
+1187,Dayton,35-49,English,None,Not contacted,True,2026-11-15
+1188,Cleveland,35-49,English,Letter,Reached,False,
+1189,Dayton,18-34,Spanish,None,Not contacted,False,
+1190,Columbus,18-34,English,Text,Not reached,False,
+1191,Columbus,65+,Spanish,None,Not contacted,False,
+1192,Toledo,35-49,Unknown,Call,Reached,False,
+1193,Columbus,35-49,Unknown,Letter,Reached,False,
+1194,Dayton,35-49,English,Letter,Not reached,False,
+1195,Columbus,35-49,English,None,Not contacted,True,2026-11-09
+1196,Dayton,35-49,English,Call,Not reached,False,
+1197,Toledo,35-49,English,Letter,Reached,False,
+1198,Cleveland,35-49,English,Letter,Reached,False,
+1199,Columbus,18-34,Spanish,Text,Reached,False,
+1200,Cleveland,18-34,English,Letter,Reached,False,
+1201,Cincinnati,18-34,English,Text,Reached,True,2026-10-22
+1202,Cleveland,35-49,English,Text,Reached,False,
+1203,Columbus,65+,English,None,Not contacted,False,
+1204,Columbus,65+,English,Text,Reached,True,2026-11-10
+1205,Cleveland,35-49,English,None,Not contacted,False,
+1206,Columbus,35-49,Somali,None,Not contacted,True,2026-11-04
+1207,Cincinnati,65+,English,Call,Reached,True,2026-10-06
+1208,Toledo,65+,English,None,Not contacted,False,
+1209,Toledo,50-64,Spanish,None,Not contacted,False,
+1210,Cleveland,18-34,English,None,Not contacted,False,
+1211,Toledo,18-34,English,Call,Reached,False,
+1212,Cincinnati,50-64,Spanish,None,Not contacted,True,2026-11-12
+1213,Columbus,50-64,English,Text,Reached,True,2026-10-28
+1214,Cleveland,50-64,Unknown,Text,Reached,False,
+1215,Cincinnati,65+,English,Letter,Reached,True,2026-10-12
+1216,Dayton,18-34,English,Letter,Reached,False,
+1217,Cleveland,35-49,English,Text,Reached,False,
+1218,Columbus,35-49,English,None,Not contacted,False,
+1219,Toledo,65+,English,Call,Reached,False,
+1220,Toledo,35-49,English,None,Not contacted,False,
+1221,Dayton,65+,English,Letter,Reached,False,
+1222,Cincinnati,18-34,English,Letter,Reached,False,
+1223,Toledo,18-34,English,Text,Not reached,False,
+1224,Cincinnati,35-49,English,Text,Reached,False,
+1225,Columbus,35-49,English,Letter,Reached,True,2026-11-20
+1226,Cincinnati,65+,English,None,Not contacted,False,
+1227,Columbus,65+,English,Text,Reached,False,
+1228,Toledo,65+,English,None,Not contacted,False,
+1229,Cleveland,65+,English,Letter,Reached,False,
+1230,Columbus,50-64,English,None,Not contacted,False,
+1231,Cincinnati,65+,English,Text,Reached,False,
+1232,Toledo,18-34,English,Call,Reached,True,2026-11-06
+1233,Toledo,50-64,English,None,Not contacted,False,
+1234,Toledo,35-49,English,Text,Reached,False,
+1235,Dayton,65+,English,Letter,Reached,False,
+1236,Cincinnati,18-34,English,Letter,Reached,True,2026-10-17
+1237,Cincinnati,35-49,English,None,Not contacted,False,
+1238,Columbus,35-49,English,None,Not contacted,False,
+1239,Cincinnati,35-49,Spanish,Text,Reached,False,
+1240,Cleveland,65+,English,Text,Reached,False,
+1241,Columbus,65+,English,None,Not contacted,True,2026-10-08
+1242,Cleveland,18-34,English,Text,Reached,False,
+1243,Cincinnati,35-49,English,Letter,Reached,False,
+1244,Columbus,18-34,English,Text,Reached,True,2026-11-18
+1245,Cleveland,18-34,English,Letter,Not reached,False,
+1246,Columbus,18-34,English,None,Not contacted,True,2026-11-07
+1247,Cincinnati,35-49,English,None,Not contacted,False,
+1248,Dayton,18-34,English,Letter,Reached,True,2026-10-22
+1249,Dayton,50-64,English,None,Not contacted,True,2026-11-10
+1250,Cincinnati,35-49,English,None,Not contacted,False,
+1251,Dayton,50-64,English,None,Not contacted,False,
+1252,Cleveland,18-34,English,None,Not contacted,False,
+1253,Columbus,35-49,English,Letter,Reached,False,
+1254,Cleveland,35-49,English,Text,Reached,False,
+1255,Dayton,65+,English,Text,Reached,False,
+1256,Toledo,18-34,English,Letter,Reached,True,2026-10-20
+1257,Columbus,35-49,English,Call,Reached,True,2026-11-13
+1258,Toledo,35-49,English,Letter,Reached,False,
+1259,Cleveland,18-34,English,Text,Reached,False,
+1260,Dayton,50-64,Spanish,Call,Not reached,False,
+1261,Cleveland,18-34,English,Text,Reached,True,2026-10-14
+1262,Toledo,50-64,English,Letter,Reached,False,
+1263,Columbus,35-49,English,None,Not contacted,False,
+1264,Cincinnati,65+,English,Text,Reached,False,
+1265,Dayton,35-49,English,Letter,Reached,False,
+1266,Cincinnati,18-34,English,Text,Reached,False,
+1267,Cleveland,65+,English,Call,Reached,True,2026-10-15
+1268,Toledo,35-49,English,Text,Reached,True,2026-10-14
+1269,Dayton,18-34,English,Letter,Not reached,False,
+1270,Cleveland,65+,English,Letter,Reached,False,
+1271,Columbus,65+,English,None,Not contacted,False,
+1272,Columbus,18-34,English,Text,Reached,False,
+1273,Dayton,35-49,Somali,Letter,Reached,False,
+1274,Columbus,18-34,Spanish,Call,Reached,True,2026-10-06
+1275,Toledo,65+,English,Letter,Reached,False,
+1276,Cincinnati,65+,Spanish,Letter,Reached,True,2026-10-20
+1277,Columbus,50-64,English,Letter,Reached,False,
+1278,Cincinnati,65+,Spanish,Letter,Reached,True,2026-10-21
+1279,Columbus,35-49,English,None,Not contacted,False,
+1280,Dayton,65+,Spanish,Text,Reached,False,
+1281,Cleveland,50-64,Spanish,Call,Reached,False,
+1282,Toledo,35-49,English,None,Not contacted,False,
+1283,Cleveland,35-49,English,Letter,Reached,True,2026-11-04
+1284,Cincinnati,65+,English,Letter,Reached,False,
+1285,Columbus,35-49,Spanish,Call,Not reached,False,
+1286,Toledo,35-49,Somali,Letter,Reached,False,
+1287,Dayton,35-49,Spanish,Letter,Reached,True,2026-11-20
+1288,Toledo,65+,English,Call,Reached,True,2026-11-29
+1289,Columbus,50-64,English,Letter,Reached,True,2026-10-07
+1290,Columbus,65+,English,Text,Reached,False,
+1291,Dayton,50-64,Spanish,None,Not contacted,False,
+1292,Columbus,65+,Unknown,Text,Reached,False,
+1293,Toledo,50-64,English,None,Not contacted,False,
+1294,Dayton,65+,English,Letter,Reached,True,2026-10-28
+1295,Columbus,18-34,English,Letter,Reached,True,2026-10-11
+1296,Cleveland,50-64,English,Letter,Reached,False,
+1297,Toledo,50-64,Somali,Text,Reached,True,2026-11-02
+1298,Columbus,50-64,Somali,Letter,Not reached,True,2026-10-31
+1299,Cincinnati,50-64,English,Letter,Reached,False,
+1300,Cleveland,18-34,English,Text,Reached,True,2026-11-30
+1301,Cincinnati,35-49,English,None,Not contacted,True,2026-11-15
+1302,Dayton,18-34,Unknown,None,Not contacted,True,2026-11-08
+1303,Cincinnati,35-49,English,Letter,Reached,False,
+1304,Columbus,65+,English,Letter,Reached,False,
+1305,Dayton,35-49,English,Letter,Reached,False,
+1306,Columbus,18-34,English,Text,Reached,True,2026-10-24
+1307,Cleveland,50-64,Spanish,Text,Reached,True,2026-10-08
+1308,Dayton,50-64,English,Text,Reached,False,
+1309,Toledo,18-34,English,None,Not contacted,False,
+1310,Columbus,35-49,Spanish,Letter,Reached,False,
+1311,Columbus,50-64,Spanish,Letter,Reached,False,
+1312,Cincinnati,35-49,Somali,Call,Reached,False,
+1313,Cleveland,50-64,English,Text,Reached,False,
+1314,Toledo,18-34,English,None,Not contacted,False,
+1315,Cincinnati,18-34,Spanish,None,Not contacted,False,
+1316,Columbus,35-49,Somali,Text,Reached,True,2026-10-26
+1317,Cincinnati,50-64,English,Letter,Reached,True,2026-10-31
+1318,Cincinnati,18-34,English,None,Not contacted,True,2026-11-27
+1319,Toledo,18-34,Unknown,Letter,Reached,True,2026-11-18
+1320,Cleveland,18-34,English,Text,Reached,False,
+1321,Cleveland,50-64,English,None,Not contacted,False,
+1322,Toledo,18-34,English,None,Not contacted,False,
+1323,Columbus,18-34,Spanish,Call,Not reached,False,
+1324,Cincinnati,35-49,English,Text,Reached,False,
+1325,Dayton,50-64,English,Letter,Reached,False,
+1326,Columbus,35-49,English,Text,Reached,False,
+1327,Columbus,18-34,Spanish,Text,Reached,False,
+1328,Toledo,50-64,English,Text,Reached,False,
+1329,Cincinnati,35-49,Spanish,None,Not contacted,False,
+1330,Cincinnati,35-49,English,None,Not contacted,True,2026-10-21
+1331,Cincinnati,35-49,English,None,Not contacted,True,2026-10-28
+1332,Columbus,50-64,English,None,Not contacted,False,
+1333,Cincinnati,65+,English,Text,Not reached,False,
+1334,Cleveland,65+,English,Letter,Reached,True,2026-11-03
+1335,Cleveland,50-64,English,None,Not contacted,False,
+1336,Columbus,18-34,English,Letter,Reached,False,
+1337,Dayton,35-49,English,None,Not contacted,True,2026-10-08
+1338,Toledo,65+,English,Letter,Reached,True,2026-10-24
+1339,Toledo,65+,English,Call,Reached,False,
+1340,Columbus,50-64,English,Text,Reached,False,
+1341,Cleveland,35-49,English,Letter,Reached,True,2026-11-21
+1342,Cincinnati,18-34,English,Letter,Reached,False,
+1343,Cincinnati,65+,English,Letter,Reached,False,
+1344,Dayton,50-64,English,Letter,Reached,True,2026-11-02
+1345,Dayton,50-64,English,Text,Reached,True,2026-10-20
+1346,Columbus,18-34,English,None,Not contacted,True,2026-10-08
+1347,Cleveland,65+,English,None,Not contacted,False,
+1348,Toledo,18-34,English,None,Not contacted,False,
+1349,Cincinnati,18-34,English,Letter,Reached,False,
+1350,Columbus,50-64,English,Text,Reached,False,
+1351,Dayton,18-34,Unknown,None,Not contacted,False,
+1352,Columbus,18-34,English,Letter,Not reached,False,
+1353,Cleveland,18-34,Unknown,Text,Reached,True,2026-11-24
+1354,Toledo,65+,English,Text,Reached,False,
+1355,Columbus,50-64,English,Text,Reached,False,
+1356,Columbus,65+,Unknown,Letter,Reached,False,
+1357,Columbus,18-34,English,Text,Reached,False,
+1358,Dayton,35-49,English,None,Not contacted,True,2026-11-19
+1359,Cleveland,50-64,Spanish,Text,Reached,False,
+1360,Columbus,50-64,Somali,Text,Reached,True,2026-11-14
+1361,Cincinnati,35-49,English,None,Not contacted,False,
+1362,Toledo,18-34,English,Call,Reached,False,
+1363,Toledo,35-49,Unknown,Text,Reached,False,
+1364,Cleveland,50-64,English,Call,Not reached,False,
+1365,Cleveland,18-34,English,Call,Reached,False,
+1366,Cincinnati,50-64,English,Call,Not reached,False,
+1367,Cleveland,65+,English,Call,Reached,True,2026-10-24
+1368,Columbus,50-64,English,None,Not contacted,True,2026-11-16
+1369,Toledo,18-34,English,Letter,Reached,False,
+1370,Dayton,50-64,English,Letter,Reached,True,2026-11-28
+1371,Cincinnati,50-64,English,Call,Reached,True,2026-11-05
+1372,Toledo,18-34,Somali,Text,Reached,True,2026-10-31
+1373,Dayton,65+,English,None,Not contacted,False,
+1374,Cincinnati,18-34,English,None,Not contacted,False,
+1375,Cincinnati,35-49,Somali,Letter,Reached,False,
+1376,Columbus,65+,Spanish,Letter,Reached,False,
+1377,Cincinnati,18-34,English,Letter,Not reached,False,
+1378,Columbus,18-34,Unknown,Letter,Reached,False,
+1379,Cincinnati,65+,Somali,Call,Not reached,False,
+1380,Cincinnati,18-34,Spanish,Letter,Reached,True,2026-10-15
+1381,Dayton,50-64,Somali,Letter,Reached,True,2026-10-30
+1382,Dayton,65+,English,Text,Reached,False,
+1383,Columbus,18-34,English,None,Not contacted,False,
+1384,Dayton,18-34,English,None,Not contacted,True,2026-11-21
+1385,Toledo,65+,English,Letter,Reached,False,
+1386,Cleveland,18-34,English,Call,Reached,True,2026-11-23
+1387,Columbus,50-64,English,None,Not contacted,False,
+1388,Columbus,35-49,English,Letter,Reached,False,
+1389,Toledo,18-34,English,None,Not contacted,False,
+1390,Cincinnati,18-34,English,None,Not contacted,False,
+1391,Dayton,65+,English,Letter,Reached,False,
+1392,Dayton,50-64,English,Letter,Reached,True,2026-11-27
+1393,Dayton,18-34,English,Text,Reached,False,
+1394,Columbus,65+,Spanish,Letter,Reached,False,
+1395,Toledo,65+,English,Text,Reached,False,
+1396,Cincinnati,35-49,English,Letter,Not reached,False,
+1397,Cincinnati,35-49,English,None,Not contacted,False,
+1398,Cleveland,65+,English,Text,Reached,False,
+1399,Cincinnati,35-49,Somali,Call,Reached,True,2026-10-19
+1400,Cincinnati,35-49,English,Letter,Reached,True,2026-11-10
+1401,Toledo,35-49,English,None,Not contacted,False,
+1402,Toledo,65+,English,Letter,Reached,True,2026-11-19
+1403,Cincinnati,50-64,Spanish,Text,Reached,False,
+1404,Dayton,50-64,Somali,Call,Reached,False,
+1405,Dayton,50-64,English,Call,Reached,True,2026-11-11
+1406,Cincinnati,18-34,Spanish,Call,Reached,True,2026-11-23
+1407,Toledo,50-64,English,Letter,Reached,True,2026-10-28
+1408,Cincinnati,65+,English,Text,Reached,False,
+1409,Cincinnati,35-49,English,Text,Reached,False,
+1410,Dayton,35-49,English,None,Not contacted,False,
+1411,Toledo,18-34,English,Letter,Reached,False,
+1412,Cincinnati,18-34,English,Letter,Reached,False,
+1413,Columbus,18-34,English,Text,Reached,False,
+1414,Cleveland,35-49,English,Call,Not reached,False,
+1415,Cincinnati,35-49,English,Text,Reached,False,
+1416,Toledo,18-34,English,Letter,Reached,False,
+1417,Dayton,18-34,English,None,Not contacted,True,2026-10-30
+1418,Toledo,50-64,English,Call,Reached,True,2026-10-16
+1419,Toledo,65+,English,Text,Reached,False,
+1420,Columbus,35-49,English,Letter,Reached,False,
+1421,Toledo,50-64,English,Letter,Reached,False,
+1422,Cleveland,50-64,English,Letter,Reached,True,2026-11-20
+1423,Cleveland,18-34,English,Letter,Reached,False,
+1424,Toledo,65+,Somali,Call,Not reached,False,
+1425,Cleveland,50-64,English,Letter,Reached,False,
+1426,Columbus,50-64,English,Call,Reached,True,2026-11-10
+1427,Toledo,65+,English,Text,Reached,False,
+1428,Toledo,65+,English,Text,Reached,True,2026-11-26
+1429,Cincinnati,18-34,English,Letter,Not reached,False,
+1430,Dayton,18-34,English,None,Not contacted,False,
+1431,Columbus,65+,Spanish,None,Not contacted,True,2026-10-19
+1432,Cincinnati,35-49,Unknown,None,Not contacted,False,
+1433,Cincinnati,35-49,English,Text,Reached,True,2026-11-28
+1434,Cleveland,35-49,English,Text,Reached,False,
+1435,Dayton,18-34,English,Letter,Reached,False,
+1436,Cincinnati,35-49,English,Text,Reached,False,
+1437,Columbus,65+,English,Text,Reached,True,2026-10-25
+1438,Columbus,65+,English,Letter,Reached,False,
+1439,Toledo,65+,English,Text,Reached,False,
+1440,Toledo,18-34,English,Text,Reached,True,2026-11-09
+1441,Dayton,18-34,English,Letter,Reached,False,
+1442,Cincinnati,65+,English,Letter,Reached,True,2026-10-14
+1443,Cleveland,65+,Spanish,None,Not contacted,False,
+1444,Dayton,35-49,Spanish,Call,Reached,True,2026-10-15
+1445,Cleveland,18-34,English,Text,Reached,False,
+1446,Dayton,65+,English,Letter,Reached,False,
+1447,Cincinnati,50-64,English,Text,Reached,True,2026-10-28
+1448,Cincinnati,18-34,Unknown,Letter,Reached,False,
+1449,Toledo,50-64,English,Letter,Not reached,False,
+1450,Cincinnati,35-49,English,Text,Reached,False,
+1451,Columbus,65+,English,None,Not contacted,False,
+1452,Toledo,35-49,English,Text,Reached,False,
+1453,Toledo,50-64,English,Text,Reached,False,
+1454,Cleveland,35-49,English,Text,Reached,False,
+1455,Dayton,35-49,Spanish,Call,Not reached,True,2026-11-12
+1456,Cleveland,18-34,Spanish,Text,Reached,False,
+1457,Columbus,50-64,English,Text,Reached,True,2026-10-15
+1458,Toledo,35-49,Somali,Letter,Reached,True,2026-10-20
+1459,Cleveland,35-49,Somali,Text,Reached,False,
+1460,Cincinnati,18-34,English,Call,Not reached,False,
+1461,Cincinnati,35-49,English,Text,Reached,False,
+1462,Cincinnati,50-64,Spanish,None,Not contacted,False,
+1463,Toledo,18-34,English,Text,Reached,False,
+1464,Dayton,50-64,English,None,Not contacted,False,
+1465,Cincinnati,65+,English,Text,Reached,False,
+1466,Cincinnati,18-34,English,Letter,Reached,False,
+1467,Cleveland,18-34,English,None,Not contacted,False,
+1468,Cleveland,35-49,English,Text,Reached,False,
+1469,Columbus,35-49,English,Letter,Reached,False,
+1470,Dayton,18-34,English,Letter,Reached,False,
+1471,Columbus,65+,English,None,Not contacted,False,
+1472,Dayton,18-34,English,Letter,Not reached,False,
+1473,Toledo,65+,English,Letter,Reached,False,
+1474,Dayton,50-64,English,Letter,Reached,True,2026-11-18
+1475,Cleveland,50-64,English,Letter,Not reached,False,
+1476,Columbus,35-49,English,Text,Reached,False,
+1477,Columbus,65+,English,None,Not contacted,False,
+1478,Dayton,35-49,English,Call,Reached,False,
+1479,Cleveland,35-49,English,None,Not contacted,True,2026-11-27
+1480,Columbus,18-34,English,Call,Reached,False,
+1481,Dayton,18-34,English,Letter,Not reached,False,
+1482,Toledo,35-49,English,Text,Reached,False,
+1483,Cleveland,50-64,English,None,Not contacted,True,2026-10-21
+1484,Cincinnati,50-64,Spanish,Letter,Not reached,False,
+1485,Cincinnati,65+,English,Text,Reached,False,
+1486,Columbus,35-49,English,Letter,Reached,False,
+1487,Dayton,65+,English,Letter,Reached,False,
+1488,Toledo,65+,Spanish,Text,Reached,False,
+1489,Toledo,50-64,English,Letter,Reached,True,2026-10-12
+1490,Cleveland,65+,Spanish,Letter,Reached,False,
+1491,Columbus,65+,English,None,Not contacted,True,2026-10-16
+1492,Cincinnati,35-49,English,Call,Not reached,True,2026-11-06
+1493,Toledo,18-34,Somali,None,Not contacted,False,
+1494,Dayton,18-34,English,None,Not contacted,False,
+1495,Cleveland,65+,Spanish,Text,Reached,True,2026-11-30
+1496,Cincinnati,50-64,English,None,Not contacted,False,
+1497,Cleveland,18-34,Spanish,Letter,Reached,False,
+1498,Cleveland,35-49,Spanish,None,Not contacted,False,
+1499,Columbus,50-64,English,None,Not contacted,False,
+1500,Toledo,65+,Unknown,Text,Reached,True,2026-10-14
+1501,Cincinnati,35-49,English,None,Not contacted,True,2026-11-08
+1502,Cincinnati,35-49,English,Text,Reached,False,
+1503,Toledo,65+,Somali,Text,Not reached,False,
+1504,Cleveland,65+,Spanish,Letter,Not reached,False,
+1505,Toledo,35-49,English,Text,Reached,False,
+1506,Toledo,65+,Unknown,Letter,Reached,False,
+1507,Columbus,35-49,Spanish,None,Not contacted,False,
+1508,Columbus,65+,English,Text,Reached,True,2026-11-06
+1509,Columbus,18-34,English,None,Not contacted,False,
+1510,Cleveland,50-64,English,Letter,Reached,False,
+1511,Columbus,65+,English,Text,Reached,True,2026-11-19
+1512,Dayton,50-64,Spanish,Call,Reached,False,
+1513,Cincinnati,50-64,English,Call,Reached,True,2026-11-22
+1514,Cincinnati,50-64,English,Call,Reached,True,2026-11-24
+1515,Toledo,50-64,Spanish,Text,Reached,False,
+1516,Toledo,35-49,Spanish,Text,Reached,False,
+1517,Cleveland,50-64,English,Letter,Not reached,False,
+1518,Cleveland,35-49,English,Call,Reached,False,
+1519,Columbus,18-34,Unknown,None,Not contacted,True,2026-11-03
+1520,Dayton,65+,English,Call,Reached,True,2026-11-17
+1521,Toledo,50-64,English,Letter,Reached,True,2026-11-20
+1522,Cincinnati,50-64,Somali,None,Not contacted,True,2026-10-15
+1523,Cincinnati,50-64,Spanish,Text,Reached,False,
+1524,Cleveland,35-49,English,None,Not contacted,False,
+1525,Toledo,50-64,English,None,Not contacted,False,
+1526,Toledo,65+,English,Call,Reached,False,
+1527,Dayton,35-49,English,Text,Reached,False,
+1528,Cleveland,65+,English,None,Not contacted,False,
+1529,Cincinnati,18-34,Unknown,None,Not contacted,False,
+1530,Columbus,18-34,English,Call,Not reached,True,2026-10-12
+1531,Toledo,18-34,English,Letter,Reached,False,
+1532,Cleveland,18-34,English,Letter,Reached,True,2026-10-22
+1533,Toledo,18-34,English,Call,Reached,False,
+1534,Toledo,18-34,English,None,Not contacted,False,
+1535,Columbus,50-64,Spanish,None,Not contacted,False,
+1536,Columbus,35-49,English,Letter,Reached,False,
+1537,Columbus,50-64,English,Text,Reached,False,
+1538,Columbus,65+,English,Letter,Reached,False,
+1539,Columbus,35-49,English,Text,Reached,False,
+1540,Columbus,18-34,Spanish,Call,Reached,False,
+1541,Cincinnati,18-34,English,Letter,Reached,False,
+1542,Cleveland,35-49,English,Letter,Reached,False,
+1543,Dayton,65+,English,Text,Reached,False,
+1544,Cleveland,18-34,English,Text,Reached,False,
+1545,Toledo,50-64,Unknown,Letter,Reached,False,
+1546,Cleveland,35-49,Spanish,Text,Reached,False,
+1547,Columbus,35-49,Spanish,None,Not contacted,False,
+1548,Dayton,65+,English,None,Not contacted,False,
+1549,Dayton,50-64,English,Call,Reached,True,2026-10-10
+1550,Columbus,65+,English,Call,Reached,False,
+1551,Cincinnati,65+,English,Text,Reached,True,2026-10-20
+1552,Cleveland,18-34,English,None,Not contacted,False,
+1553,Toledo,50-64,Unknown,Letter,Reached,False,
+1554,Dayton,50-64,English,None,Not contacted,False,
+1555,Dayton,18-34,Unknown,None,Not contacted,False,
+1556,Toledo,18-34,English,Call,Reached,False,
+1557,Cincinnati,35-49,Unknown,Letter,Not reached,False,
+1558,Cincinnati,50-64,Spanish,Text,Reached,True,2026-11-23
+1559,Columbus,18-34,English,None,Not contacted,False,
+1560,Dayton,18-34,Spanish,Call,Not reached,False,
+1561,Dayton,50-64,Spanish,Letter,Reached,False,
+1562,Columbus,65+,Spanish,Letter,Not reached,False,
+1563,Dayton,50-64,English,Call,Reached,False,
+1564,Columbus,65+,English,None,Not contacted,False,
+1565,Cleveland,35-49,English,None,Not contacted,False,
+1566,Columbus,35-49,Spanish,None,Not contacted,True,2026-10-20
+1567,Toledo,65+,English,Letter,Reached,False,
+1568,Cleveland,18-34,Spanish,Text,Reached,False,
+1569,Cleveland,50-64,English,None,Not contacted,False,
+1570,Toledo,35-49,English,Call,Reached,True,2026-11-25
+1571,Dayton,50-64,English,Text,Reached,False,
+1572,Cleveland,35-49,English,Letter,Reached,True,2026-10-17
+1573,Toledo,35-49,Spanish,Call,Reached,True,2026-11-14
+1574,Toledo,35-49,English,Text,Reached,False,
+1575,Columbus,18-34,English,None,Not contacted,False,
+1576,Columbus,65+,English,Letter,Reached,True,2026-11-14
+1577,Toledo,65+,English,Letter,Reached,True,2026-11-23
+1578,Cleveland,18-34,English,None,Not contacted,False,
+1579,Dayton,35-49,English,Letter,Not reached,False,
+1580,Cincinnati,50-64,English,Call,Reached,False,
+1581,Cincinnati,50-64,English,Letter,Reached,True,2026-11-22
+1582,Cincinnati,18-34,English,None,Not contacted,False,
+1583,Toledo,50-64,English,Call,Reached,False,
+1584,Toledo,35-49,English,Letter,Reached,False,
+1585,Toledo,18-34,English,None,Not contacted,False,
+1586,Dayton,35-49,Unknown,Letter,Reached,False,
+1587,Cincinnati,35-49,English,Call,Reached,False,
+1588,Toledo,18-34,English,None,Not contacted,False,
+1589,Columbus,65+,English,Text,Reached,False,
+1590,Cincinnati,35-49,English,Letter,Reached,True,2026-11-20
+1591,Columbus,18-34,English,Letter,Reached,False,
+1592,Columbus,35-49,Spanish,Letter,Reached,True,2026-10-09
+1593,Dayton,65+,English,Letter,Reached,False,
+1594,Toledo,50-64,English,Call,Reached,False,
+1595,Dayton,65+,English,Text,Reached,False,
+1596,Toledo,35-49,English,Call,Reached,True,2026-10-18
+1597,Toledo,35-49,English,Text,Reached,True,2026-10-24
+1598,Toledo,65+,Spanish,None,Not contacted,False,
+1599,Dayton,18-34,English,None,Not contacted,True,2026-10-10
+1600,Toledo,35-49,English,Call,Reached,True,2026-11-14
+1601,Cleveland,18-34,English,Text,Reached,True,2026-10-08
+1602,Columbus,50-64,English,Call,Not reached,False,
+1603,Columbus,35-49,English,Letter,Not reached,False,
+1604,Toledo,35-49,English,None,Not contacted,False,
+1605,Dayton,35-49,English,Text,Reached,False,
+1606,Columbus,65+,English,Text,Reached,True,2026-11-18
+1607,Cincinnati,35-49,English,None,Not contacted,False,
+1608,Dayton,50-64,English,Letter,Not reached,False,
+1609,Columbus,35-49,English,Text,Not reached,True,2026-11-11
+1610,Toledo,18-34,English,Text,Reached,False,
+1611,Columbus,18-34,English,Letter,Reached,True,2026-10-28
+1612,Columbus,35-49,English,Call,Reached,False,
+1613,Dayton,50-64,English,Text,Reached,True,2026-11-23
+1614,Cleveland,65+,English,Text,Reached,True,2026-11-18
+1615,Toledo,50-64,English,Text,Reached,True,2026-11-18
+1616,Toledo,50-64,English,Letter,Reached,False,
+1617,Cleveland,35-49,English,Text,Reached,True,2026-10-15
+1618,Toledo,65+,English,Text,Reached,False,
+1619,Columbus,65+,English,None,Not contacted,True,2026-11-28
+1620,Dayton,65+,English,None,Not contacted,True,2026-10-06
+1621,Columbus,50-64,English,Letter,Reached,True,2026-10-23
+1622,Toledo,65+,English,Letter,Reached,False,
+1623,Columbus,18-34,English,Text,Reached,False,
+1624,Columbus,18-34,Unknown,Letter,Not reached,False,
+1625,Toledo,50-64,English,Letter,Reached,False,
+1626,Cleveland,65+,English,None,Not contacted,True,2026-10-30
+1627,Columbus,35-49,English,None,Not contacted,False,
+1628,Toledo,65+,Unknown,None,Not contacted,False,
+1629,Columbus,18-34,English,Text,Reached,False,
+1630,Toledo,35-49,English,Text,Reached,False,
+1631,Columbus,65+,English,Call,Reached,False,
+1632,Cincinnati,35-49,English,Text,Reached,False,
+1633,Toledo,50-64,English,Letter,Reached,False,
+1634,Toledo,50-64,English,Text,Reached,False,
+1635,Dayton,65+,Somali,None,Not contacted,False,
+1636,Toledo,65+,English,Call,Reached,True,2026-10-13
+1637,Columbus,50-64,English,None,Not contacted,False,
+1638,Columbus,35-49,English,Call,Reached,True,2026-11-16
+1639,Cleveland,35-49,Spanish,None,Not contacted,True,2026-11-13
+1640,Cincinnati,18-34,English,Text,Reached,False,
+1641,Dayton,35-49,English,Text,Reached,False,
+1642,Dayton,65+,English,Letter,Reached,False,
+1643,Columbus,50-64,English,Call,Reached,False,
+1644,Columbus,35-49,English,Letter,Reached,True,2026-10-12
+1645,Dayton,18-34,English,Text,Reached,False,
+1646,Columbus,18-34,English,Letter,Reached,False,
+1647,Columbus,35-49,English,Text,Reached,True,2026-10-29
+1648,Dayton,18-34,English,Call,Reached,True,2026-10-07
+1649,Cincinnati,65+,English,Letter,Reached,False,
+1650,Toledo,18-34,English,None,Not contacted,False,
+1651,Columbus,35-49,English,Letter,Reached,False,
+1652,Dayton,50-64,English,Text,Reached,False,
+1653,Cleveland,65+,Spanish,None,Not contacted,False,
+1654,Cleveland,18-34,Unknown,Text,Reached,False,
+1655,Dayton,50-64,Spanish,Letter,Reached,True,2026-11-07
+1656,Cincinnati,50-64,English,Text,Reached,True,2026-10-28
+1657,Columbus,65+,English,Text,Not reached,True,2026-10-31
+1658,Cleveland,35-49,English,Letter,Reached,False,
+1659,Columbus,18-34,English,None,Not contacted,False,
+1660,Cincinnati,50-64,English,None,Not contacted,False,
+1661,Cincinnati,65+,Spanish,None,Not contacted,False,
+1662,Toledo,18-34,English,Text,Reached,True,2026-11-30
+1663,Toledo,35-49,English,None,Not contacted,False,
+1664,Toledo,50-64,English,Letter,Reached,False,
+1665,Dayton,18-34,English,Text,Reached,True,2026-11-17
+1666,Columbus,65+,English,Text,Reached,False,
+1667,Cincinnati,18-34,English,Text,Reached,False,
+1668,Toledo,18-34,English,Text,Reached,True,2026-10-11
+1669,Dayton,35-49,English,Call,Reached,False,
+1670,Cincinnati,18-34,Somali,None,Not contacted,False,
+1671,Columbus,18-34,English,Text,Reached,False,
+1672,Toledo,35-49,English,Text,Reached,False,
+1673,Cleveland,50-64,English,Call,Reached,False,
+1674,Cleveland,50-64,English,Call,Reached,False,
+1675,Columbus,35-49,English,Text,Reached,True,2026-11-29
+1676,Toledo,18-34,English,Letter,Reached,False,
+1677,Cincinnati,65+,English,Letter,Reached,True,2026-11-29
+1678,Toledo,65+,English,None,Not contacted,False,
+1679,Cleveland,65+,Spanish,None,Not contacted,True,2026-11-07
+1680,Dayton,65+,English,Text,Reached,False,
+1681,Cincinnati,50-64,English,None,Not contacted,False,
+1682,Cincinnati,35-49,Spanish,Letter,Reached,False,
+1683,Toledo,18-34,English,Letter,Not reached,False,
+1684,Dayton,18-34,English,Call,Reached,False,
+1685,Columbus,35-49,English,Call,Reached,False,
+1686,Cleveland,18-34,English,Text,Reached,True,2026-11-03
+1687,Cleveland,18-34,English,None,Not contacted,False,
+1688,Cincinnati,35-49,Somali,Text,Reached,False,
+1689,Columbus,65+,English,Text,Reached,False,
+1690,Cincinnati,65+,English,None,Not contacted,False,
+1691,Cleveland,50-64,English,Text,Reached,False,
+1692,Cincinnati,35-49,English,Letter,Not reached,False,
+1693,Dayton,50-64,Unknown,None,Not contacted,True,2026-10-11
+1694,Cleveland,18-34,English,None,Not contacted,False,
+1695,Columbus,65+,English,None,Not contacted,False,
+1696,Dayton,18-34,English,Text,Reached,False,
+1697,Dayton,65+,Somali,Text,Reached,True,2026-11-24
+1698,Toledo,35-49,English,None,Not contacted,False,
+1699,Cincinnati,35-49,Unknown,Call,Reached,False,
+1700,Cincinnati,18-34,English,Letter,Reached,False,
+1701,Toledo,35-49,Somali,Text,Reached,False,
+1702,Dayton,18-34,English,Letter,Reached,False,
+1703,Cincinnati,65+,English,None,Not contacted,True,2026-10-21
+1704,Cincinnati,35-49,Spanish,Letter,Reached,False,
+1705,Cincinnati,50-64,English,Call,Reached,False,
+1706,Cincinnati,50-64,English,Letter,Not reached,False,
+1707,Columbus,65+,English,Letter,Reached,True,2026-10-14
+1708,Cleveland,50-64,English,None,Not contacted,False,
+1709,Cleveland,18-34,English,Call,Reached,False,
+1710,Toledo,35-49,English,None,Not contacted,False,
+1711,Toledo,35-49,English,Letter,Reached,False,
+1712,Cleveland,65+,Spanish,Call,Reached,False,
+1713,Dayton,65+,English,None,Not contacted,True,2026-11-24
+1714,Cincinnati,65+,English,Text,Reached,True,2026-11-16
+1715,Toledo,35-49,English,None,Not contacted,False,
+1716,Toledo,18-34,English,None,Not contacted,False,
+1717,Toledo,50-64,English,Call,Reached,False,
+1718,Columbus,65+,Unknown,Text,Reached,True,2026-11-24
+1719,Cleveland,65+,English,None,Not contacted,True,2026-10-11
+1720,Cleveland,65+,Unknown,Letter,Reached,True,2026-11-11
+1721,Cleveland,35-49,English,Call,Reached,True,2026-10-11
+1722,Columbus,65+,English,Call,Reached,True,2026-10-17
+1723,Cleveland,35-49,English,Letter,Reached,False,
+1724,Dayton,65+,English,Letter,Reached,True,2026-11-07
+1725,Cleveland,65+,English,Text,Reached,False,
+1726,Cleveland,65+,English,Text,Reached,True,2026-10-29
+1727,Toledo,35-49,Unknown,None,Not contacted,False,
+1728,Dayton,35-49,English,Text,Not reached,False,
+1729,Cleveland,35-49,English,Call,Reached,False,
+1730,Toledo,65+,English,Letter,Reached,False,
+1731,Columbus,35-49,English,Text,Reached,False,
+1732,Columbus,35-49,English,Text,Not reached,False,
+1733,Columbus,18-34,English,Letter,Reached,False,
+1734,Dayton,18-34,English,Letter,Reached,True,2026-11-25
+1735,Columbus,35-49,English,None,Not contacted,False,
+1736,Toledo,35-49,English,Call,Not reached,True,2026-11-21
+1737,Cincinnati,35-49,English,None,Not contacted,True,2026-10-17
+1738,Columbus,18-34,English,Call,Reached,True,2026-11-19
+1739,Cincinnati,18-34,English,None,Not contacted,True,2026-11-02
+1740,Columbus,35-49,English,Text,Reached,True,2026-11-27
+1741,Cincinnati,65+,English,Call,Not reached,False,
+1742,Dayton,65+,English,Text,Reached,True,2026-11-01
+1743,Dayton,18-34,English,Letter,Reached,False,
+1744,Cleveland,35-49,English,None,Not contacted,False,
+1745,Toledo,18-34,English,None,Not contacted,False,
+1746,Columbus,35-49,English,Letter,Reached,False,
+1747,Columbus,35-49,Spanish,None,Not contacted,True,2026-11-21
+1748,Toledo,50-64,English,Text,Reached,False,
+1749,Cincinnati,50-64,English,Call,Not reached,False,
+1750,Toledo,35-49,English,None,Not contacted,False,
+1751,Cincinnati,65+,English,Text,Reached,True,2026-10-27
+1752,Toledo,18-34,English,Text,Reached,False,
+1753,Dayton,35-49,Spanish,Letter,Not reached,False,
+1754,Cincinnati,18-34,English,None,Not contacted,False,
+1755,Cincinnati,35-49,English,Letter,Reached,False,
+1756,Dayton,18-34,Unknown,None,Not contacted,True,2026-10-21
+1757,Cincinnati,50-64,Somali,Call,Not reached,True,2026-10-24
+1758,Columbus,50-64,English,Letter,Reached,False,
+1759,Cincinnati,35-49,English,Call,Reached,False,2026-10-05
+1760,Toledo,65+,English,Letter,Reached,True,2026-10-23
+1761,Dayton,50-64,English,None,Not contacted,False,
+1762,Cleveland,35-49,English,None,Not contacted,False,
+1763,Cleveland,18-34,English,None,Not contacted,False,
+1764,Columbus,65+,English,Text,Reached,True,2026-10-12
+1765,Dayton,50-64,Spanish,Letter,Reached,False,
+1766,Columbus,50-64,English,None,Not contacted,False,
+1767,Cleveland,18-34,English,Call,Not reached,False,
+1768,Toledo,65+,English,Call,Reached,True,2026-10-25
+1769,Cincinnati,50-64,English,None,Not contacted,True,2026-11-05
+1770,Cincinnati,65+,English,Text,Reached,False,
+1771,Cleveland,18-34,English,None,Not contacted,False,
+1772,Columbus,50-64,Unknown,None,Not contacted,False,
+1773,Columbus,35-49,English,Letter,Reached,False,
+1774,Cleveland,50-64,English,None,Not contacted,False,
+1775,Columbus,65+,Unknown,Call,Reached,False,
+1776,Toledo,18-34,English,None,Not contacted,False,
+1777,Dayton,50-64,English,None,Not contacted,False,
+1778,Dayton,50-64,English,None,Not contacted,False,
+1779,Cincinnati,65+,English,Letter,Reached,False,
+1780,Cincinnati,35-49,English,Text,Reached,False,
+1781,Columbus,50-64,English,Letter,Reached,True,2026-10-06
+1782,Dayton,65+,Somali,Letter,Reached,False,
+1783,Columbus,18-34,English,Letter,Reached,False,
+1784,Cincinnati,18-34,English,None,Not contacted,False,
+1785,Cincinnati,65+,Spanish,Call,Reached,False,
+1786,Cleveland,65+,English,Call,Not reached,False,
+1787,Toledo,65+,English,Letter,Reached,False,
+1788,Cincinnati,50-64,Spanish,Letter,Reached,False,
+1789,Toledo,65+,English,None,Not contacted,False,
+1790,Toledo,35-49,English,None,Not contacted,False,
+1791,Dayton,50-64,English,Call,Reached,False,
+1792,Columbus,50-64,English,Call,Reached,True,2026-11-14
+1793,Cleveland,50-64,English,Letter,Reached,False,
+1794,Cleveland,18-34,English,Call,Reached,True,2026-11-01
+1795,Cincinnati,35-49,English,Text,Reached,False,
+1796,Cleveland,18-34,English,Call,Reached,True,2026-10-06
+1797,Toledo,65+,English,None,Not contacted,True,2026-10-13
+1798,Columbus,65+,Spanish,Letter,Reached,False,
+1799,Toledo,65+,English,Letter,Reached,True,2026-10-18
+1800,Dayton,50-64,English,None,Not contacted,False,
+1801,Cleveland,65+,English,Letter,Reached,False,
+1802,Columbus,65+,Somali,Text,Reached,False,
+1803,Cincinnati,50-64,English,Call,Reached,True,2026-11-03
+1804,Columbus,50-64,English,Call,Reached,True,2026-11-19
+1805,Toledo,35-49,English,Letter,Reached,False,
+1806,Toledo,35-49,English,Text,Reached,False,
+1807,Toledo,35-49,English,Letter,Reached,False,
+1808,Dayton,50-64,English,Text,Reached,False,
+1809,Columbus,50-64,English,None,Not contacted,False,
+1810,Dayton,65+,English,Text,Reached,True,2026-10-19
+1811,Cincinnati,18-34,English,Letter,Reached,False,
+1812,Toledo,18-34,English,Text,Reached,False,
+1813,Columbus,65+,Spanish,Text,Reached,True,2026-11-18
+1814,Cincinnati,65+,English,Text,Reached,False,
+1815,Columbus,65+,English,Text,Reached,True,2026-10-30
+1816,Toledo,35-49,English,Letter,Reached,False,
+1817,Dayton,65+,English,None,Not contacted,False,
+1818,Cincinnati,50-64,English,None,Not contacted,True,2026-11-20
+1819,Cleveland,18-34,English,Text,Reached,True,2026-11-10
+1820,Toledo,65+,English,None,Not contacted,False,
+1821,Dayton,18-34,English,Letter,Reached,False,
+1822,Cincinnati,35-49,English,Call,Not reached,False,
+1823,Columbus,18-34,English,Call,Not reached,False,
+1824,Columbus,65+,English,None,Not contacted,False,
+1825,Cincinnati,18-34,English,Text,Reached,False,
+1826,Cincinnati,35-49,English,Text,Reached,False,
+1827,Toledo,18-34,Unknown,Letter,Reached,False,
+1828,Dayton,35-49,English,None,Not contacted,False,
+1829,Cincinnati,35-49,English,Letter,Reached,False,
+1830,Toledo,18-34,English,Letter,Reached,False,
+1831,Cleveland,35-49,English,None,Not contacted,True,2026-10-15
+1832,Cleveland,65+,English,Letter,Reached,True,2026-11-15
+1833,Dayton,50-64,English,Text,Reached,False,
+1834,Cincinnati,50-64,English,None,Not contacted,False,
+1835,Dayton,18-34,Spanish,None,Not contacted,False,
+1836,Toledo,50-64,English,Text,Reached,False,
+1837,Cleveland,18-34,Unknown,None,Not contacted,True,2026-10-24
+1838,Cleveland,65+,English,Letter,Reached,True,2026-10-09
+1839,Columbus,50-64,English,None,Not contacted,False,
+1840,Columbus,18-34,English,Letter,Reached,False,
+1841,Dayton,35-49,Spanish,Text,Not reached,False,
+1842,Columbus,18-34,English,Text,Reached,True,2026-10-12
+1843,Cincinnati,35-49,English,None,Not contacted,False,
+1844,Cleveland,35-49,Somali,Letter,Reached,False,
+1845,Cincinnati,18-34,English,Call,Reached,False,
+1846,Toledo,65+,English,None,Not contacted,False,
+1847,Dayton,18-34,English,Letter,Reached,False,
+1848,Toledo,18-34,English,Text,Reached,False,
+1849,Dayton,65+,English,Letter,Reached,False,
+1850,Columbus,18-34,Somali,Text,Reached,False,
+1851,Columbus,35-49,English,Text,Reached,False,
+1852,Cleveland,65+,English,Text,Reached,False,
+1853,Columbus,65+,English,Text,Reached,True,2026-10-26
+1854,Columbus,18-34,Spanish,None,Not contacted,True,2026-10-28
+1855,Dayton,50-64,English,None,Not contacted,True,2026-11-09
+1856,Dayton,65+,English,Letter,Reached,False,
+1857,Columbus,18-34,English,Text,Reached,False,
+1858,Dayton,18-34,English,Text,Reached,True,2026-11-25
+1859,Cleveland,35-49,Spanish,Call,Not reached,False,
+1860,Columbus,18-34,English,Letter,Reached,False,
+1861,Cincinnati,18-34,English,None,Not contacted,True,2026-10-12
+1862,Toledo,35-49,English,Text,Reached,False,
+1863,Cleveland,18-34,English,Letter,Reached,False,
+1864,Cleveland,65+,English,None,Not contacted,False,
+1865,Columbus,50-64,English,Text,Reached,True,2026-10-29
+1866,Cleveland,50-64,English,Text,Reached,False,
+1867,Dayton,65+,English,Letter,Reached,True,2026-11-30
+1868,Columbus,50-64,English,Letter,Reached,False,
+1869,Cincinnati,50-64,English,Call,Reached,False,
+1870,Dayton,18-34,Spanish,Call,Reached,False,
+1871,Cincinnati,18-34,English,Letter,Reached,False,
+1872,Cincinnati,18-34,English,Call,Reached,False,
+1873,Dayton,50-64,English,Call,Reached,False,
+1874,Columbus,50-64,English,Call,Reached,True,2026-11-07
+1875,Cincinnati,50-64,English,None,Not contacted,True,2026-11-01
+1876,Cleveland,35-49,English,Letter,Reached,False,
+1877,Dayton,50-64,English,Call,Reached,True,2026-11-10
+1878,Columbus,50-64,English,None,Not contacted,True,2026-11-07
+1879,Toledo,18-34,Spanish,None,Not contacted,False,
+1880,Dayton,65+,English,None,Not contacted,True,2026-11-06
+1881,Cleveland,18-34,Unknown,Letter,Reached,True,2026-10-08
+1882,Dayton,35-49,English,Letter,Reached,False,
+1883,Dayton,35-49,English,Call,Reached,False,
+1884,Columbus,35-49,English,Call,Reached,True,2026-11-28
+1885,Toledo,50-64,English,Call,Not reached,False,
+1886,Dayton,18-34,English,Letter,Reached,False,
+1887,Dayton,65+,English,Letter,Reached,True,2026-10-21
+1888,Cleveland,65+,Somali,Letter,Reached,False,
+1889,Dayton,65+,Somali,None,Not contacted,True,2026-11-08
+1890,Columbus,65+,English,Letter,Reached,False,
+1891,Dayton,35-49,Spanish,Letter,Reached,False,
+1892,Toledo,50-64,English,Text,Reached,True,2026-10-28
+1893,Toledo,18-34,English,Text,Reached,False,
+1894,Cincinnati,18-34,English,None,Not contacted,False,
+1895,Dayton,35-49,English,None,Not contacted,False,
+1896,Columbus,35-49,Unknown,Text,Reached,True,2026-11-29
+1897,Toledo,50-64,English,None,Not contacted,False,
+1898,Columbus,50-64,English,None,Not contacted,True,2026-10-22
+1899,Cincinnati,35-49,English,Letter,Reached,False,
+1900,Cincinnati,18-34,English,Call,Reached,True,2026-11-08
+1901,Dayton,50-64,English,None,Not contacted,False,
+1902,Columbus,50-64,English,None,Not contacted,False,
+1903,Dayton,35-49,English,Text,Reached,True,2026-10-21
+1904,Toledo,18-34,English,None,Not contacted,False,
+1905,Toledo,35-49,English,Text,Reached,False,
+1906,Cincinnati,50-64,English,Text,Reached,False,
+1907,Cincinnati,35-49,English,None,Not contacted,False,
+1908,Toledo,18-34,Spanish,Text,Reached,True,2026-10-20
+1909,Cincinnati,65+,English,Letter,Reached,True,2026-10-30
+1910,Columbus,65+,English,None,Not contacted,True,2026-10-16
+1911,Cincinnati,65+,English,None,Not contacted,False,
+1912,Cincinnati,35-49,English,Letter,Reached,False,
+1913,Dayton,50-64,English,Text,Reached,False,
+1914,Dayton,50-64,English,Call,Not reached,True,2026-10-18
+1915,Cincinnati,50-64,English,Letter,Reached,False,
+1916,Columbus,18-34,Unknown,Text,Reached,False,
+1917,Toledo,18-34,English,Text,Reached,False,
+1918,Columbus,50-64,English,Letter,Reached,True,2026-11-10
+1919,Toledo,50-64,English,Letter,Reached,False,
+1920,Dayton,50-64,English,Text,Reached,False,
+1921,Columbus,65+,English,Letter,Reached,True,2026-10-30
+1922,Cleveland,65+,Somali,None,Not contacted,False,
+1923,Cincinnati,50-64,Somali,None,Not contacted,False,
+1924,Cleveland,35-49,English,None,Not contacted,False,
+1925,Columbus,18-34,English,Text,Reached,True,2026-10-12
+1926,Dayton,18-34,English,Text,Reached,True,2026-10-15
+1927,Cleveland,50-64,English,Letter,Reached,False,
+1928,Toledo,65+,Spanish,None,Not contacted,False,
+1929,Columbus,50-64,English,Text,Reached,False,
+1930,Columbus,50-64,English,Letter,Reached,False,
+1931,Columbus,18-34,Spanish,Letter,Reached,False,
+1932,Columbus,18-34,Spanish,Letter,Reached,False,
+1933,Dayton,18-34,English,None,Not contacted,False,
+1934,Columbus,18-34,English,Call,Reached,False,
+1935,Toledo,65+,English,Call,Reached,False,
+1936,Cincinnati,35-49,English,Text,Reached,False,
+1937,Toledo,35-49,English,Letter,Reached,True,2026-11-16
+1938,Dayton,35-49,Unknown,Call,Not reached,False,
+1939,Cleveland,50-64,English,None,Not contacted,False,
+1940,Toledo,65+,English,None,Not contacted,False,
+1941,Columbus,35-49,English,Letter,Reached,True,2026-10-09
+1942,Dayton,65+,Spanish,Letter,Reached,False,
+1943,Columbus,65+,English,Letter,Reached,False,
+1944,Dayton,18-34,English,Letter,Reached,False,
+1945,Cleveland,50-64,English,None,Not contacted,False,
+1946,Columbus,35-49,English,None,Not contacted,False,
+1947,Dayton,65+,Spanish,None,Not contacted,False,
+1948,Dayton,35-49,English,None,Not contacted,False,
+1949,Cincinnati,65+,English,Text,Reached,False,
+1950,Toledo,35-49,English,Call,Not reached,False,
+1951,Cincinnati,50-64,English,Text,Reached,False,
+1952,Columbus,65+,English,Letter,Reached,False,
+1953,Cleveland,65+,English,Call,Not reached,False,
+1954,Cleveland,18-34,English,Letter,Not reached,False,
+1955,Toledo,35-49,Spanish,None,Not contacted,False,
+1956,Toledo,35-49,English,Text,Reached,False,
+1957,Cincinnati,18-34,English,Text,Reached,False,
+1958,Dayton,50-64,Spanish,Text,Reached,True,2026-11-21
+1959,Toledo,35-49,English,Text,Reached,True,2026-11-09
+1960,Cleveland,35-49,Somali,None,Not contacted,False,
+1961,Dayton,35-49,Unknown,Letter,Reached,False,
+1962,Dayton,65+,English,Letter,Reached,False,
+1963,Cincinnati,18-34,English,None,Not contacted,False,
+1964,Cincinnati,65+,English,Letter,Not reached,False,
+1965,Columbus,35-49,English,Call,Reached,False,
+1966,Dayton,50-64,English,None,Not contacted,False,
+1967,Dayton,65+,English,None,Not contacted,False,
+1968,Columbus,50-64,English,Call,Not reached,False,
+1969,Cincinnati,65+,English,Text,Reached,False,
+1970,Toledo,65+,Somali,Letter,Reached,True,2026-11-04
+1971,Cleveland,18-34,Spanish,Letter,Reached,False,
+1972,Columbus,35-49,English,Text,Reached,True,2026-11-06
+1973,Columbus,35-49,Spanish,None,Not contacted,False,
+1974,Cleveland,65+,Somali,Text,Reached,False,
+1975,Cincinnati,18-34,Unknown,Letter,Reached,False,
+1976,Columbus,65+,English,None,Not contacted,False,
+1977,Dayton,18-34,English,Letter,Not reached,False,
+1978,Dayton,65+,Unknown,Letter,Reached,False,
+1979,Toledo,18-34,Spanish,Text,Reached,False,
+1980,Cincinnati,35-49,English,Call,Reached,True,2026-10-05
+1981,Cincinnati,50-64,English,Letter,Reached,True,2026-10-28
+1982,Dayton,18-34,English,None,Not contacted,False,
+1983,Columbus,18-34,English,Letter,Reached,False,
+1984,Cleveland,65+,English,Letter,Reached,True,2026-10-27
+1985,Cincinnati,65+,English,Letter,Reached,True,2026-10-16
+1986,Dayton,18-34,English,Letter,Reached,False,
+1987,Dayton,35-49,English,Call,Reached,False,
+1988,Cincinnati,18-34,Somali,Call,Not reached,False,
+1989,Columbus,35-49,English,None,Not contacted,False,
+1990,Dayton,65+,English,Text,Reached,False,
+1991,Columbus,50-64,English,None,Not contacted,True,2026-11-18
+1992,Toledo,35-49,English,Letter,Reached,False,
+1993,Cincinnati,35-49,English,None,Not contacted,False,
+1994,Columbus,35-49,English,None,Not contacted,False,
+1995,Dayton,65+,English,None,Not contacted,False,
+1996,Cincinnati,35-49,English,Call,Reached,False,
+1997,Cincinnati,65+,English,Letter,Reached,False,
+1998,Cleveland,65+,Spanish,None,Not contacted,False,
+1999,Cincinnati,65+,English,None,Not contacted,False,
+2000,Dayton,65+,English,Letter,Reached,True,2026-11-26
+2001,Columbus,65+,Spanish,None,Not contacted,False,
+2002,Cincinnati,35-49,English,Call,Not reached,False,
+2003,Dayton,18-34,Spanish,Letter,Reached,False,
+2004,Toledo,50-64,English,Call,Reached,False,
+2005,Columbus,50-64,English,None,Not contacted,False,
+2006,Cleveland,65+,English,Text,Reached,False,
+2007,Dayton,65+,English,Text,Reached,False,
+2008,Columbus,35-49,English,Call,Reached,False,
+2009,Cleveland,50-64,English,Letter,Reached,False,
+2010,Cleveland,35-49,Unknown,None,Not contacted,False,
+2011,Dayton,65+,English,Letter,Reached,True,2026-11-09
+2012,Cincinnati,35-49,English,Text,Reached,True,2026-11-06
+2013,Cincinnati,65+,Spanish,Call,Reached,True,2026-11-04
+2014,Cincinnati,65+,English,Letter,Reached,False,
+2015,Dayton,18-34,English,None,Not contacted,False,
+2016,Toledo,18-34,English,Letter,Reached,False,
+2017,Cincinnati,50-64,English,Letter,Reached,False,
+2018,Cincinnati,35-49,Unknown,Text,Reached,False,
+2019,Cincinnati,18-34,English,Text,Reached,False,
+2020,Toledo,18-34,English,Text,Not reached,False,
+2021,Columbus,35-49,English,None,Not contacted,False,
+2022,Cleveland,18-34,English,Letter,Reached,False,
+2023,Columbus,65+,English,None,Not contacted,False,
+2024,Dayton,50-64,English,None,Not contacted,False,
+2025,Dayton,35-49,Unknown,Call,Reached,True,2026-10-05
+2026,Dayton,35-49,English,Letter,Reached,False,
+2027,Toledo,35-49,English,None,Not contacted,False,
+2028,Cincinnati,18-34,English,Letter,Reached,False,
+2029,Cincinnati,18-34,English,Text,Reached,False,
+2030,Cincinnati,35-49,English,None,Not contacted,True,2026-10-10
+2031,Cleveland,18-34,English,None,Not contacted,True,2026-10-04
+2032,Columbus,50-64,English,Text,Reached,False,
+2033,Columbus,35-49,English,Call,Reached,False,
+2034,Dayton,50-64,Somali,Text,Reached,True,2026-11-01
+2035,Dayton,18-34,Unknown,None,Not contacted,False,
+2036,Dayton,18-34,English,Letter,Reached,False,
+2037,Dayton,35-49,English,Letter,Reached,True,2026-10-28
+2038,Dayton,50-64,English,Letter,Reached,False,
+2039,Columbus,65+,Spanish,Text,Reached,False,
+2040,Toledo,65+,English,None,Not contacted,False,
+2041,Dayton,35-49,English,Text,Reached,True,2026-10-15
+2042,Toledo,65+,English,Text,Reached,False,
+2043,Columbus,50-64,Spanish,Text,Reached,False,
+2044,Cincinnati,18-34,English,None,Not contacted,True,2026-11-03
+2045,Cleveland,18-34,English,Call,Reached,False,
+2046,Dayton,50-64,Spanish,Text,Reached,False,
+2047,Cincinnati,18-34,English,Letter,Reached,False,
+2048,Cincinnati,65+,English,Text,Reached,False,
+2049,Dayton,65+,English,Letter,Reached,True,2026-10-19
+2050,Cincinnati,65+,English,Call,Reached,True,2026-10-07
+2051,Cincinnati,65+,Somali,Text,Reached,False,
+2052,Cincinnati,65+,English,Call,Not reached,False,
+2053,Cincinnati,18-34,Spanish,None,Not contacted,False,
+2054,Cincinnati,35-49,English,Text,Reached,False,
+2055,Columbus,50-64,Spanish,Text,Reached,True,2026-10-10
+2056,Cincinnati,35-49,Spanish,Text,Reached,False,
+2057,Cleveland,65+,English,Letter,Reached,False,
+2058,Cincinnati,65+,English,Letter,Reached,False,
+2059,Cleveland,35-49,Spanish,Letter,Reached,True,2026-10-07
+2060,Toledo,18-34,Spanish,Letter,Reached,True,2026-11-30
+2061,Cincinnati,35-49,Somali,Letter,Reached,False,
+2062,Cleveland,50-64,English,Letter,Reached,False,
+2063,Columbus,35-49,English,None,Not contacted,True,2026-10-24
+2064,Dayton,65+,Spanish,None,Not contacted,False,
+2065,Cincinnati,35-49,English,Call,Reached,False,
+2066,Toledo,35-49,Somali,Call,Reached,False,
+2067,Dayton,65+,English,Letter,Reached,False,
+2068,Cincinnati,65+,English,Text,Reached,False,
+2069,Columbus,18-34,English,Text,Reached,False,
+2070,Cincinnati,50-64,English,None,Not contacted,True,2026-11-30
+2071,Cincinnati,35-49,English,Letter,Reached,False,
+2072,Toledo,65+,English,Letter,Reached,False,
+2073,Cincinnati,50-64,English,Letter,Reached,False,
+2074,Toledo,50-64,English,None,Not contacted,False,
+2075,Toledo,18-34,English,Call,Not reached,False,
+2076,Toledo,18-34,Spanish,Letter,Reached,False,
+2077,Columbus,18-34,English,Letter,Reached,True,2026-11-20
+2078,Cincinnati,35-49,English,Text,Not reached,False,
+2079,Dayton,50-64,English,Call,Reached,True,2026-10-06
+2080,Cleveland,50-64,Unknown,None,Not contacted,False,
+2081,Columbus,35-49,English,Call,Reached,False,
+2082,Columbus,18-34,English,Letter,Reached,True,2026-11-20
+2083,Dayton,18-34,English,None,Not contacted,False,
+2084,Dayton,50-64,English,Text,Reached,False,
+2085,Columbus,50-64,English,Text,Reached,False,
+2086,Dayton,50-64,English,None,Not contacted,True,2026-11-05
+2087,Cleveland,50-64,Spanish,None,Not contacted,False,
+2088,Columbus,18-34,Unknown,Letter,Reached,False,
+2089,Cleveland,50-64,English,Call,Reached,False,
+2090,Cleveland,35-49,English,None,Not contacted,False,
+2091,Columbus,50-64,English,Letter,Reached,True,2026-10-05
+2092,Cincinnati,35-49,English,Text,Reached,False,
+2093,Columbus,18-34,English,Text,Reached,False,
+2094,Cleveland,35-49,English,Text,Reached,False,
+2095,Cleveland,50-64,English,Letter,Not reached,False,
+2096,Columbus,35-49,English,None,Not contacted,False,
+2097,Cleveland,65+,English,Text,Reached,False,
+2098,Dayton,18-34,Somali,Call,Reached,False,
+2099,Cleveland,35-49,English,None,Not contacted,False,
+2100,Cleveland,65+,English,None,Not contacted,False,
+2101,Dayton,50-64,Unknown,Letter,Reached,True,2026-10-11
+2102,Cleveland,65+,English,Text,Reached,False,
+2103,Toledo,18-34,Unknown,Letter,Reached,False,
+2104,Dayton,50-64,English,Letter,Reached,False,
+2105,Toledo,50-64,English,None,Not contacted,False,
+2106,Cleveland,50-64,English,Text,Reached,False,
+2107,Cleveland,35-49,English,Text,Reached,False,
+2108,Toledo,50-64,English,Text,Reached,True,2026-11-21
+2109,Dayton,50-64,English,Letter,Reached,False,
+2110,Cleveland,65+,English,Text,Reached,True,2026-10-30
+2111,Dayton,50-64,English,Letter,Reached,False,
+2112,Toledo,65+,Spanish,Text,Reached,False,
+2113,Cleveland,50-64,English,Letter,Reached,False,
+2114,Cincinnati,18-34,English,Letter,Reached,False,
+2115,Cleveland,35-49,Somali,Call,Not reached,False,
+2116,Toledo,50-64,English,Letter,Reached,True,2026-10-16
+2117,Cincinnati,65+,English,Text,Reached,False,
+2118,Dayton,18-34,English,None,Not contacted,False,
+2119,Dayton,18-34,English,Letter,Not reached,True,2026-10-18
+2120,Cincinnati,35-49,Spanish,Text,Reached,True,2026-11-14
+2121,Toledo,50-64,Unknown,Letter,Reached,False,
+2122,Dayton,18-34,English,Text,Reached,False,
+2123,Toledo,35-49,English,Text,Not reached,False,
+2124,Cleveland,18-34,English,Letter,Reached,False,
+2125,Columbus,18-34,English,Letter,Reached,False,
+2126,Dayton,50-64,English,Text,Reached,False,
+2127,Cleveland,50-64,English,None,Not contacted,False,
+2128,Dayton,18-34,Spanish,Letter,Reached,False,
+2129,Dayton,18-34,English,Text,Reached,True,2026-10-20
+2130,Cleveland,35-49,Spanish,Letter,Reached,False,
+2131,Dayton,18-34,English,Text,Reached,True,2026-11-15
+2132,Dayton,50-64,English,Text,Reached,True,2026-10-30
+2133,Columbus,35-49,English,None,Not contacted,True,2026-11-23
+2134,Dayton,35-49,English,None,Not contacted,True,2026-10-30
+2135,Cincinnati,35-49,English,Text,Reached,False,
+2136,Cincinnati,50-64,English,Call,Reached,True,2026-11-07
+2137,Columbus,50-64,English,Text,Reached,False,
+2138,Cincinnati,35-49,English,None,Not contacted,True,2026-11-04
+2139,Toledo,18-34,English,Text,Reached,False,
+2140,Columbus,35-49,English,Call,Not reached,True,2026-11-10
+2141,Dayton,35-49,English,Call,Reached,True,2026-10-05
+2142,Dayton,65+,English,None,Not contacted,False,
+2143,Toledo,50-64,English,None,Not contacted,False,
+2144,Cincinnati,50-64,English,None,Not contacted,False,
+2145,Cleveland,35-49,English,Text,Reached,False,
+2146,Toledo,18-34,English,Text,Reached,False,
+2147,Cincinnati,18-34,English,None,Not contacted,False,
+2148,Columbus,50-64,English,Text,Reached,False,
+2149,Cincinnati,50-64,English,Text,Reached,False,
+2150,Columbus,50-64,English,None,Not contacted,False,
+2151,Toledo,50-64,English,Letter,Reached,False,
+2152,Dayton,50-64,Spanish,Letter,Reached,True,2026-11-12
+2153,Toledo,50-64,English,Letter,Not reached,False,
+2154,Columbus,18-34,English,Letter,Reached,True,2026-11-16
+2155,Columbus,35-49,English,None,Not contacted,False,
+2156,Toledo,18-34,English,None,Not contacted,True,2026-10-26
+2157,Toledo,50-64,Somali,None,Not contacted,True,2026-10-29
+2158,Toledo,18-34,English,Letter,Reached,True,2026-11-19
+2159,Cincinnati,50-64,English,Letter,Reached,True,2026-11-06
+2160,Cincinnati,35-49,English,Letter,Reached,False,
+2161,Dayton,65+,English,None,Not contacted,False,
+2162,Columbus,50-64,English,Text,Reached,False,
+2163,Toledo,35-49,English,Letter,Reached,False,
+2164,Cincinnati,35-49,English,Text,Not reached,False,
+2165,Cleveland,50-64,English,Letter,Reached,False,
+2166,Dayton,18-34,English,None,Not contacted,False,
+2167,Cincinnati,18-34,English,None,Not contacted,False,
+2168,Cleveland,65+,Somali,Letter,Reached,True,2026-11-05
+2169,Columbus,18-34,Somali,Text,Reached,True,2026-10-07
+2170,Toledo,18-34,English,Letter,Reached,False,
+2171,Cleveland,65+,Spanish,Text,Reached,False,
+2172,Dayton,18-34,English,None,Not contacted,False,
+2173,Cincinnati,50-64,Spanish,None,Not contacted,True,2026-11-11
+2174,Dayton,65+,English,Call,Not reached,False,
+2175,Dayton,65+,English,Letter,Reached,False,
+2176,Cleveland,35-49,English,Text,Reached,False,
+2177,Cleveland,35-49,English,Call,Reached,False,
+2178,Columbus,65+,English,Letter,Reached,False,
+2179,Columbus,50-64,English,Text,Reached,False,
+2180,Toledo,18-34,English,Text,Reached,True,2026-11-11
+2181,Columbus,65+,English,Text,Not reached,False,
+2182,Columbus,50-64,English,None,Not contacted,False,
+2183,Toledo,35-49,English,Call,Not reached,False,
+2184,Cleveland,50-64,English,None,Not contacted,True,2026-10-23
+2185,Cincinnati,18-34,Spanish,Letter,Reached,False,
+2186,Columbus,35-49,Spanish,Call,Reached,True,2026-11-25
+2187,Toledo,50-64,English,None,Not contacted,True,2026-10-12
+2188,Dayton,18-34,English,None,Not contacted,True,2026-10-07
+2189,Toledo,35-49,English,Letter,Reached,True,2026-10-19
+2190,Columbus,65+,English,Text,Reached,False,
+2191,Cleveland,35-49,Spanish,Letter,Reached,False,
+2192,Toledo,65+,English,Letter,Reached,False,
+2193,Cleveland,65+,English,None,Not contacted,False,
+2194,Columbus,35-49,English,Call,Reached,False,
+2195,Dayton,18-34,English,Letter,Reached,False,
+2196,Cincinnati,35-49,English,Letter,Reached,False,
+2197,Toledo,35-49,English,Call,Not reached,True,2026-11-21
+2198,Toledo,65+,English,Text,Reached,True,2026-10-10
+2199,Columbus,35-49,English,Call,Reached,False,
+2200,Cincinnati,50-64,Spanish,Letter,Reached,False,
+2201,Toledo,35-49,Spanish,Text,Reached,False,
+2202,Columbus,35-49,English,Letter,Reached,False,
+2203,Columbus,18-34,Spanish,Letter,Reached,False,
+2204,Columbus,50-64,English,Text,Reached,False,
+2205,Columbus,35-49,English,None,Not contacted,False,
+2206,Cleveland,50-64,Spanish,Letter,Reached,False,
+2207,Columbus,65+,English,Text,Reached,True,2026-10-15
+2208,Toledo,35-49,English,None,Not contacted,True,2026-10-22
+2209,Cincinnati,18-34,English,None,Not contacted,False,
+2210,Cleveland,35-49,English,Letter,Reached,False,
+2211,Dayton,65+,Spanish,Letter,Reached,False,
+2212,Cleveland,35-49,English,Letter,Reached,False,
+2213,Toledo,18-34,Somali,Letter,Reached,False,
+2214,Cleveland,65+,English,Call,Reached,False,
+2215,Columbus,18-34,English,None,Not contacted,True,2026-11-28
+2216,Dayton,35-49,English,None,Not contacted,False,
+2217,Cleveland,65+,English,Call,Not reached,False,
+2218,Dayton,35-49,Unknown,Letter,Reached,False,
+2219,Dayton,65+,English,None,Not contacted,False,
+2220,Cleveland,35-49,English,Text,Reached,False,
+2221,Cincinnati,50-64,English,Letter,Reached,False,
+2222,Toledo,35-49,English,Call,Not reached,False,
+2223,Cincinnati,50-64,Somali,None,Not contacted,False,
+2224,Cincinnati,18-34,Spanish,Letter,Reached,False,
+2225,Cincinnati,65+,English,Letter,Reached,False,
+2226,Cincinnati,50-64,English,Letter,Reached,False,
+2227,Toledo,50-64,English,Call,Reached,True,2026-10-27
+2228,Cincinnati,65+,English,Call,Not reached,False,
+2229,Dayton,65+,English,Text,Reached,False,
+2230,Columbus,50-64,English,Text,Reached,False,
+2231,Cleveland,65+,English,Call,Reached,False,
+2232,Columbus,65+,English,Letter,Reached,True,2026-10-11
+2233,Columbus,35-49,English,Letter,Reached,False,
+2234,Columbus,65+,Unknown,None,Not contacted,False,
+2235,Cleveland,18-34,English,None,Not contacted,False,
+2236,Toledo,18-34,English,Letter,Reached,False,
+2237,Dayton,65+,English,Call,Reached,False,
+2238,Cincinnati,35-49,Unknown,Call,Reached,False,
+2239,Toledo,50-64,English,Letter,Reached,False,
+2240,Toledo,18-34,English,Letter,Reached,False,
+2241,Cleveland,50-64,English,None,Not contacted,False,
+2242,Cleveland,65+,English,Text,Reached,True,2026-10-30
+2243,Columbus,65+,Spanish,None,Not contacted,False,
+2244,Cleveland,18-34,English,None,Not contacted,False,
+2245,Dayton,65+,Somali,Text,Reached,True,2026-10-14
+2246,Cincinnati,35-49,English,None,Not contacted,True,2026-11-05
+2247,Toledo,18-34,English,Call,Reached,False,
+2248,Columbus,50-64,English,Text,Reached,False,
+2249,Toledo,18-34,English,None,Not contacted,False,
+2250,Cincinnati,65+,English,Letter,Reached,True,2026-11-29
+2251,Cleveland,65+,Spanish,Letter,Reached,False,
+2252,Dayton,65+,English,Letter,Reached,True,2026-10-09
+2253,Dayton,50-64,English,Letter,Reached,False,
+2254,Cleveland,50-64,English,Letter,Reached,False,
+2255,Columbus,50-64,English,Letter,Reached,False,
+2256,Dayton,65+,English,Letter,Reached,True,2026-10-23
+2257,Cincinnati,65+,English,None,Not contacted,False,
+2258,Dayton,35-49,English,None,Not contacted,False,
+2259,Cleveland,65+,English,Text,Reached,False,
+2260,Toledo,65+,Spanish,Text,Reached,True,2026-10-05
+2261,Dayton,35-49,English,Letter,Reached,False,
+2262,Columbus,35-49,English,Letter,Reached,False,
+2263,Cincinnati,65+,Unknown,None,Not contacted,False,
+2264,Columbus,35-49,Unknown,None,Not contacted,False,
+2265,Dayton,18-34,English,Letter,Reached,False,
+2266,Cleveland,65+,Spanish,None,Not contacted,False,
+2267,Dayton,50-64,Somali,Letter,Reached,False,
+2268,Toledo,65+,English,None,Not contacted,True,2026-11-06
+2269,Cleveland,50-64,English,None,Not contacted,False,
+2270,Cleveland,65+,English,Text,Reached,True,2026-10-19
+2271,Cleveland,35-49,English,Call,Reached,True,2026-10-16
+2272,Columbus,35-49,English,None,Not contacted,False,
+2273,Columbus,50-64,Spanish,Letter,Reached,False,
+2274,Columbus,65+,English,Text,Reached,True,2026-10-15
+2275,Toledo,18-34,English,Call,Reached,False,
+2276,Toledo,18-34,English,Text,Not reached,False,
+2277,Columbus,35-49,English,Letter,Reached,False,
+2278,Columbus,18-34,Unknown,Text,Reached,False,
+2279,Columbus,65+,English,Text,Reached,False,
+2280,Columbus,18-34,English,Letter,Reached,False,
+2281,Cleveland,35-49,Somali,None,Not contacted,False,
+2282,Dayton,65+,English,Call,Reached,False,2026-10-06
+2283,Toledo,65+,English,Call,Reached,True,2026-11-13
+2284,Cleveland,50-64,English,Text,Reached,False,
+2285,Columbus,18-34,English,Letter,Reached,False,
+2286,Dayton,50-64,English,Call,Not reached,False,
+2287,Toledo,65+,English,None,Not contacted,False,
+2288,Dayton,35-49,English,None,Not contacted,False,
+2289,Cleveland,65+,English,Letter,Reached,False,
+2290,Cleveland,65+,English,Letter,Reached,False,
+2291,Dayton,65+,English,Letter,Reached,False,
+2292,Dayton,50-64,Spanish,Text,Reached,False,
+2293,Cincinnati,50-64,Unknown,None,Not contacted,False,
+2294,Cincinnati,35-49,English,Text,Reached,True,2026-11-09
+2295,Dayton,50-64,English,Letter,Reached,False,
+2296,Dayton,50-64,English,Call,Not reached,False,
+2297,Columbus,50-64,English,None,Not contacted,False,
+2298,Cincinnati,35-49,English,None,Not contacted,False,
+2299,Columbus,35-49,English,Call,Reached,False,
+2300,Columbus,35-49,English,Text,Reached,False,
+2301,Dayton,65+,English,Call,Reached,False,
+2302,Dayton,65+,Spanish,Call,Not reached,True,2026-10-12
+2303,Cincinnati,65+,English,None,Not contacted,True,2026-10-23
+2304,Columbus,50-64,Unknown,Letter,Reached,False,
+2305,Cincinnati,18-34,English,Text,Reached,False,
+2306,Columbus,50-64,English,None,Not contacted,False,
+2307,Columbus,65+,Spanish,Letter,Reached,False,
+2308,Cleveland,18-34,English,Text,Not reached,False,
+2309,Dayton,18-34,Unknown,Letter,Reached,True,2026-11-13
+2310,Toledo,18-34,English,None,Not contacted,False,
+2311,Cincinnati,35-49,English,Text,Reached,True,2026-11-26
+2312,Cincinnati,65+,English,None,Not contacted,False,
+2313,Cincinnati,18-34,Spanish,Call,Reached,False,
+2314,Dayton,35-49,English,Call,Reached,False,
+2315,Cincinnati,50-64,English,Text,Reached,True,2026-11-10
+2316,Dayton,18-34,English,Text,Reached,False,
+2317,Cincinnati,50-64,English,Text,Reached,False,
+2318,Cincinnati,18-34,English,Call,Reached,False,
+2319,Cincinnati,18-34,English,Letter,Reached,True,2026-10-20
+2320,Toledo,35-49,Somali,Letter,Reached,True,2026-11-28
+2321,Columbus,35-49,English,Text,Reached,False,
+2322,Toledo,50-64,English,Text,Reached,True,2026-10-05
+2323,Dayton,50-64,English,Text,Reached,False,
+2324,Toledo,35-49,English,Letter,Reached,False,
+2325,Toledo,18-34,English,None,Not contacted,True,2026-11-16
+2326,Toledo,50-64,English,Letter,Reached,False,
+2327,Cleveland,65+,Somali,Call,Reached,False,
+2328,Cleveland,65+,English,Text,Reached,False,
+2329,Dayton,18-34,English,Letter,Reached,False,
+2330,Toledo,50-64,Unknown,Letter,Reached,False,
+2331,Cleveland,50-64,English,None,Not contacted,False,
+2332,Toledo,35-49,Somali,Text,Reached,False,
+2333,Cincinnati,18-34,Somali,None,Not contacted,True,2026-11-25
+2334,Cincinnati,35-49,English,Text,Reached,False,
+2335,Dayton,50-64,English,Text,Reached,False,
+2336,Cleveland,50-64,English,Letter,Reached,True,2026-11-18
+2337,Toledo,65+,English,Letter,Reached,False,
+2338,Dayton,65+,Spanish,Letter,Reached,False,
+2339,Cleveland,50-64,English,None,Not contacted,False,
+2340,Toledo,35-49,English,Letter,Reached,False,
+2341,Columbus,65+,English,Call,Not reached,False,
+2342,Cleveland,35-49,English,Letter,Reached,False,
+2343,Columbus,65+,English,Letter,Reached,False,
+2344,Cincinnati,65+,English,Letter,Reached,False,
+2345,Cleveland,18-34,English,Call,Reached,False,
+2346,Cincinnati,18-34,English,Call,Not reached,False,
+2347,Columbus,18-34,Spanish,Text,Reached,False,
+2348,Dayton,65+,English,None,Not contacted,False,
+2349,Cleveland,35-49,English,Letter,Reached,False,
+2350,Dayton,18-34,English,Letter,Reached,False,
+2351,Toledo,18-34,English,Call,Not reached,False,
+2352,Columbus,35-49,English,Call,Reached,False,
+2353,Toledo,18-34,English,None,Not contacted,True,2026-11-30
+2354,Columbus,35-49,English,Text,Reached,False,
+2355,Cleveland,18-34,English,Letter,Reached,False,
+2356,Cincinnati,65+,Spanish,Letter,Reached,True,2026-11-03
+2357,Cincinnati,65+,English,Text,Reached,False,
+2358,Cincinnati,65+,Spanish,None,Not contacted,False,
+2359,Dayton,18-34,English,Letter,Reached,False,
+2360,Dayton,18-34,Somali,Text,Reached,True,2026-11-08
+2361,Dayton,18-34,English,Letter,Reached,False,
+2362,Cleveland,50-64,English,None,Not contacted,True,2026-11-20
+2363,Cincinnati,18-34,English,Text,Reached,False,
+2364,Cleveland,35-49,Spanish,None,Not contacted,False,
+2365,Dayton,65+,English,Text,Reached,False,
+2366,Columbus,50-64,English,Letter,Reached,True,2026-11-30
+2367,Toledo,65+,English,None,Not contacted,True,2026-11-18
+2368,Cleveland,65+,English,Call,Not reached,True,2026-11-24
+2369,Toledo,35-49,English,Letter,Reached,False,
+2370,Toledo,18-34,Spanish,Text,Reached,True,2026-10-07
+2371,Cleveland,18-34,Spanish,Letter,Not reached,False,
+2372,Cleveland,50-64,English,Letter,Reached,False,
+2373,Columbus,50-64,English,Text,Reached,True,2026-11-20
+2374,Toledo,65+,English,Text,Reached,False,
+2375,Dayton,35-49,English,Letter,Reached,False,
+2376,Toledo,50-64,English,None,Not contacted,True,2026-10-25
+2377,Dayton,18-34,English,Call,Not reached,False,
+2378,Cincinnati,18-34,English,Letter,Reached,True,2026-10-31
+2379,Cincinnati,65+,English,Text,Reached,False,
+2380,Dayton,18-34,English,None,Not contacted,False,
+2381,Cincinnati,35-49,Spanish,Letter,Reached,True,2026-11-03
+2382,Cincinnati,18-34,English,Text,Reached,False,
+2383,Dayton,65+,English,Text,Reached,False,
+2384,Dayton,35-49,English,Text,Reached,False,
+2385,Dayton,50-64,English,Call,Not reached,True,2026-11-08
+2386,Toledo,18-34,English,Text,Reached,True,2026-11-01
+2387,Columbus,18-34,English,Text,Reached,False,
+2388,Toledo,50-64,English,Call,Reached,True,2026-11-07
+2389,Cincinnati,35-49,English,Text,Reached,True,2026-11-23
+2390,Toledo,50-64,English,Call,Not reached,False,
+2391,Cincinnati,50-64,English,Text,Reached,False,
+2392,Columbus,65+,Somali,Text,Reached,False,
+2393,Cleveland,35-49,English,Letter,Reached,True,2026-10-20
+2394,Cincinnati,65+,English,Letter,Reached,True,2026-10-26
+2395,Columbus,35-49,English,Call,Reached,False,
+2396,Cincinnati,50-64,English,Text,Reached,False,
+2397,Toledo,18-34,English,None,Not contacted,False,
+2398,Dayton,50-64,English,None,Not contacted,False,
+2399,Dayton,50-64,English,None,Not contacted,False,
+2400,Columbus,35-49,English,Text,Reached,False,

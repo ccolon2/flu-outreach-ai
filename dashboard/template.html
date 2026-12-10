@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did the Flu Shot Campaign Work? An AI Data Intake Demo</title>
+<meta name="claude:search" content="An interactive analytics prototype that joins synthetic health plan outreach, CRM, claims and ad agency files to show whether a flu shot reminder campaign worked. It shows AI column mapping for messy files, a member ID join table, charts of flu shot rates by channel and region, and a box to ask the data questions in plain English. A portfolio demo of an AI data intake pipeline and auto-generated dashboard.">
+<style>
+.viz-root{
+  color-scheme:light;
+  --bg:#f6f5f2; --surface-1:#ffffff; --border:#e4e2dc;
+  --text-primary:#191919; --text-secondary:#666666; --grid:#ececec;
+  --series-1:#257de0; --baseline:#a3a3a3; --accent-soft:#e8f1fc;
+  --good:#006c10; --warn-bg:#fff6e0; --warn-ink:#7a5200;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    color-scheme:dark;
+    --bg:#121212; --surface-1:#191919; --border:#2e2e2e;
+    --text-primary:#efefef; --text-secondary:#9c9c9c; --grid:#2a2a2a;
+    --series-1:#338ced; --baseline:#6e6e6e; --accent-soft:#16263a;
+    --good:#0aac23; --warn-bg:#2e2510; --warn-ink:#f2c46b;
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  color-scheme:dark;
+  --bg:#121212; --surface-1:#191919; --border:#2e2e2e;
+  --text-primary:#efefef; --text-secondary:#9c9c9c; --grid:#2a2a2a;
+  --series-1:#338ced; --baseline:#6e6e6e; --accent-soft:#16263a;
+  --good:#0aac23; --warn-bg:#2e2510; --warn-ink:#f2c46b;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+.viz-root{background:var(--bg);color:var(--text-primary);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 22px 64px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:20px;margin:0 0 4px}
+h3{font-size:15px;margin:0 0 8px}
+p{margin:0 0 10px}
+.muted{color:var(--text-secondary)}
+.small{font-size:13px}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--series-1);margin-bottom:6px}
+.lede{font-size:17px;max-width:760px;color:var(--text-secondary)}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:20px}
+section{margin-top:40px}
+.step{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--series-1);color:#fff;font-weight:700;font-size:13px;margin-right:10px;vertical-align:2px}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.flow .card{padding:16px}
+.flow .tag{font-size:12px;color:var(--text-secondary)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.grid2>*,.flow>*,.kpis>*{min-width:0}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.kpi .v{font-size:30px;font-weight:700;line-height:1.1}
+.kpi .l{font-size:13px;color:var(--text-secondary)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);padding:7px 12px}
+button.on{background:var(--series-1);border-color:var(--series-1);color:#fff}
+button.primary{background:var(--series-1);border-color:var(--series-1);color:#fff;font-weight:600}
+button:disabled{opacity:.55;cursor:default}
+.tblwrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--text-secondary);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--accent-soft);padding:1px 5px;border-radius:4px}
+.issues li{margin-bottom:4px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--series-1);font-weight:600}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:8px;padding:10px 12px;font-size:13px}
+svg text{font-family:inherit}
+.chart{width:100%;height:auto;display:block}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:9;max-width:240px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--text-secondary);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ask{display:flex;gap:8px;margin-top:10px}
+.ask input{flex:1;font:inherit;padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips button{font-size:13px;padding:5px 10px;border-radius:999px}
+.answer{white-space:pre-wrap;margin-top:14px;min-height:20px}
+.toolcall{font-size:12px;color:var(--text-secondary);margin-top:8px}
+.ai-only{display:none}
+.ai-on .ai-only{display:block}
+.ai-on .ai-off{display:none}
+footer{margin-top:48px;font-size:13px;color:var(--text-secondary)}
+@media (max-width:760px){.flow,.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="viz-root" id="root">
+<div class="wrap">
+
+<div class="kicker">AI analytics prototype · synthetic data</div>
+<h1>Did the flu shot campaign work?</h1>
+<p class="lede">A health plan sends flu shot reminders, but the letter, the send log and the claims that show who got vaccinated live in separate systems. This prototype uses Claude to read four messy files, match them by member and answer the question automatically.</p>
+
+<div class="flow">
+  <div class="card"><div class="tag">Digital asset library + campaign tool</div><h3>What was sent, and to whom</h3><p class="small muted">Letter, text or call script, logged per member.</p></div>
+  <div class="card"><div class="tag">CRM</div><h3>Who the member is</h3><p class="small muted">Region, age, language, contact preference.</p></div>
+  <div class="card"><div class="tag">Claims + outside ad agency</div><h3>What happened next</h3><p class="small muted">Flu shot claims, plus Google Ads spend by city.</p></div>
+</div>
+
+<!-- STEP 1 -->
+<section>
+  <h2><span class="step">1</span>AI data intake</h2>
+  <p class="muted">Claude reads the first lines of each file, works out what system it came from, maps its columns to one standard format, and flags problems. The pipeline then applies only a fixed list of safe transforms, so nothing Claude writes runs as code.</p>
+  <div class="tabs" id="fileTabs"></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Raw file <span class="muted small" id="rawName"></span></h3>
+      <div class="tblwrap"><table id="rawTbl"></table></div>
+    </div>
+    <div class="card">
+      <h3>Claude's read <span class="badge" id="mapSource"></span></h3>
+      <p id="mapSummary"></p>
+      <div class="tblwrap"><table id="mapTbl"></table></div>
+      <h3 style="margin-top:14px">Issues flagged</h3>
+      <ul class="issues small" id="mapIssues"></ul>
+      <div class="ai-only"><button class="primary" id="rerun">Run this intake live with Claude</button> <span class="small muted" id="rerunStatus"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 2 -->
+<section>
+  <h2><span class="step">2</span>Connect the systems</h2>
+  <p class="muted">Each system writes the same member ID differently. After cleaning, they all join on one key.</p>
+  <div class="card tblwrap">
+    <table>
+      <thead><tr><th>System</th><th>Raw ID example</th><th>Cleaned</th><th class="num">Matched to CRM</th></tr></thead>
+      <tbody id="joinTbl"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- STEP 3 -->
+<section>
+  <h2><span class="step">3</span>The answer: an automatic dashboard</h2>
+  <p class="muted" id="windowNote"></p>
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Flu shot rate by outreach channel</h3>
+      <p class="small muted">Members who received the message, compared with members who were not contacted</p>
+      <svg class="chart" id="chChannel" viewBox="0 0 460 230" role="img" aria-label="Flu shot rate by channel"></svg>
+    </div>
+    <div class="card">
+      <h3>Flu shot rate by region</h3>
+      <div class="legend"><span><i style="background:var(--baseline)"></i>Not contacted</span><span><i style="background:var(--series-1)"></i>Reached</span></div>
+      <svg class="chart" id="chRegion" viewBox="0 0 460 230" role="img" aria-label="Flu shot rate by region"></svg>
+    </div>
+  </div>
+
+  <div class="grid2" style="margin-top:16px">
+    <div class="card">
+      <h3>The letter only exists in English</h3>
+      <p class="small muted">The asset library ID (<code>DAM-4471 Flu Letter EN</code>) on each send links back to the letter itself. Joined with CRM language:</p>
+      <div class="tblwrap"><table id="langTbl"></table></div>
+      <p class="note" style="margin-top:10px">Small groups, so treat this as a lead to check, not a finding. A translated letter is a cheap test.</p>
+    </div>
+    <div class="card">
+      <h3>Agency ad spend by region</h3>
+      <p class="small muted">From the agency report, converted from rupees at an assumed <span id="fx"></span> per US dollar. Ads are reported by city, so they only compare at region level.</p>
+      <div class="tblwrap"><table id="adsTbl"></table></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 4 -->
+<section>
+  <h2><span class="step">4</span>Ask the data a question</h2>
+  <div class="card">
+    <div class="ai-only">
+      <p class="muted">Claude answers by calling a query tool over the joined member table, so every number comes from the data, not from a guess.</p>
+      <div class="ask"><input id="q" placeholder="e.g. Which age group responded best to texts?" maxlength="300"><button class="primary" id="askBtn">Ask</button></div>
+      <div class="chips" id="chips"></div>
+      <div class="toolcall" id="toolLog"></div>
+      <div class="answer" id="answer"></div>
+    </div>
+    <div class="ai-off">
+      <p class="muted">Open this page in Claude while signed in to ask questions in plain English. Claude answers by calling a query tool over the joined member table. Example questions: <em>Which region should get a follow-up call first? Did texts work better for younger members?</em></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How this would scale</h2>
+  <div class="grid2">
+    <div class="card"><h3>Real sources</h3><p class="small muted">Swap the CSVs for scheduled pulls from the CRM, the campaign tool, the claims warehouse and the Google Ads API. The AI intake step handles new vendor files without hand-written mapping code.</p></div>
+    <div class="card"><h3>Humans in the loop</h3><p class="small muted">Claude proposes each mapping and lists issues; an analyst approves it once, and it is reused every run. A proper test would randomly hold out members to measure true lift.</p></div>
+  </div>
+</section>
+
+<footer>
+  All members, claims and ad figures are synthetic, generated for this demo. No real member data is used.
+  The comparison between contacted and not-contacted members is observational, not a randomized test.
+  Built with Python and Claude.
+</footer>
+</div>
+<div class="tip" id="tip"></div>
+</div>
+
+<script id="results" type="application/json">__RESULTS__</script>
+<script id="members" type="application/json">__MEMBERS__</script>
+<script id="rawSamples" type="application/json">__RAW__</script>
+<script>
+const R = JSON.parse(document.getElementById('results').textContent);
+const M = JSON.parse(document.getElementById('members').textContent);
+const RAW = JSON.parse(document.getElementById('rawSamples').textContent);
+const $ = id => document.getElementById(id);
+const pct = x => (x*100).toFixed(1) + '%';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => Number(n).toLocaleString('en-US');
+const tip = $('tip');
+function showTip(e, html){ tip.innerHTML = html; tip.style.display='block'; const x=Math.min(e.clientX+14, innerWidth-250); tip.style.left=x+'px'; tip.style.top=(e.clientY+14)+'px'; }
+function hideTip(){ tip.style.display='none'; }
+
+/* ---------- Step 1: intake ---------- */
+const FILES = Object.keys(R.intake);
+let current = FILES[0];
+const mapState = {};
+FILES.forEach(f => mapState[f] = {...R.intake[f], live:false});
+
+function renderFile(f){
+  current = f;
+  document.querySelectorAll('#fileTabs button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
+  $('rawName').textContent = f;
+  const lines = RAW[f];
+  $('rawTbl').innerHTML = lines.map((row,i) => '<tr>' + row.map(c => (i===0 && R.intake[f].skip_lines===0 ? '<th>' : '<td>') + esc(c) + (i===0 && R.intake[f].skip_lines===0 ? '</th>' : '</td>')).join('') + '</tr>').join('');
+  const m = mapState[f];
+  $('mapSource').textContent = m.live ? 'Claude, live just now' : 'Claude, saved run';
+  $('mapSummary').textContent = `Identified as "${m.source_type}" data. ${m.summary || ''}`;
+  $('mapTbl').innerHTML = '<tr><th>Standard column</th><th>From raw column</th><th>Transform</th></tr>' +
+    Object.entries(m.columns).map(([k,v]) => `<tr><td><code>${esc(k)}</code></td><td>${esc(v.from ?? '(constant)')}</td><td>${esc(v.transform)}</td></tr>`).join('');
+  $('mapIssues').innerHTML = (m.issues||[]).map(i => `<li>${esc(i)}</li>`).join('');
+  $('rerunStatus').textContent = '';
+}
+$('fileTabs').innerHTML = FILES.map(f => `<button data-f="${esc(f)}">${esc(f)}</button>`).join('');
+$('fileTabs').addEventListener('click', e => { if (e.target.dataset.f) renderFile(e.target.dataset.f); });
+renderFile(current);
+
+/* ---------- Step 2: join ---------- */
+(function(){
+  const j = R.join;
+  const rows = [
+    ['CRM', 'CS-000847', '847', `${fmt(j.members)} members (the base list)`],
+    ['Campaign send log', '847', '847', `${fmt(j.outreach_matched)} of ${fmt(j.outreach_rows)} sends`],
+    ['Claims', '000847-A', '847', `${fmt(j.claims_members_matched)} of ${fmt(j.claims_members)} members with claims`],
+    ['Agency ads report', 'Columbus, Ohio, United States', 'Columbus', 'Joined by region (no member IDs)'],
+  ];
+  $('joinTbl').innerHTML = rows.map(r => `<tr><td>${esc(r[0])}</td><td><code>${esc(r[1])}</code></td><td><code>${esc(r[2])}</code></td><td class="num">${esc(r[3])}</td></tr>`).join('');
+})();
+
+/* ---------- Step 3: dashboard ---------- */
+const H = R.headline;
+const lift = H.reached.rate - H.not_contacted.rate;
+$('windowNote').textContent = `Campaign ${R.campaign.id}. A flu shot counts if a claim shows one between Oct 1 and Nov 30, 2026, after the member's message was sent.`;
+$('kpis').innerHTML = [
+  [pct(H.reached.rate), `flu shot rate, members reached (${fmt(H.reached.n)})`],
+  [pct(H.not_contacted.rate), `flu shot rate, not contacted (${fmt(H.not_contacted.n)})`],
+  ['+' + (lift*100).toFixed(1) + ' pts', 'difference for members reached'],
+  ['~' + Math.round(lift * H.reached.n), 'more shots than if reached members matched the not-contacted rate'],
+].map(([v,l]) => `<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+
+function barChart(svg, items){
+  const W=460, rowH=40, left=110, right=60, top=8, max=Math.max(...items.map(d=>d.rate))*1.1;
+  const x = v => left + (W-left-right) * v / max;
+  let s = '';
+  [0,.1,.2,.3,.4].filter(t=>t<=max).forEach(t => { s += `<line x1="${x(t)}" x2="${x(t)}" y1="${top}" y2="${top+items.length*rowH}" stroke="var(--grid)"/><text x="${x(t)}" y="${top+items.length*rowH+16}" font-size="11" text-anchor="middle" fill="var(--text-secondary)">${t*100}%</text>`; });
+  items.forEach((d,i) => {
+    const y = top + i*rowH + 8, h = rowH-16, w = Math.max(2, x(d.rate)-left);
+    s += `<text x="${left-10}" y="${y+h/2+4}" font-size="13" text-anchor="end" fill="var(--text-primary)">${esc(d.label)}</text>`;
+    s += `<path d="M${left},${y} h${w-4} a4,4 0 0 1 4,4 v${h-8} a4,4 0 0 1 -4,4 h${-(w-4)} z" fill="${d.color}"/>`;
+    s += `<text x="${left+w+6}" y="${y+h/2+4}" font-size="12" fill="var(--text-primary)">${pct(d.rate)}</text>`;
+    s += `<rect x="0" y="${y-6}" width="${W}" height="${h+12}" fill="transparent" data-tip="${esc(`<b>${esc(d.label)}</b><br>${pct(d.rate)} got a flu shot<br>${fmt(d.shots)} of ${fmt(d.n)} members`)}"/>`;
+  });
+  svg.setAttribute('viewBox', `0 0 ${W} ${top+items.length*rowH+24}`);
+  svg.innerHTML = s;
+}
+const C = R.by_channel_reached;
+barChart($('chChannel'), [
+  {label:'Not contacted', ...H.not_contacted, color:'var(--baseline)'},
+  {label:'Letter', ...C.Letter, color:'var(--series-1)'},
+  {label:'Text', ...C.Text, color:'var(--series-1)'},
+  {label:'Call', ...C.Call, color:'var(--series-1)'},
+]);
+
+(function regionChart(){
+  const svg=$('chRegion'), regs=Object.keys(R.by_region), W=460, left=100, right=50, top=8, rowH=38;
+  const vals = regs.flatMap(r=>[R.by_region[r].reached.rate, R.by_region[r].not_contacted.rate]);
+  const lo=0.1, hi=Math.max(...vals)+0.04, x=v=>left+(W-left-right)*(v-lo)/(hi-lo);
+  let s='';
+  [.1,.2,.3,.4].filter(t=>t<=hi).forEach(t=>{ s+=`<line x1="${x(t)}" x2="${x(t)}" y1="${top}" y2="${top+regs.length*rowH}" stroke="var(--grid)"/><text x="${x(t)}" y="${top+regs.length*rowH+16}" font-size="11" text-anchor="middle" fill="var(--text-secondary)">${Math.round(t*100)}%</text>`; });
+  regs.forEach((r,i)=>{
+    const d=R.by_region[r], y=top+i*rowH+rowH/2, a=x(d.not_contacted.rate), b=x(d.reached.rate);
+    s+=`<text x="${left-10}" y="${y+4}" font-size="13" text-anchor="end" fill="var(--text-primary)">${esc(r)}</text>`;
+    s+=`<line x1="${a}" x2="${b}" y1="${y}" y2="${y}" stroke="var(--grid)" stroke-width="2"/>`;
+    s+=`<circle cx="${a}" cy="${y}" r="6" fill="var(--baseline)" stroke="var(--surface-1)" stroke-width="2"/>`;
+    s+=`<circle cx="${b}" cy="${y}" r="6" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2"/>`;
+    s+=`<text x="${Math.max(a,b)+12}" y="${y+4}" font-size="12" fill="var(--text-secondary)">${(d.reached.rate-d.not_contacted.rate>=0?'+':'')}${((d.reached.rate-d.not_contacted.rate)*100).toFixed(1)}</text>`;
+    s+=`<rect x="0" y="${y-rowH/2}" width="${W}" height="${rowH}" fill="transparent" data-tip="${esc(`<b>${esc(r)}</b><br>Reached: ${pct(d.reached.rate)} (${fmt(d.reached.n)})<br>Not contacted: ${pct(d.not_contacted.rate)} (${fmt(d.not_contacted.n)})`)}"/>`;
+  });
+  svg.setAttribute('viewBox',`0 0 ${W} ${top+regs.length*rowH+24}`);
+  svg.innerHTML=s;
+})();
+document.querySelectorAll('svg.chart').forEach(svg=>{
+  svg.addEventListener('mousemove', e=>{ const t=e.target.getAttribute && e.target.getAttribute('data-tip'); t ? showTip(e,t) : hideTip(); });
+  svg.addEventListener('mouseleave', hideTip);
+});
+
+$('langTbl').innerHTML = '<tr><th>Language</th><th class="num">Got the letter</th><th class="num">Not contacted</th><th class="num">Members (letter / none)</th></tr>' +
+  Object.entries(R.letter_by_language).map(([l,d]) => `<tr><td>${esc(l)}</td><td class="num">${pct(d.letter_reached.rate)}</td><td class="num">${pct(d.not_contacted.rate)}</td><td class="num">${d.letter_reached.n} / ${d.not_contacted.n}</td></tr>`).join('');
+
+$('fx').textContent = '₹' + R.campaign.inr_per_usd;
+$('adsTbl').innerHTML = '<tr><th>Region</th><th class="num">Spend (USD)</th><th class="num">Clicks</th><th class="num">Cost per click</th><th class="num">Flu shot rate, all members</th></tr>' +
+  Object.entries(R.ads_by_region).map(([r,d]) => `<tr><td>${esc(r)}</td><td class="num">$${fmt(Math.round(d.cost_usd))}</td><td class="num">${fmt(d.clicks)}</td><td class="num">$${(d.cost_usd/d.clicks).toFixed(2)}</td><td class="num">${pct(R.region_rate_all[r].rate)}</td></tr>`).join('');
+
+/* ---------- Live AI (only when the page can ask Claude) ---------- */
+const F = M.fields, ROWS = M.rows.map(r => Object.fromEntries(F.map((f,i)=>[f,r[i]])));
+function queryMembers({group_by=[], filter={}} = {}){
+  const allowed = ['region','age_group','language','channel','group'];
+  group_by = (Array.isArray(group_by)?group_by:[group_by]).filter(g=>allowed.includes(g)).slice(0,2);
+  let rows = ROWS;
+  for (const [k,v] of Object.entries(filter||{})) if (allowed.includes(k)) rows = rows.filter(r => String(r[k]).toLowerCase() === String(v).toLowerCase());
+  const g = {};
+  rows.forEach(r => { const key = group_by.map(k=>r[k]).join(' | ') || 'all'; (g[key] ||= {members:0, flu_shots:0}); g[key].members++; g[key].flu_shots += r.flu_shot; });
+  return Object.entries(g).map(([k,v]) => ({group:k, members:v.members, flu_shots:v.flu_shots, rate: +(v.flu_shots/v.members).toFixed(4)})).sort((a,b)=>b.members-a.members).slice(0,40);
+}
+const TOOL = {
+  name:'query_members',
+  description:'Count members and flu shots in the joined member table. Optional group_by (up to 2 of: region, age_group, language, channel, group) and filter (exact match on those fields). channel is one of Letter, Text, Call, None. group is one of Reached, Not reached, Not contacted. Returns members, flu_shots and rate per group.',
+  inputSchema:{type:'object',properties:{group_by:{type:'array',items:{type:'string',enum:['region','age_group','language','channel','group']}},filter:{type:'object',additionalProperties:{type:'string'}}}},
+  execute(input){ const out = queryMembers(input); logTool(input); return out; }
+};
+function logTool(input){ const el=$('toolLog'); el.textContent = (el.textContent ? el.textContent + '\n' : '') + 'Queried the member table: ' + JSON.stringify(input); }
+
+let sample = null;
+(async () => {
+  if (!window.claude || !window.claude.use) return;
+  try { sample = await window.claude.use('sample'); } catch(e) { sample = null; }
+  if (!sample) return;
+  document.getElementById('root').classList.add('ai-on');
+})();
+
+const CHIPS = ['Which region should get follow-up calls first?','Did texts work better for younger members?','How did Spanish speakers respond to each channel?','What share of failed sends still got a shot?'];
+$('chips').innerHTML = CHIPS.map(c=>`<button>${esc(c)}</button>`).join('');
+$('chips').addEventListener('click', e => { if (e.target.tagName==='BUTTON'){ $('q').value = e.target.textContent; ask(); } });
+$('askBtn').addEventListener('click', ask);
+$('q').addEventListener('keydown', e => { if (e.key==='Enter') ask(); });
+
+let ctrl = null;
+async function ask(){
+  const q = $('q').value.trim(); if (!q || !sample) return;
+  if (ctrl) ctrl.abort(); ctrl = new AbortController();
+  $('answer').textContent = 'Thinking...'; $('toolLog').textContent = ''; $('askBtn').disabled = true;
+  const prompt = `You are a health plan analyst answering a question about a flu shot outreach campaign (synthetic demo data).
+Data: one row per member with region, age_group, language, channel (Letter/Text/Call/None), group (Reached = message delivered, Not reached = send failed, Not contacted = no outreach), and flu_shot (1 if a flu shot claim followed the message within Oct 1 - Nov 30, 2026).
+Use the query_members tool to get every number you cite. Compare against the Not contacted group where it helps. Mention when a group has fewer than about 50 members. Note that this is observational, so differences are not proof of cause.
+Answer in plain English in 3-6 short sentences, no markdown headers.
+Question: ${q}`;
+  try {
+    await sample(prompt, { tools:[TOOL], signal: ctrl.signal, cache:false, onText: ({text}) => { $('answer').textContent = text; } });
+  } catch (e) {
+    $('answer').textContent = e && e.code === 'rate_limited' ? 'Too many questions at once. Please wait a moment and try again.' : (e && e.code === 'not_granted' ? 'Claude access was not granted for this page.' : 'Something went wrong. Please try again.');
+  } finally { $('askBtn').disabled = false; }
+}
+
+$('rerun').addEventListener('click', async () => {
+  if (!sample) return;
+  const f = current, btn = $('rerun');
+  btn.disabled = true; $('rerunStatus').textContent = 'Claude is reading the file...';
+  const prompt = `You are a data intake assistant for a health plan analytics team. Below are the first lines of a file from an unknown internal or vendor system.
+1. Decide which source it is: one of members, outreach, claims, ads.
+2. Map each needed standard column to the raw column it comes from.
+3. Pick ONE transform per column from: member_id_digits, date, trim_title, channel_normalize, delivered_flag, number, money, city_from_location, keep.
+4. List data quality issues a human analyst should know about (max 5, one sentence each).
+Standard schema: members[member_id, region, dob, language, preferred_contact]; outreach[member_id, campaign, channel, sent_date, delivered, asset_id]; claims[member_id, service_date, procedure_code]; ads[week_start, region, impressions, clicks, cost, currency, conversions].
+Return JSON only: {"source_type": string, "summary": one sentence, "columns": {standard_column: {"from": raw column or null, "transform": string}}, "issues": [string]}
+File name: ${f}
+First lines:
+${RAW[f].map(r=>r.join(',')).join('\n')}`;
+  try {
+    const out = await sample.json(prompt, { cache:false });
+    if (!out || typeof out !== 'object' || !out.columns) throw new Error('bad');
+    mapState[f] = { ...mapState[f], source_type: String(out.source_type||''), summary: String(out.summary||''), columns: out.columns, issues: Array.isArray(out.issues)? out.issues.map(String) : [], live:true };
+    renderFile(f);
+    $('rerunStatus').textContent = 'Done. This is a fresh answer from Claude.';
+  } catch (e) {
+    $('rerunStatus').textContent = e && e.code === 'rate_limited' ? 'Busy. Try again in a moment.' : 'Could not complete the live run. The saved result is still shown.';
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>

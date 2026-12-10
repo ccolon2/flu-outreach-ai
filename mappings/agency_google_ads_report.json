@@ -1,0 +1,63 @@
+{
+  "source_type": "ads",
+  "skip_lines": 3,
+  "drop_rows_where": {
+    "Week": "Total"
+  },
+  "summary": "Outside agency's weekly Google Ads report by city, with cost in Indian rupees.",
+  "columns": {
+    "week_start": {
+      "from": "Week",
+      "transform": "date",
+      "params": {
+        "formats": [
+          "%d/%m/%Y"
+        ]
+      }
+    },
+    "region": {
+      "from": "Location (City)",
+      "transform": "city_from_location",
+      "params": {
+        "example": "Columbus, Ohio, United States -> Columbus"
+      }
+    },
+    "impressions": {
+      "from": "Impr.",
+      "transform": "number",
+      "params": {}
+    },
+    "clicks": {
+      "from": "Clicks",
+      "transform": "number",
+      "params": {}
+    },
+    "cost": {
+      "from": "Cost (INR)",
+      "transform": "money",
+      "params": {
+        "currency": "INR"
+      }
+    },
+    "currency": {
+      "from": null,
+      "transform": "keep",
+      "params": {
+        "value": "INR"
+      }
+    },
+    "conversions": {
+      "from": "Conv.",
+      "transform": "number",
+      "params": {}
+    }
+  },
+  "issues": [
+    "3 title lines above the real header.",
+    "Dates are day-first (01/10/2026 = Oct 1), unlike the US-format outreach log.",
+    "Cost is in rupees with a currency symbol and commas - convert to USD before comparing.",
+    "Last row is a Total row - drop it to avoid double counting.",
+    "Ad data is by city, not by member, so it can only be compared at the region level."
+  ],
+  "generated_by": "Claude (saved run)"
+}

@@ -1,0 +1,421 @@
+{
+  "generated": "2026-12-09",
+  "campaign": {
+    "id": "FLU26-A",
+    "window": [
+      "2026-10-01",
+      "2026-11-30"
+    ],
+    "inr_per_usd": 84.0
+  },
+  "intake": {
+    "crm_member_export.csv": {
+      "rows": 2400,
+      "source_type": "members",
+      "summary": "CRM member roster: one row per member with demographics and contact preference.",
+      "issues": [
+        "DOB uses three different date formats, including 2-digit years (17-Jul-58).",
+        "Some city values are lowercase with trailing spaces.",
+        "A few members have a blank language.",
+        "Contains names and phone numbers that are not needed for this analysis - dropped."
+      ],
+      "generated_by": "Claude (saved run)",
+      "skip_lines": 0,
+      "drop_rows_where": null,
+      "columns": {
+        "member_id": {
+          "from": "Member_ID",
+          "transform": "member_id_digits"
+        },
+        "region": {
+          "from": "County/City",
+          "transform": "trim_title"
+        },
+        "dob": {
+          "from": "DOB",
+          "transform": "date"
+        },
+        "language": {
+          "from": "Lang",
+          "transform": "keep"
+        },
+        "preferred_contact": {
+          "from": "Pref Contact",
+          "transform": "keep"
+        }
+      }
+    },
+    "outreach_log_FLU26.csv": {
+      "rows": 1739,
+      "source_type": "outreach",
+      "summary": "Campaign tool send log for the FLU26-A flu reminder campaign.",
+      "issues": [
+        "Channel is spelled 9 different ways for 3 real channels.",
+        "Member IDs have no 'CS-' prefix and no leading zeros, so they won't match the CRM as-is.",
+        "'Returned mail', 'Undeliverable' and 'No answer' mean the member never got the message.",
+        "asset_id links each send to the letter/script in the digital asset library."
+      ],
+      "generated_by": "Claude (saved run)",
+      "skip_lines": 0,
+      "drop_rows_where": null,
+      "columns": {
+        "member_id": {
+          "from": "mbr_id",
+          "transform": "member_id_digits"
+        },
+        "campaign": {
+          "from": "campaign",
+          "transform": "keep"
+        },
+        "channel": {
+          "from": "chnl",
+          "transform": "channel_normalize"
+        },
+        "sent_date": {
+          "from": "sent_dt",
+          "transform": "date"
+        },
+        "delivered": {
+          "from": "delivery_status",
+          "transform": "delivered_flag"
+        },
+        "asset_id": {
+          "from": "asset_id",
+          "transform": "keep"
+        }
+      }
+    },
+    "claims_extract_q4.csv": {
+      "rows": 2349,
+      "source_type": "claims",
+      "summary": "Medical and pharmacy claims; flu shots are identified by their vaccine procedure (CPT) codes.",
+      "issues": [
+        "Member ID has a '-A' suffix and a third ID format.",
+        "Most rows are not flu shots - filter on flu vaccine procedure codes.",
+        "Dates are compact YYYYMMDD."
+      ],
+      "generated_by": "Claude (saved run)",
+      "skip_lines": 0,
+      "drop_rows_where": null,
+      "columns": {
+        "member_id": {
+          "from": "MEMBER_NBR",
+          "transform": "member_id_digits"
+        },
+        "service_date": {
+          "from": "SVC_DT",
+          "transform": "date"
+        },
+        "procedure_code": {
+          "from": "PROC_CD",
+          "transform": "keep"
+        }
+      }
+    },
+    "agency_google_ads_report.csv": {
+      "rows": 40,
+      "source_type": "ads",
+      "summary": "Outside agency's weekly Google Ads report by city, with cost in Indian rupees.",
+      "issues": [
+        "3 title lines above the real header.",
+        "Dates are day-first (01/10/2026 = Oct 1), unlike the US-format outreach log.",
+        "Cost is in rupees with a currency symbol and commas - convert to USD before comparing.",
+        "Last row is a Total row - drop it to avoid double counting.",
+        "Ad data is by city, not by member, so it can only be compared at the region level."
+      ],
+      "generated_by": "Claude (saved run)",
+      "skip_lines": 3,
+      "drop_rows_where": {
+        "Week": "Total"
+      },
+      "columns": {
+        "week_start": {
+          "from": "Week",
+          "transform": "date"
+        },
+        "region": {
+          "from": "Location (City)",
+          "transform": "city_from_location"
+        },
+        "impressions": {
+          "from": "Impr.",
+          "transform": "number"
+        },
+        "clicks": {
+          "from": "Clicks",
+          "transform": "number"
+        },
+        "cost": {
+          "from": "Cost (INR)",
+          "transform": "money"
+        },
+        "currency": {
+          "from": null,
+          "transform": "keep"
+        },
+        "conversions": {
+          "from": "Conv.",
+          "transform": "number"
+        }
+      }
+    }
+  },
+  "join": {
+    "members": 2400,
+    "outreach_matched": 1739,
+    "outreach_rows": 1739,
+    "claims_members_matched": 1598,
+    "claims_members": 1598,
+    "flu_shot_claims": 818,
+    "claims_rows": 2349,
+    "ads_total_rows_dropped": 1
+  },
+  "headline": {
+    "reached": {
+      "n": 1534,
+      "shots": 456,
+      "rate": 0.2973
+    },
+    "not_contacted": {
+      "n": 661,
+      "shots": 155,
+      "rate": 0.2345
+    },
+    "not_reached": {
+      "n": 205,
+      "shots": 38,
+      "rate": 0.1854
+    },
+    "overall": {
+      "n": 2400,
+      "shots": 649,
+      "rate": 0.2704
+    }
+  },
+  "by_channel_reached": {
+    "Call": {
+      "n": 237,
+      "shots": 89,
+      "rate": 0.3755
+    },
+    "Letter": {
+      "n": 714,
+      "shots": 190,
+      "rate": 0.2661
+    },
+    "Text": {
+      "n": 583,
+      "shots": 177,
+      "rate": 0.3036
+    }
+  },
+  "by_region": {
+    "Cincinnati": {
+      "reached": {
+        "n": 328,
+        "shots": 98,
+        "rate": 0.2988
+      },
+      "not_contacted": {
+        "n": 140,
+        "shots": 39,
+        "rate": 0.2786
+      }
+    },
+    "Cleveland": {
+      "reached": {
+        "n": 281,
+        "shots": 72,
+        "rate": 0.2562
+      },
+      "not_contacted": {
+        "n": 117,
+        "shots": 24,
+        "rate": 0.2051
+      }
+    },
+    "Columbus": {
+      "reached": {
+        "n": 329,
+        "shots": 114,
+        "rate": 0.3465
+      },
+      "not_contacted": {
+        "n": 139,
+        "shots": 35,
+        "rate": 0.2518
+      }
+    },
+    "Dayton": {
+      "reached": {
+        "n": 303,
+        "shots": 85,
+        "rate": 0.2805
+      },
+      "not_contacted": {
+        "n": 148,
+        "shots": 35,
+        "rate": 0.2365
+      }
+    },
+    "Toledo": {
+      "reached": {
+        "n": 293,
+        "shots": 87,
+        "rate": 0.2969
+      },
+      "not_contacted": {
+        "n": 117,
+        "shots": 22,
+        "rate": 0.188
+      }
+    }
+  },
+  "by_age_group": {
+    "18-34": {
+      "reached": {
+        "n": 379,
+        "shots": 97,
+        "rate": 0.2559
+      },
+      "not_contacted": {
+        "n": 174,
+        "shots": 38,
+        "rate": 0.2184
+      }
+    },
+    "35-49": {
+      "reached": {
+        "n": 409,
+        "shots": 112,
+        "rate": 0.2738
+      },
+      "not_contacted": {
+        "n": 166,
+        "shots": 33,
+        "rate": 0.1988
+      }
+    },
+    "50-64": {
+      "reached": {
+        "n": 358,
+        "shots": 110,
+        "rate": 0.3073
+      },
+      "not_contacted": {
+        "n": 160,
+        "shots": 38,
+        "rate": 0.2375
+      }
+    },
+    "65+": {
+      "reached": {
+        "n": 388,
+        "shots": 137,
+        "rate": 0.3531
+      },
+      "not_contacted": {
+        "n": 161,
+        "shots": 46,
+        "rate": 0.2857
+      }
+    }
+  },
+  "letter_by_language": {
+    "English": {
+      "letter_reached": {
+        "n": 548,
+        "shots": 148,
+        "rate": 0.2701
+      },
+      "not_contacted": {
+        "n": 515,
+        "shots": 115,
+        "rate": 0.2233
+      }
+    },
+    "Spanish": {
+      "letter_reached": {
+        "n": 83,
+        "shots": 20,
+        "rate": 0.241
+      },
+      "not_contacted": {
+        "n": 74,
+        "shots": 19,
+        "rate": 0.2568
+      }
+    },
+    "Somali": {
+      "letter_reached": {
+        "n": 37,
+        "shots": 8,
+        "rate": 0.2162
+      },
+      "not_contacted": {
+        "n": 31,
+        "shots": 10,
+        "rate": 0.3226
+      }
+    }
+  },
+  "ads_by_region": {
+    "Cincinnati": {
+      "impressions": 116020.0,
+      "clicks": 1890.0,
+      "cost_usd": 1489.7,
+      "conversions": 98.0
+    },
+    "Cleveland": {
+      "impressions": 57753.0,
+      "clicks": 924.0,
+      "cost_usd": 769.5,
+      "conversions": 49.0
+    },
+    "Columbus": {
+      "impressions": 127986.0,
+      "clicks": 2173.0,
+      "cost_usd": 1680.91,
+      "conversions": 101.0
+    },
+    "Dayton": {
+      "impressions": 83210.0,
+      "clicks": 1249.0,
+      "cost_usd": 987.94,
+      "conversions": 45.0
+    },
+    "Toledo": {
+      "impressions": 46897.0,
+      "clicks": 760.0,
+      "cost_usd": 614.11,
+      "conversions": 36.0
+    }
+  },
+  "region_rate_all": {
+    "Cincinnati": {
+      "n": 510,
+      "shots": 142,
+      "rate": 0.2784
+    },
+    "Cleveland": {
+      "n": 435,
+      "shots": 104,
+      "rate": 0.2391
+    },
+    "Columbus": {
+      "n": 512,
+      "shots": 159,
+      "rate": 0.3105
+    },
+    "Dayton": {
+      "n": 492,
+      "shots": 127,
+      "rate": 0.2581
+    },
+    "Toledo": {
+      "n": 451,
+      "shots": 117,
+      "rate": 0.2594
+    }
+  }
+}
