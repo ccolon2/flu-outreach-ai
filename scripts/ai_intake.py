@@ -1,9 +1,10 @@
-"""Step 1 - AI intake.
-For each raw file, send Claude the first few lines and ask it to identify the source
-and map its columns to our standard schema, using only a fixed list of safe transforms.
-If ANTHROPIC_API_KEY is not set, the saved mapping from an earlier Claude run in
-mappings/ is used, so the demo runs offline."""
-import json, os, sys
+"""Step 1 - AI intake (review step).
+Claude read the first lines of each raw file and proposed how to map it to our standard
+schema. Those proposals are saved in mappings/ (the prompt is in prompts/intake_prompt.md).
+This script checks that every raw file has a mapping and that each mapping only uses the
+approved, safe transforms, then prints what Claude found so a person can review it.
+No API key is needed."""
+import json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -15,47 +16,41 @@ STANDARD_SCHEMA = {
     "claims":   ["member_id", "service_date", "procedure_code"],
     "ads":      ["week_start", "region", "impressions", "clicks", "cost", "currency", "conversions"],
 }
-TRANSFORMS = ["member_id_digits", "date", "trim_title", "channel_normalize", "delivered_flag",
-              "number", "money", "city_from_location", "keep"]
+SAFE_TRANSFORMS = {"member_id_digits", "date", "trim_title", "channel_normalize", "delivered_flag",
+                   "number", "money", "city_from_location", "keep"}
 
-PROMPT = """You are a data intake assistant for a health plan analytics team.
-Below are the first lines of a file from an unknown internal or vendor system.
-1. Decide which source it is: one of {sources}.
-2. Map each needed standard column to the raw column it comes from.
-3. Pick ONE transform per column from this list only: {transforms}.
-   For "date" give the strptime format(s). For "channel_normalize" give a map of raw value -> Letter|Text|Call.
-   For "delivered_flag" list the raw values that mean delivered.
-4. Say how many lines to skip before the header, and any rows to drop (e.g. totals).
-5. List data quality issues a human should know about.
-Standard schema: {schema}
-Return JSON only: {{"source_type","skip_lines","drop_rows_where","columns":{{std_col:{{"from","transform","params"}}}},"issues":[...],"summary"}}
-
-File name: {name}
-First lines:
-{sample}"""
-
-def ask_claude(name, sample):
-    import anthropic  # pip install anthropic
-    msg = anthropic.Anthropic().messages.create(
-        model=os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5"), max_tokens=2000,
-        messages=[{"role": "user", "content": PROMPT.format(
-            sources=list(STANDARD_SCHEMA), transforms=TRANSFORMS, schema=json.dumps(STANDARD_SCHEMA),
-            name=name, sample=sample)}])
-    text = msg.content[0].text
-    return json.loads(text[text.find("{"): text.rfind("}") + 1])
+def check(mapping, name):
+    problems = []
+    st = mapping.get("source_type")
+    if st not in STANDARD_SCHEMA:
+        return [f"unknown source_type {st!r}"]
+    missing = set(STANDARD_SCHEMA[st]) - set(mapping["columns"])
+    if missing: problems.append(f"missing columns: {sorted(missing)}")
+    for col, spec in mapping["columns"].items():
+        if spec["transform"] not in SAFE_TRANSFORMS:
+            problems.append(f"{col}: transform {spec['transform']!r} is not on the approved list")
+    return problems
 
 def main():
-    live = bool(os.environ.get("ANTHROPIC_API_KEY"))
+    ok = True
     for f in sorted(RAW.glob("*.csv")):
-        sample = "".join(f.open(encoding="utf-8").readlines()[:8])
-        out = MAPS / (f.stem + ".json")
-        if live:
-            mapping = ask_claude(f.name, sample)
-            mapping["generated_by"] = "Claude (live run)"
-            out.write_text(json.dumps(mapping, indent=2, ensure_ascii=False))
-        else:
-            mapping = json.loads(out.read_text())
-        print(f"{f.name:32s} -> {mapping['source_type']:9s} [{mapping['generated_by']}]  {mapping['summary']}")
+        path = MAPS / (f.stem + ".json")
+        if not path.exists():
+            print(f"!! {f.name}: no mapping yet. Use prompts/intake_prompt.md with Claude, then save the JSON to {path.name}")
+            ok = False; continue
+        m = json.loads(path.read_text())
+        problems = check(m, f.name)
+        status = "OK" if not problems else "NEEDS REVIEW"
+        print(f"\n{f.name} -> {m['source_type']}  [{status}]")
+        print(f"   {m['summary']}")
+        for issue in m.get("issues", []):
+            print(f"   - {issue}")
+        for p in problems:
+            print(f"   !! {p}")
+        ok = ok and not problems
+    if not ok:
+        sys.exit("\nFix the mappings above before running the pipeline.")
+    print("\nAll mappings use approved transforms. Next: python3 scripts/pipeline.py")
 
 if __name__ == "__main__":
     main()

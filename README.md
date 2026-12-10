@@ -11,7 +11,7 @@ This project uses Claude to read messy files from each system, map them to one s
 | Step | Script | What happens |
 |---|---|---|
 | 1. Fake data | `scripts/make_fake_data.py` | Creates 4 deliberately messy files: CRM export, campaign send log, claims extract, agency Google Ads report (in rupees, with title rows and a totals row). |
-| 2. AI intake | `scripts/ai_intake.py` | Sends Claude the first lines of each file. Claude identifies the source, maps columns to a standard schema, picks a transform from a fixed safe list, and flags data quality issues. Saved to `mappings/`. |
+| 2. AI intake | `scripts/ai_intake.py` | Claude read the first lines of each file, identified the source, mapped columns to a standard schema using a fixed list of safe transforms, and flagged data quality issues. Its answers are saved in `mappings/`. This script checks them and prints them for human review. |
 | 3. Clean + join | `scripts/pipeline.py` | Applies each mapping, reconciles 3 different member ID formats, filters claims to flu vaccine codes, converts currency, joins everything by member, and computes results. |
 | 4. Dashboard | `scripts/build_dashboard.py` | Builds `output/dashboard.html`: intake view, join summary, charts, and a live "ask a question" box powered by Claude with a query tool. |
 
@@ -19,20 +19,18 @@ Claude never writes code that runs. It only picks from a fixed list of transform
 
 ## Run it
 
+Only Python 3 is needed. No packages to install and no API key.
+
 ```bash
 python3 scripts/make_fake_data.py
-python3 scripts/ai_intake.py          # uses saved Claude mappings offline
+python3 scripts/ai_intake.py          # checks and prints Claude's saved mappings for review
 python3 scripts/pipeline.py
 python3 scripts/build_dashboard.py    # open output/dashboard.html (index.html is a copy for GitHub Pages)
 ```
 
-To run the intake step live against Claude:
+## Human review
 
-```bash
-pip install anthropic
-export ANTHROPIC_API_KEY=...
-python3 scripts/ai_intake.py
-```
+Claude never changes the data directly. It writes a mapping (a plan for cleaning each file), a person reviews it, and the code applies it the same way every time. `ai_intake.py` stops the pipeline if a mapping uses anything outside the approved transforms. The prompt Claude was given is in [`prompts/intake_prompt.md`](prompts/intake_prompt.md), so a new vendor file can be mapped the same way.
 
 ## What the synthetic data shows
 
